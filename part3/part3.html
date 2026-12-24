@@ -5,12 +5,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0a0e14;--card:#10151e;--ink:#f3f6fa;--mut:#93a0b4;--edge:#222b39;--cy:#43bfdc;--navy:#08131c;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(96px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,Tajawal,sans-serif}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--edge)}
-.bar,main{max-width:920px;margin:auto;padding:10px 16px}.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
-.logo{width:36px;height:36px;border-radius:10px;background:var(--cy);color:var(--navy);display:grid;place-items:center;font-weight:800}
-.brand{line-height:1.35;margin-inline-end:auto}.brand small{display:block}small{color:var(--mut)}
+.bar,main{max-width:920px;margin:auto;padding:10px 16px}
+header .bar{display:flex;flex-wrap:nowrap;gap:6px;padding:6px 10px;align-items:center;justify-content:space-between}
+.logo{width:30px;height:30px;border-radius:8px;background:var(--cy);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:.82rem;flex-shrink:0}
+.nav-compact{display:flex;flex-wrap:nowrap;gap:4px;margin:0;align-items:center;overflow-x:auto}
+.nav-compact button{padding:4px 8px;font-size:.76rem;border-radius:7px;white-space:nowrap}
+header #lang{padding:4px 9px;font-size:.76rem;border-radius:7px;flex-shrink:0;margin-inline-start:auto}
+small{color:var(--mut)}
 .hero{margin:32px 0;padding:clamp(20px,5vw,40px);border:1px solid var(--edge);border-radius:24px;background:radial-gradient(circle at 100% 0,#43bfdc1f,transparent 45%),var(--card)}
 .pill{display:inline-block;border:1px solid #43bfdc55;background:#43bfdc14;color:var(--cy);border-radius:99px;padding:2px 14px;font-size:.8rem;font-weight:600}
 h1{font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.35;margin:16px 0 10px;font-weight:800}h1 span{display:block;color:var(--cy)}
@@ -27,7 +31,7 @@ button[aria-pressed=true],.main{background:var(--cy);color:var(--navy);border-co
 .stage{text-align:start}.stage small{display:block;color:inherit}.stage:disabled{opacity:.55;cursor:not-allowed}summary{cursor:pointer;font-weight:600}
 .pdf{position:fixed;left:-9999px;top:0;width:700px;background:#fff;color:#08131c;padding:0 20px}.pdf>div{padding:12px 0;border-bottom:2px solid #43bfdc}
 </style></head><body>
-<header><div class="bar"><div class="logo">LR</div><div class="brand" dir="ltr"><b>Linguistique &amp; Rhétorique</b><small>Partie 3, 4ème année. Powered by Mohamed Fakhry</small></div><nav class="row" style="margin:0" id="nav"></nav><button id="lang"></button></div></header>
+<header><div class="bar"><div class="logo">LR</div><nav class="nav-compact" id="nav"></nav><button id="lang"></button></div></header>
 <main><div class="hero"><span class="pill" data-t="Université de Béni-Suef, Faculté des Lettres, Département de français|جامعة بني سويف، كلية الآداب، قسم اللغة الفرنسية"></span>
 <h1><bdi data-t="Cours de linguistique et de rhétorique|مقرر اللغويات والبلاغة"></bdi><span data-t="Partie 3 : Le contexte rhétorique et la triade d’Aristote|الجزء الثالث: السياق البلاغي وثلاثية أرسطو"></span></h1>
 <p><small data-t="4ème année, 2026-2027. Présenté par : Dr. Yasmine Mohamed Bacha|الفرقة الرابعة، 2026-2027. دكتورة المادة: د. ياسمين محمد باشا"></small></p>
@@ -196,7 +200,7 @@ if(window.claude){el("a","video",`<span class="play">▶</span><b>${t}</b><small
 $("vids").querySelectorAll?.("a.video").forEach(a=>{a.target="_blank";a.rel="noopener"})}
 function chrome(){document.documentElement.lang=L("fr","ar");document.documentElement.dir=L("ltr","rtl");
 document.querySelectorAll("[data-t]").forEach(e=>e.textContent=e.dataset.t.split("|")[st.lang]);$("lang").textContent=L("عربي","FR");
-$("nav").innerHTML="";[["1. Vidéos|1. الفيديوهات","videos"],["2. Cours écrit|2. الشرح","study"],["3. Examen|3. الامتحان","exam"]].forEach(([t,i])=>btn(t.split("|")[st.lang],()=>$(i).scrollIntoView(),$("nav")))}
+$("nav").innerHTML="";[["Vidéos|الفيديوهات","videos"],["Cours|الشرح","study"],["Examen|الامتحان","exam"]].forEach(([t,i])=>btn(t.split("|")[st.lang],()=>$(i).scrollIntoView(),$("nav")))}
 document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>$(b.dataset.go).scrollIntoView());
 $("lang").onclick=()=>{st.lang=1-st.lang;chrome();videos();study();exam();save()};
 const item=([f,a,fx,ax],i,full)=>[`<bdi lang="fr">${i+1}. ${f}</bdi>`+(full||st.lang?` / ${a}`:""),`<p class="fr" lang="fr">${fx}</p>`+(full||st.lang?`<p dir="rtl">${ax}</p>`:"")];
