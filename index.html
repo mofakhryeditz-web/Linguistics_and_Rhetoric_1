@@ -1,7 +1,7 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>لغويات وبلاغة: الجزء الأول</title>
-<meta name="claude:search" content="Arabic and French revision site on linguistics and discourse, part one. Watch two lecture videos, read the explanation as continuous text or as a question bank, then take a 72-question multiple choice and true or false exam with saved progress.">
+<title>لغويات وبلاغة: الجزء الرابع</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0a0e14;--card:#10151e;--ink:#f3f6fa;--mut:#93a0b4;--edge:#222b39;--cy:#43bfdc;--navy:#08131c;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
@@ -33,7 +33,7 @@ button[aria-pressed=true],.main{background:var(--cy);color:var(--navy);border-co
 </style></head><body>
 <header><div class="bar"><div class="logo">LR</div><nav class="nav-compact" id="nav"></nav><button id="lang"></button></div></header>
 <main><div class="hero"><span class="pill" data-t="Université de Béni-Suef, Faculté des Lettres, Département de français|جامعة بني سويف، كلية الآداب، قسم اللغة الفرنسية"></span>
-<h1><bdi data-t="Cours de linguistique et de rhétorique|مقرر اللغويات والبلاغة"></bdi><span data-t="Partie 1 : La linguistique et le discours|الجزء الأول: اللسانيات والخطاب"></span></h1>
+<h1><bdi data-t="Cours de linguistique et de rhétorique|مقرر اللغويات والبلاغة"></bdi><span data-t="Partie 4 : Figures de style, sophismes et genres|الجزء الرابع: المحسنات والمغالطات والأجناس"></span></h1>
 <p><small data-t="4ème année, 2026-2027. Présenté par : Dr. Yasmine Mohamed Bacha|الفرقة الرابعة، 2026-2027. دكتورة المادة: د. ياسمين محمد باشا"></small></p>
 <div class="row"><button class="main" data-go="videos" data-t="Commencer par les vidéos|ابدأ بالفيديوهات"></button><button data-go="exam" data-t="Accéder à l’examen (72 questions)|ادخل الامتحان (72 سؤال)"></button></div></div>
 <section id="videos"><span class="sec">SECTION 1</span><h2 data-t="Vidéos du cours|فيديوهات المقرر"></h2><div class="grid" id="vids"></div></section>
@@ -42,170 +42,160 @@ button[aria-pressed=true],.main{background:var(--cy);color:var(--navy);border-co
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script>
-const S=`Qu’est-ce que la linguistique ?|ما هي اللسانيات؟|Science qui étudie le langage et les langues de façon objective et méthodique. Elle devient une science moderne avec Saussure (Cours de linguistique générale, 1916).|العلم الذي يدرس اللغة واللغات بموضوعية ومنهجية، وأصبح علماً حديثاً مع دي سوسير (1916).
-Domaines d’étude|مجالات الدراسة|Phonétique et phonologie (sons), morphologie (mots), syntaxe (phrases), sémantique (sens), pragmatique (contexte), socio-, psycholinguistique et linguistique historique.|الأصوات، الصرف، التركيب، الدلالة، التداولية، واللسانيات الاجتماعية والنفسية والتاريخية.
-Linguistique et grammaire|اللسانيات والنحو|La linguistique est descriptive : toutes les langues, sans hiérarchie, l’erreur est un signe d’évolution. La grammaire traditionnelle est prescriptive : une norme, la langue écrite, l’erreur est une faute. La grammaire n’est qu’un aspect de la linguistique.|اللسانيات وصفية وترى الخطأ مؤشر تطور، والنحو التقليدي معياري يدين الخطأ، وهو مجرد جانب من اللسانيات.
-Au-delà de la phrase|ما وراء الجملة|Énoncés liés par la cohésion (connecteurs, anaphores) et la cohérence. Ex. : allocution présidentielle (constat, mesures, appel à l’unité).|ملفوظات يربطها الاتساق والانسجام، مثل خطاب رئاسي: رصد الوضع ثم الإجراءات ثم الدعوة للوحدة.
-Une forme d’action|شكل من الفعل|Dire, c’est faire. Ex. : « Inflation : vers une année noire » alerte et influence les ménages.|القول فعل: عنوان التضخم يحذر ويؤثر في سلوك الأسر.
-Interactif|تفاعلي|Orienté vers un destinataire présent ou absent, il anticipe ses objections. Ex. : « Je sais bien que certains doutent… »|موجه لمتلقٍّ حاضر أو غائب ويستبق اعتراضاته.
-Contextualisé|سياقي|Qui parle, à qui, quand, où. « Nous sommes en guerre » change de portée selon que c’est un citoyen ou le Président.|من يتكلم ولمن ومتى وأين؛ «نحن في حرب» تختلف بين مواطن ورئيس.
-Pris en charge par un sujet|تتبناه ذات متكلمة|Pronoms, modalisateurs, adjectifs évaluatifs construisent l’ethos. Ex. : « Je refuse catégoriquement ce recul inacceptable. »|الضمائر وعبارات التعديل والصفات التقييمية تبني الإيثوس.
-Régi par des normes|محكوم بمعايير|Chaque genre (JT de 20h, interview, éditorial) impose structure, registre et durée.|لكل جنس خطابي بنية ومستوى لغوي ومدة.
-Interdiscours|الخطاب البيني|Il reprend, cite, réfute d’autres discours. Ex. : « La rupture », « Le changement ».|يستعيد خطابات أخرى ويقتبسها ويفندها، مثل شعاري «القطيعة» و«التغيير».
-Construction sociale du sens|بناء المعنى اجتماعياً|« Clandestins », « migrants », « réfugiés » construisent des visions différentes (menace ou drame humain).|اختيار المصطلح يبني رؤية مختلفة: تهديد أو مأساة إنسانية.
-Synthèse|خلاصة|Le discours est un ensemble d’énoncés cohérents et pertinents entre eux et avec le contexte. Son analyse étudie les liens entre discours, cognition et société.|الخطاب ملفوظات متماسكة وملائمة للسياق، وتحليله يدرس علاقته بالإدراك والمجتمع.`.split("\n").map(l=>l.split("|"));
-const E=`Qu’est-ce que la linguistique ?|La science objective du langage et des langues|L’art de convaincre|Les règles d’orthographe|L’étude de la littérature classique
-Le père de la linguistique moderne (1916) ?|Ferdinand de Saussure|Aristote|Noam Chomsky|Roman Jakobson
-Qui étudie les sons de la parole ?|Phonétique et phonologie|Syntaxe|Sémantique|Morphologie
-Qui étudie la formation des mots ?|La morphologie|La pragmatique|La syntaxe|La phonologie
-Approche de la linguistique ?|Descriptive|Prescriptive|Normative|Élitiste
-Exemple d’organisation au-delà de la phrase ?|Une allocution présidentielle en crise|Un poème de Baudelaire|Une liste de courses|Un dictionnaire bilingue
-« Le discours est une forme d’action » signifie :|Dire, c’est faire|Parler transmet des chiffres|Le discours remplace les lois|Il faut crier
-Qu’est-ce qui change la portée de « Nous sommes en guerre » ?|Le contexte|La longueur de la phrase|La couleur de l’encre|Le nombre de voyelles
-La linguistique décrit la langue telle qu’elle devrait être.|F
-Tout discours est orienté vers un destinataire.|V
-La syntaxe étudie la combinaison des mots en phrases.|V
-Un discours se comprend pleinement hors de ses circonstances.|F
-#Le titre de l’ouvrage de Saussure (1916) ?|Cours de linguistique générale|Traité de grammaire générale|La Rhétorique des langues|L’Art du bien dire
-Qui étudie le sens ?|La sémantique|La phonétique|La morphologie|La syntaxe
-Qui étudie la langue en contexte ?|La pragmatique|La morphologie|La phonologie|La grammaire
-Rapports entre langue et société ?|Sociolinguistique|Psycholinguistique|Phonétique|Syntaxe
-« Inflation : vers une année noire » est :|Une mise en garde|Un jeu de mots|Une phrase sans sens|Une règle grammaticale
-Un discours pris en charge par un sujet ?|« Je refuse catégoriquement ce recul »|Un tableau de chiffres|Une définition de dictionnaire|Un code informatique
-Un genre codifié ?|Le JT de 20 heures|Une pensée silencieuse|Un cri de surprise|Un mot isolé
-« Clandestins / migrants / réfugiés » illustre :|La construction sociale du sens|La phonologie|La grammaire prescriptive|La morphologie verbale
-La linguistique dépasse largement la grammaire.|V
-La psycholinguistique étudie langue et esprit.|V
-Un discours apparaît toujours ex nihilo.|F
-La linguistique descriptive condamne l’erreur.|F
-#Objectif de la grammaire traditionnelle ?|Fixer une norme, une langue « pure »|Comprendre la cognition|Étudier les langues des signes|Analyser les dialectes
-Son champ privilégié ?|La langue écrite et littéraire|Toutes les langues|Les langues signées|Les échanges numériques
-Cohésion et cohérence ?|Liens formels / unité thématique|Aucun lien entre elles|La cohérence concerne les sons|La cohésion concerne l’oral
-« Je sais bien que certains doutent… » : le candidat…|Intègre les objections pour y répondre|Évite le sujet|Fait une faute de syntaxe|Décrit une règle
-Marqueurs de subjectivité ?|Pronoms, modalisateurs, adjectifs évaluatifs|Points-virgules|Dates historiques|Numéros de pages
-L’ethos est :|L’image de soi construite dans le discours|Le rythme des phrases|La longueur du texte|Le dictionnaire utilisé
-Réutiliser « La rupture » relève de :|L’interdiscours|La phonétique|La syntaxe|La prescription
-L’analyse du discours concerne :|Les agencements de phrases, la cognition, la société|Les phrases isolées|L’orthographe|Les verbes irréguliers
-La linguistique n’étudie que les langues écrites prestigieuses.|F
-La linguistique historique étudie langue et histoire.|V
-Allocution : constat, mesures, appel à l’unité.|V
-Connecteurs et anaphores contribuent à la cohésion.|V
-#La prescription est :|La norme jugée correcte par les grammairiens|L’observation neutre|L’étude des sons|La traduction automatique
-Objectif de la linguistique ?|Comprendre les mécanismes cognitifs, sociaux, historiques|Éviter les fautes|Imposer une langue|Interdire les emprunts
-« Inacceptable » est :|Un adjectif évaluatif subjectif|Une description neutre|Un connecteur logique|Une anaphore
-Qu’est-ce qui impose structure, registre et durée ?|Le genre codifié|La phonologie|La morphologie|Le hasard
-L’interdiscours consiste à :|Reprendre, réfuter, citer des discours antérieurs|Ignorer le déjà-dit|Supprimer les citations|Éviter les références
-« Clandestins » tend à construire :|Une menace|Une perception neutre|Une victoire sportive|Un phénomène climatique
-La pragmatique étudie :|L’usage en contexte|Les syllabes|Les mots composés|L’ordre des adjectifs
-Ce qui n’est PAS une caractéristique du discours :|Isolé et figé dans une phrase|Interactif|Contextualisé|Construit le sens
-Dans « Je refuse », « refuse » est un verbe d’attitude.|V
-Un tweet institutionnel n’a aucune norme.|F
-L’interdiscours mobilise citations, clichés et slogans.|V
-La linguistique juge ce qui est bien ou mal dit.|F
-#La langue « en elle-même et pour elle-même » :|Un système autonome, sans jugement de valeur|Un moyen de corriger les copies|La seule littérature|Le refus de la communication
-« Transphrastique » signifie :|Au-delà de la phrase isolée|Toujours en prose|Sans subordonnées|Traduit d’une langue à l’autre
-« On nous promet encore des jours heureux… » :|Un clin d’œil ironique (interdiscours)|Une faute de morphologie|Une définition scientifique|Un acte purement informatif
-Le statut de l’énonciateur modifie :|La portée pragmatique de l’énoncé|Rien|L’orthographe|La cohérence thématique
-8e caractéristique : le discours…|Façonne les représentations sociales|Reflète passivement la réalité|N’a aucun rapport au réel|Dépend de la grammaire seule
-Le cadre légal d’impartialité du JT est :|Une contrainte de genre|Une erreur|Une figure de style|Un procédé morphologique
-Le locuteur construit position et ethos par :|La subjectivité et la modalisation|La suppression des pronoms|L’absence de verbes d’attitude|L’absence de destinataire
-La triade de l’analyse du discours ?|Discours, cognition, société|Phonétique, orthographe, ponctuation|Passé, présent, futur|Nom, verbe, adjectif
-Une variété non standard est scientifiquement inférieure.|F
-La pertinence se mesure entre énoncés et avec le contexte.|V
-L’interactivité exige un destinataire présent.|F
-Un titre alarmiste peut modifier le comportement des ménages.|V
-#L’anaphore (analyse du discours) assure :|La reprise et la cohésion entre phrases|La suppression de la logique|La fin d’un chapitre|Une erreur de syntaxe
-Rapport linguistique / grammaire ?|La grammaire est un aspect de la linguistique|La linguistique est une partie de la grammaire|Elles sont incompatibles|La grammaire étudie toutes les langues
-Anticiper les doutes de l’électorat mobilise :|La dimension interactive|La morphologie dérivationnelle|La transcription phonétique|La prescription académique
-Pourquoi le choix « migrants / réfugiés » n’est-il pas neutre ?|Il oriente la perception collective|Les voyelles diffèrent|C’est de la ponctuation|Ces mots sont interdits
-Le cadre de production d’un discours :|Qui parle, à qui, quand, où, contexte historique|Le nombre de paragraphes|La police de caractères|La nationalité du correcteur
-« Je » + « catégoriquement » :|Renforce la prise en charge subjective|Efface l’énonciateur|Crée un doute|Décrit la nature
-Déformer ou prolonger un discours prouve que :|Le sens se construit en réseau interdiscursif|Le discours est un système clos|La grammaire suffit|Tout est plagiat
-L’apport de l’analyse du discours :|Étudier le texte comme un tout lié à la société|Rejeter le sens|Se limiter aux verbes|Privilégier la norme
-Socio- et psycholinguistique relèvent de la linguistique.|V
-Un titre de presse n’est pas un acte de langage car écrit.|F
-« Titres, actualité, reportage » illustre une norme de genre.|V
-La linguistique observe des faits langagiers réels.|V`.split("#").map(g=>g.trim().split("\n").map(l=>l.split("|")));
-const T=`ما هي اللسانيات؟
-من هو أبو اللسانيات الحديثة (1916)؟
-أي مجال يدرس أصوات الكلام؟
-أي مجال يدرس تكوين الكلمات؟
-ما منهج اللسانيات؟
-ما مثال التنظيم الذي يتجاوز الجملة؟
-«الخطاب شكل من أشكال الفعل» تعني:
-ما الذي يغير مدى عبارة «نحن في حالة حرب»؟
-اللسانيات تصف اللغة كما ينبغي أن تكون.
-كل خطاب موجه إلى متلقٍّ.
-علم التركيب يدرس تأليف الكلمات في جمل.
-يمكن فهم الخطاب تماماً بمعزل عن ظروفه.
-#ما عنوان كتاب سوسير (1916)؟
-أي مجال يدرس المعنى؟
-أي مجال يدرس اللغة في السياق؟
-ما الذي يدرس العلاقة بين اللغة والمجتمع؟
-عنوان «التضخم: نحو عام أسود» هو:
-أي مثال لخطاب تتبناه ذات متكلمة؟
-أي مثال لجنس خطابي مقنن؟
-«متسللين / مهاجرين / لاجئين» مثال على:
-اللسانيات تتجاوز النحو بكثير.
-اللسانيات النفسية تدرس اللغة والعقل.
-الخطاب يظهر دائماً من العدم.
-اللسانيات الوصفية تدين الخطأ.
-#ما هدف النحو التقليدي؟
-ما مجال دراسته المفضل؟
-ما الفرق بين الاتساق والانسجام؟
-«أعلم أن بعضكم يشك…»: ماذا يفعل المرشح؟
-ما مؤشرات الذاتية؟
-الإيثوس هو:
-إعادة استخدام «القطيعة» تنتمي إلى:
-بماذا يهتم تحليل الخطاب؟
-اللسانيات لا تدرس إلا اللغات المكتوبة الراقية.
-اللسانيات التاريخية تدرس اللغة والتاريخ.
-الخطاب الرئاسي: رصد، إجراءات، دعوة للوحدة.
-الروابط والإحالات تسهم في الاتساق.
-#المعيارية هي:
-ما هدف اللسانيات؟
-كلمة «غير المقبول» هي:
-ما الذي يفرض البنية والمستوى اللغوي والمدة؟
-الخطاب البيني يقوم على:
-مصطلح «متسللين» يميل إلى بناء صورة:
-ماذا تدرس التداولية؟
-ما الذي ليس من خصائص الخطاب؟
-في «أرفض»، الفعل «أرفض» فعل موقف.
-التغريدة المؤسسية لا تخضع لأي معيار.
-الخطاب البيني يستعمل الاقتباسات والعبارات الجاهزة والشعارات.
-اللسانيات تحكم على الكلام بالصحة أو الخطأ.
-#دراسة اللغة «في ذاتها ومن أجل ذاتها» تعني:
-«عابر للجملة» تعني:
-«ما زالوا يعدوننا بأيام سعيدة…» هي:
-صفة المتكلم تغير:
-الخاصية الثامنة: الخطاب…
-الإطار القانوني للحياد في نشرة الأخبار هو:
-كيف يبني المتكلم موقفه وصورته؟
-ما ثلاثية تحليل الخطاب؟
-التنوع اللغوي غير الفصيح أدنى علمياً.
-الملاءمة تقاس بين الملفوظات ومع السياق.
-التفاعلية تشترط حضور المتلقي.
-العنوان المثير للقلق قد يغير سلوك الأسر.
-#الإحالة (العائد) في تحليل الخطاب تضمن:
-ما العلاقة بين اللسانيات والنحو؟
-استباق شكوك الناخبين يوظف:
-لماذا اختيار «مهاجرين / لاجئين» ليس محايداً؟
-إطار إنتاج الخطاب هو:
-اجتماع «أنا» مع «رفضاً قاطعاً»:
-تحوير خطاب أو تطويره يثبت أن:
-ما إضافة تحليل الخطاب؟
-اللسانيات الاجتماعية والنفسية من فروع اللسانيات.
-عنوان الصحيفة ليس فعلاً كلامياً لأنه مكتوب.
-«العناوين ثم الأخبار ثم التقرير» مثال لمعيار الجنس.
-اللسانيات تلاحظ وقائع لغوية حقيقية.`.split("#").map(g=>g.trim().split("\n"));
-const KEY="ling1";let st={lang:0,g:0,mode:0,a:{},done:{},y:0};
+const S=`Figures de son et de répétition|محسنات الصوت والتكرار|Allitération (consonne), assonance (voyelle), anaphore (début), épiphore (fin), accumulation (énumération).|الجناس للصوامت، وتكرار الصوائت، والتكرار الاستهلالي والختامي، والتعداد.
+Métaphore, comparaison, personnification|الاستعارة والتشبيه والتشخيص|Métaphore : sans outil (« La vie est un voyage »). Comparaison : avec « comme ». Personnification : qualités humaines (« La justice aveugle »).|الاستعارة دون أداة، والتشبيه بأداة، والتشخيص إسناد صفات بشرية.
+Autres figures de sens|محسنات المعنى الأخرى|Antithèse (opposition), euphémisme (atténuation), hyperbole (exagération), question rhétorique, ironie (dire le contraire).|الطباق والتلطيف والمبالغة والاستفهام البلاغي والسخرية.
+Persuasion et manipulation|الإقناع والتلاعب|La persuasion respecte la liberté de juger. La manipulation trompe. Le sophisme paraît logique mais cache une erreur.|الإقناع يحترم حرية الحكم، والتلاعب يخدع، والمغالطة تبدو منطقية وتخفي خطأ.
+Les six sophismes|المغالطات الست|Ad Hominem, Faux Dilemme, Pente Glissante, Appel à l’Ignorance, Ad Populum, Homme de Paille.|الشخصنة، والمعضلة الزائفة، والمنحدر الزلق، والاحتكام للجهل، والاحتكام للشعبية، ورجل القش.
+Genres et domaines|الأجناس والمجالات|Essais, discours politiques, publicités ; reportages, poèmes, JT, talk-shows ; réseaux sociaux, mèmes, analyse des médias.|المقالات والخطب والإعلانات، والريبورتاج والقصائد والأخبار، والتواصل الرقمي وتحليل الإعلام.
+TD : Le déserteur (Boris Vian)|تطبيق: قصيدة الهارب|Un poème à forte dimension argumentative : une adresse au Président et un appel à refuser la guerre.|قصيدة ذات بعد حجاجي قوي: خطاب موجه للرئيس ودعوة لرفض الحرب.`.split("\n").map(l=>l.split("|"));
+const E=`L’allitération répète :|Une consonne|Une voyelle|Deux idées opposées|Une exagération
+L’assonance répète :|Une voyelle|Une consonne|Une comparaison|Une attaque
+La répétition en début de phrases :|L’anaphore|L’épiphore|La métaphore|L’ironie
+La répétition en fin de phrases :|L’épiphore|L’anaphore|L’accumulation|L’hyperbole
+« La vie est un voyage » :|Métaphore|Comparaison|Euphémisme|Allitération
+« Ses yeux brillaient comme des étoiles » :|Comparaison|Métaphore|Personnification|Antithèse
+Atténuer une expression choquante :|L’euphémisme|L’hyperbole|L’ironie|L’accumulation
+Persuasion et manipulation :|La première laisse libre, la seconde trompe|La manipulation dit toujours vrai|La persuasion est illégale|Aucune différence
+« Une montagne de problèmes » est une hyperbole.|V
+La personnification attribue des qualités humaines.|V
+Un sophisme est un raisonnement valide et transparent.|F
+« Quel beau temps ! » sous la pluie est de l’ironie.|V
+#« Brave, loyal, intelligent, honnête » :|L’accumulation|L’ironie|L’antithèse|L’euphémisme
+Rapprocher « paix » et « guerre » :|L’antithèse|La comparaison|L’assonance|L’épiphore
+Attaquer la personne, non l’argument :|Ad Hominem|Ad Populum|Faux Dilemme|Pente Glissante
+Présenter seulement deux options :|Faux Dilemme|Ad Hominem|Homme de Paille|Appel à l’Ignorance
+Vrai parce que beaucoup y croient :|Ad Populum|Pente Glissante|Ad Hominem|Faux Dilemme
+Vrai parce que non prouvé faux :|Appel à l’Ignorance|Homme de Paille|Ad Populum|Ad Hominem
+Caricaturer l’argument adverse :|Homme de Paille|Pente Glissante|Ad Hominem|Appel à l’Ignorance
+Une chaîne de catastrophes sans preuve :|Pente Glissante|Ad Populum|Faux Dilemme|Ad Hominem
+Une question rhétorique attend une information.|F
+Les figures de sens jouent sur le sens figuré.|V
+Discours politique et publicité sont argumentatifs.|V
+La rhétorique étudie aussi émojis et mèmes.|V
+#Multiplier les preuves et amplifier l’émotion :|L’accumulation|L’allitération|L’assonance|L’ironie
+Le double usage de l’euphémisme :|Bienséance ou manipulation|Chiffres ou attaque|Voyelles ou rythme|Insulte ou excès
+L’effet principal de l’anaphore :|Rythme puissant et insistance|Rime douce|Opposition logique|Minimisation
+La métaphore est plus implicite car elle :|Supprime l’outil de comparaison|Utilise deux phrases|Ne vise que les nombres|Est seulement poétique
+En TD, « Le déserteur » montre qu’un poème :|Peut être fortement argumentatif|Est scientifique|Illustre la grammaire|Donne des statistiques
+Genre à dimension argumentative, non purement argumentatif :|Le reportage ou le poème|L’essai|Le discours politique|La publicité
+Une ironie fine donne à l’orateur l’image :|D’un esprit intelligent et critique|D’un ignorant|D’un incohérent|D’un absent
+Les sophismes servent le manipulateur car :|Ils semblent logiques et cachent une erreur|Ils sont évidents|Ils respectent la liberté|Ils sont en latin
+L’accumulation répète le même mot en début de phrase.|F
+Allitération et assonance rendent la phrase mémorable.|V
+L’homme de paille restitue fidèlement l’argument adverse.|F
+La rhétorique aide à déconstruire la désinformation.|V
+#Rendre une idée abstraite concrète et émouvante :|La personnification|L’assonance|La statistique|Le syllogisme
+« Son plan est mauvais : c’est un mauvais père » :|Ad Hominem|Faux Dilemme|Appel à l’Ignorance|Pente Glissante
+« Autorisez ce livre et les bibliothèques brûleront » :|Pente Glissante|Ad Populum|Homme de Paille|Ad Hominem
+Anaphore et épiphore sont :|Deux répétitions qui insistent|Deux sophismes|Deux ironies|Deux attaques
+« J’ai des tonnes de travail » vise à :|Amplifier l’intensité|Minimiser|Répéter une consonne|Déduire
+La publicité mobilise :|Slogans, storytelling et appel à l’action|Des textes juridiques|Des poèmes classiques|La phonétique
+A propose de réduire le fossile, B répond « interdire toutes les voitures ! » :|B commet l’homme de paille|A le commet|Les deux|Aucun
+« Voulez-vous que cette injustice perdure ? » :|Question rhétorique|Allitération|Euphémisme|Comparaison
+La comparaison emploie « comme », « tel que ».|V
+L’antithèse rapproche deux idées identiques.|F
+L’Ad Populum est valide car la majorité a raison.|F
+Repérer les sophismes ne sert qu’aux spécialistes.|F
+#Dans « Le déserteur », s’adresser au Président montre :|Un citoyen digne et courageux|Une soumission totale|Aucun destinataire|Un appel à l’ignorance
+L’évocation des deuils familiaux dans le poème relève :|Du pathos|Du logos statistique|De l’Ad Populum|Du faux dilemme
+Le sophisme, à la différence de l’erreur de bonne foi :|Sert à tromper sous une apparence logique|N’a aucune différence|Est une métaphore|Est un logos rigoureux
+La question rhétorique :|Émeut et présente la conclusion comme évidente|Remplace les preuves par le silence|Interdit de réfléchir|Est une allitération
+L’euphémisme est risqué car il peut :|Dissimuler une réalité grave|Être vulgaire|Accroître l’agressivité|N’avoir aucun effet
+La publicité « Les Fermiers de Loué » qui se moque de ChatGPT use :|D’ironie et d’authenticité|De pente glissante|D’appel à l’ignorance|D’épiphore
+L’appel à l’ignorance confond :|Absence de preuve contraire et vérité|Deux choix|Personne et réputation|Argument et caricature
+Les mèmes intéressent la rhétorique car ils :|Condensent argument, émotion et persuasion|Remplacent la loi|N’ont aucun sens|Sont de la phonologie
+L’appel répété au refus dans le poème forme une anaphore.|V
+Le compliment adressé au Président dans le poème est ironique.|V
+Un sophisme ne marche que si l’erreur est vue aussitôt.|F
+Personnification et métaphore sont des figures de sens.|V
+#La pente glissante échoue car elle :|Suppose un enchaînement non prouvé|Cite trop d’études|Offre trop de choix|A trop de métaphores
+Figures de son et figures de sens :|Rythme et mémoire ; sens et images|Interdites à l’oral|Sans pathos|Identiques
+Le faux dilemme piège car il :|Efface les solutions intermédiaires|Donne trop de chiffres|Cite des experts|Use de l’épiphore
+Résumer deux visions opposées :|L’antithèse|L’assonance|L’appel à l’ignorance|L’euphémisme
+Contre une attaque Ad Hominem :|Revenir aux arguments et aux faits|Répondre par un sophisme|Partir|Abandonner les preuves
+La caricature d’Allan Barte (candidat « aux mains propres » accusé) use :|D’ironie par décalage|D’allitération|D’euphémisme|D’induction
+Repérer les sophismes permet de :|Garder un esprit libre|Se faire manipuler|Perdre son autonomie|Ne rien changer
+La question rhétorique :|Oriente vers une réponse évidente|N’a jamais de point d’interrogation|Est interdite en politique|N’existe qu’à l’écrit
+L’épiphore insiste en fin de segment.|V
+Le storytelling de marque crée un lien émotionnel.|V
+Un talk-show n’a aucune dimension argumentative.|F
+L’hyperbole peut être dramatique ou comique.|V`.split("#").map(g=>g.trim().split("\n").map(l=>l.split("|")));
+const T=`ما الجناس الصوتي؟
+ما تكرار الصوائت؟
+ما التكرار في بداية الجمل؟
+ما التكرار في نهاية الجمل؟
+«الحياة رحلة»:
+«عيناه تلمعان كالنجوم»:
+ما الذي يخفف العبارة الصادمة؟
+ما الفرق بين الإقناع والتلاعب؟
+«جبل من المشاكل» مبالغة.
+التشخيص يعطي صفات بشرية لغير البشر.
+المغالطة استدلال صحيح وشفاف.
+قول «يا له من طقس جميل» تحت المطر سخرية.#تعداد الصفات مثال على:
+الجمع بين السلام والحرب:
+مهاجمة الشخص لا حجته:
+حصر الخيارات في اثنين:
+صحيح لأن كثيرين يصدقونه:
+صحيح لأنه لم يثبت خطؤه:
+تشويه حجة الخصم:
+سلسلة كوارث بلا دليل:
+الاستفهام البلاغي يطلب معلومة.
+محسنات المعنى تقوم على المجاز.
+الخطاب السياسي والإعلان جنسان حجاجيان.
+الإيموجي والميمات مما تدرسه البلاغة.#أي محسن يخدم اللوغوس والباثوس معاً؟
+ما الاستعمال المزدوج للتلطيف؟
+ما أثر التكرار الاستهلالي؟
+لماذا الاستعارة أكثر ضمنية؟
+ما وظيفة قصيدة «الهارب» في التطبيق؟
+أي جنس له بعد حجاجي دون أن يكون حجاجياً خالصاً؟
+ما أثر السخرية على الإيثوس؟
+لماذا المغالطات سلاح المتلاعب؟
+التعداد يكرر الكلمة نفسها في أول كل جملة.
+محسنات الصوت تسهل الحفظ.
+رجل القش ينقل حجة الخصم بأمانة.
+تحليل الإعلام يستعين بالبلاغة لكشف التضليل.#أي محسن يجعل الفكرة المجردة ملموسة؟
+«لا تصوتوا لخطته فهو أب سيئ»:
+«لو سمحنا بهذا الكتاب ستحترق المكتبات»:
+ما المشترك بين التكرار الاستهلالي والختامي؟
+ما أثر «عندي أطنان من العمل»؟
+ما مكونات الإعلان؟
+من يرتكب مغالطة رجل القش؟
+«أتريدون استمرار هذا الظلم؟»:
+للتشبيه أدوات مثل «كـ» و«مثل».
+الطباق يجمع فكرتين متطابقتين.
+الأغلبية دائماً على حق.
+كشف المغالطات يفيد المختصين فقط.#كيف تبني مخاطبة الرئيس إيثوس المتكلم في «الهارب»؟
+ما السجل الغالب في ذكر مآسي الأسرة؟
+ما الفرق بين الخطأ البريء والمغالطة؟
+كيف يخدم الاستفهام البلاغي الباثوس واللوغوس؟
+لماذا التلطيف ضروري وخطر؟
+ما أسلوب إعلان «مزارعي لوي» حول ChatGPT؟
+ما بنية الاحتكام للجهل؟
+لماذا تدرس البلاغة الميمات؟
+دعوة «الهارب» المتكررة إلى الرفض تكرار استهلالي.
+مدح الرئيس في القصيدة ساخر.
+المغالطة تنجح فقط إن كُشف خطؤها.
+التشخيص والاستعارة من محسنات المعنى.#لماذا يفشل المنحدر الزلق منطقياً؟
+ما الفرق بين محسنات الصوت والمعنى؟
+لماذا تحرم المعضلة الزائفة من النقد؟
+أي محسن يلخص التعارض بين رؤيتين؟
+كيف ترد على الشخصنة؟
+ما أسلوب النقد في كاريكاتير آلان بارت؟
+ما علاقة كشف المغالطات بالحرية؟
+بم يختلف الاستفهام البلاغي عن السؤال الحقيقي؟
+التكرار الختامي يضع التأكيد في النهاية.
+السرد التجاري يخلق رابطاً عاطفياً.
+البرامج الحوارية بلا بعد حجاجي.
+المبالغة قد تكون درامية أو فكاهية.`.split("#").map(g=>g.trim().split("\n"));
+const KEY="ling4";let st={lang:0,g:0,mode:0,a:{},done:{},y:0};
 try{Object.assign(st,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const $=i=>document.getElementById(i);
 const el=(tag,cls,html,p)=>{const e=document.createElement(tag);e.className=cls;e.innerHTML=html||"";p.append(e);return e};
 const L=(f,a)=>st.lang?a:f;
 const btn=(t,f,p,cls="")=>{const b=el("button",cls,"",p);b.textContent=t;b.onclick=f;return b};
-function videos(){$("vids").innerHTML="";[["Vidéo 1 : Introduction et la linguistique|الفيديو 1: مقدمة واللسانيات","VsrYWwaNLN0"],["Vidéo 2 : Le discours au-delà de la phrase|الفيديو 2: الخطاب ما وراء الجملة","BjVPSrdBtaI"]].forEach(([n,id])=>{const t=n.split("|")[st.lang];
+function videos(){$("vids").innerHTML="";[["Vidéo 1 : Les figures de style|الفيديو 1: محسنات الأسلوب","Fb7QWl41wYI"],["Vidéo 2 : Persuasion, manipulation et sophismes|الفيديو 2: الإقناع والتلاعب والمغالطات","YmU4u8dWbDo"]].forEach(([n,id])=>{const t=n.split("|")[st.lang];
 if(window.claude){el("a","video",`<span class="play">▶</span><b>${t}</b><small>${L("Cliquez pour regarder sur YouTube","اضغط للمشاهدة على يوتيوب")}</small>`,$("vids")).href="https://youtu.be/"+id}else el("div","box",`<iframe class="player" src="https://www.youtube.com/embed/${id}?playsinline=1&rel=0" title="${t}" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><h3>${t}</h3><a class="btn" target="_blank" rel="noopener" href="https://youtu.be/${id}">${L("Ouvrir sur YouTube","المشاهدة على يوتيوب")}</a>`,$("vids"))});
 $("vids").querySelectorAll?.("a.video").forEach(a=>{a.target="_blank";a.rel="noopener"})}
 function chrome(){document.documentElement.lang=L("fr","ar");document.documentElement.dir=L("ltr","rtl");
@@ -219,7 +209,7 @@ async function pdf(b){const label=b.textContent;b.disabled=true;b.textContent=L(
 try{el("div","","<h3>"+"Cours écrit | الشرح المتواصل</h3>",box);S.forEach((s,i)=>{const[h,x]=item(s,i,true);el("div","",`<h3>${h}</h3>${x}`,box)});
 await document.fonts.ready;const doc=new jspdf.jsPDF({unit:"mm",format:"a4"});let y=10;
 for(const c of box.children){const cv=await html2canvas(c,{scale:2,backgroundColor:"#fff"}),h=cv.height*190/cv.width;if(y+h>287){doc.addPage();y=10}doc.addImage(cv.toDataURL("image/jpeg",.92),"JPEG",10,y,190,h);y+=h+2}
-const filename="explication.pdf";
+const filename="partie4.pdf";
 if(dl)await dl.save({filename,data:doc.output("blob")});else if(window.claude)throw 0;else doc.save(filename);
 b.textContent=label}catch(e){b.textContent=L("Téléchargement indisponible : demandez le PDF","التنزيل غير متاح هنا، اطلب ملف PDF ممن شارك اللينك")}
 box.remove();b.disabled=false}
