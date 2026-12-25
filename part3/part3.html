@@ -1,243 +1,227 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>لغويات وبلاغة: الجزء الثالث</title>
-
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0a0e14;--card:#10151e;--ink:#f3f6fa;--mut:#93a0b4;--edge:#222b39;--cy:#43bfdc;--navy:#08131c;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+:root{color-scheme:dark;--bg:#0a0e14;--card:#10151e;--ink:#f3f6fa;--mut:#93a0b4;--edge:#222b39;--cy:#43bfdc;--navy:#08131c;--ok:#12573c;--no:#6b2630;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(62px + env(safe-area-inset-top,0px))}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,Tajawal,sans-serif}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--edge)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(10,14,20,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--edge)}
 .bar,main{max-width:920px;margin:auto;padding:10px 16px}
 header .bar{display:flex;flex-wrap:nowrap;gap:6px;padding:6px 10px;align-items:center;justify-content:space-between}
 .logo{width:30px;height:30px;border-radius:8px;background:var(--cy);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:.82rem;flex-shrink:0}
-.nav-compact{display:flex;flex-wrap:nowrap;gap:4px;margin:0;align-items:center;overflow-x:auto}
-.nav-compact button{padding:4px 8px;font-size:.76rem;border-radius:7px;white-space:nowrap}
+.nav-compact{display:flex;flex-wrap:nowrap;gap:4px;margin:0;align-items:center;overflow-x:auto;scrollbar-width:none}
+.nav-compact::-webkit-scrollbar{display:none}
+.nav-compact button{padding:4px 8px;font-size:.76rem;border-radius:7px;white-space:nowrap;flex-shrink:0}
 header #lang{padding:4px 9px;font-size:.76rem;border-radius:7px;flex-shrink:0;margin-inline-start:auto}
 small{color:var(--mut)}
-.hero{margin:32px 0;padding:clamp(20px,5vw,40px);border:1px solid var(--edge);border-radius:24px;background:radial-gradient(circle at 100% 0,#43bfdc1f,transparent 45%),var(--card)}
+.hero{margin:24px 0 32px;padding:clamp(20px,5vw,38px);border:1px solid var(--edge);border-radius:24px;background:radial-gradient(circle at 100% 0,#43bfdc1f,transparent 45%),var(--card)}
 .pill{display:inline-block;border:1px solid #43bfdc55;background:#43bfdc14;color:var(--cy);border-radius:99px;padding:2px 14px;font-size:.8rem;font-weight:600}
-h1{font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.35;margin:16px 0 10px;font-weight:800}h1 span{display:block;color:var(--cy)}
-.sec{display:block;color:var(--cy);font-weight:800;font-size:.8rem;margin-top:48px}h2{margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid var(--edge)}h3{margin:4px 0;font-size:1.05rem}p{margin:6px 0}
-.row{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
-button,.btn{display:inline-block;font:600 .95rem/1.6 Inter,Tajawal,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--edge);border-radius:10px;padding:8px 16px;cursor:pointer;text-decoration:none}
-button[aria-pressed=true],.main{background:var(--cy);color:var(--navy);border-color:var(--cy)}:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
-.box{background:var(--card);border:1px solid var(--edge);border-radius:16px;padding:16px;margin:14px 0}.fr{direction:ltr;text-align:left}
+h1{font-size:clamp(1.5rem,5vw,2.2rem);line-height:1.35;margin:14px 0 8px;font-weight:800}h1 span{display:block;color:var(--cy)}
+.sec{display:block;color:var(--cy);font-weight:800;font-size:.78rem;margin-top:42px;letter-spacing:.05em}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;user-select:none;padding-bottom:12px;border-bottom:1px solid var(--edge);margin:0 0 14px}
+.sec-head h2{margin:0;padding:0;border:0;font-size:1.35rem}
+.sec-arrow{background:var(--card);border:1px solid var(--edge);color:var(--cy);width:32px;height:32px;border-radius:8px;display:grid;place-items:center;font-size:1rem;transition:transform .2s ease;flex-shrink:0;padding:0;cursor:pointer}
+.sec-head:hover .sec-arrow{background:#1e293b}
+section.collapsed .sec-arrow{transform:rotate(-90deg)}
+section.collapsed .sec-body{display:none!important}
+h3{margin:4px 0;font-size:1.03rem}p{margin:6px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;align-items:center}
+button,.btn{display:inline-block;font:600 .92rem/1.5 Inter,Tajawal,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--edge);border-radius:10px;padding:7px 14px;cursor:pointer;text-decoration:none}
+button[aria-pressed=true],.main{background:var(--cy);color:var(--navy);border-color:var(--cy)}:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+.box{background:var(--card);border:1px solid var(--edge);border-radius:16px;padding:15px;margin:12px 0}.fr{direction:ltr;text-align:left}
 .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.video{aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:16px;border-radius:18px;border:2px solid var(--cy);background:radial-gradient(circle at 50% 0,#43bfdc55,transparent 60%),#08131c;color:#fff;text-decoration:none}
-.video b{font-size:1.05rem;color:#fff}.video small{color:var(--cy)}.play{background:#e62117;color:#fff;border-radius:14px;padding:6px 24px;font-size:1.4rem}
 .player{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
-.opt{display:block;width:100%;margin-top:8px;text-align:left;font-weight:400}.opt:disabled{cursor:default;color:var(--ink)}.ok{background:#12573c}.no{background:#6b2630}
-.stage{text-align:start}.stage small{display:block;color:inherit}.stage:disabled{opacity:.55;cursor:not-allowed}summary{cursor:pointer;font-weight:600}
+.opt{display:block;width:100%;margin-top:8px;text-align:left;font-weight:400;padding:8px 12px}.opt:disabled{cursor:default;color:var(--ink)}
+.ok{background:var(--ok)!important;border-color:#1a7a53!important}.no{background:var(--no)!important;border-color:#9e3746!important}
+.stage{text-align:start}.stage small{display:block;color:inherit}.stage:disabled{opacity:.55;cursor:not-allowed}
+.qa-ans{color:var(--cy);font-weight:600;margin-top:4px}.qa-ar{color:#cbd5e1;font-size:.94rem;margin-top:4px}
 .pdf{position:fixed;left:-9999px;top:0;width:700px;background:#fff;color:#08131c;padding:0 20px}.pdf>div{padding:12px 0;border-bottom:2px solid #43bfdc}
-</style></head><body>
-<header><div class="bar"><div class="logo">LR</div><nav class="nav-compact" id="nav"></nav><button id="lang"></button></div></header>
-<main><div class="hero"><span class="pill" data-t="Université de Béni-Suef, Faculté des Lettres, Département de français|جامعة بني سويف، كلية الآداب، قسم اللغة الفرنسية"></span>
-<h1><bdi data-t="Cours de linguistique et de rhétorique|مقرر اللغويات والبلاغة"></bdi><span data-t="Partie 3 : Le contexte rhétorique et la triade d’Aristote|الجزء الثالث: السياق البلاغي وثلاثية أرسطو"></span></h1>
-<p><small data-t="4ème année, 2026-2027. Présenté par : Dr. Yasmine Mohamed Bacha|الفرقة الرابعة، 2026-2027. دكتورة المادة: د. ياسمين محمد باشا"></small></p>
-<div class="row"><button class="main" data-go="videos" data-t="Commencer par les vidéos|ابدأ بالفيديوهات"></button><button data-go="exam" data-t="Accéder à l’examen (72 questions)|ادخل الامتحان (72 سؤال)"></button></div></div>
-<section id="videos"><span class="sec">SECTION 1</span><h2 data-t="Vidéos du cours|فيديوهات المقرر"></h2><div class="grid" id="vids"></div></section>
-<section id="study"><span class="sec">SECTION 2</span><h2 data-t="Cours écrit|الشرح المكتوب"></h2><div id="sv"></div></section>
-<section id="exam"><span class="sec">SECTION 3</span><h2 data-t="Examen|الامتحان"></h2><div id="ev"></div></section></main>
+@media print{header,.no-print,.sec-arrow{display:none!important}body{background:#fff;color:#000}.box{border-color:#ccc;background:#fff;color:#000}section.collapsed .sec-body{display:block!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="logo">LR</div>
+    <nav class="nav-compact" id="nav"></nav>
+    <button id="lang">FR</button>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <span class="pill" data-t="Université de Béni-Suef, Faculté des Lettres, Département de français|جامعة بني سويف، كلية الآداب، قسم اللغة الفرنسية"></span>
+    <h1>
+      <bdi data-t="Cours de linguistique et de rhétorique|مقرر اللغويات والبلاغة"></bdi>
+      <span data-t="Partie 3 : Le contexte rhétorique et la triade d’Aristote|الجزء الثالث: السياق البلاغي وثلاثية أرسطو"></span>
+    </h1>
+    <p><small data-t="4ème année, 2026-2027. Présenté par : Dr. Yasmine Mohamed Bacha|الفرقة الرابعة، 2026-2027. دكتورة المادة: د. ياسمين محمد باشا"></small></p>
+    <div class="row">
+      <button class="main" data-go="videos" data-t="Commencer par les vidéos|ابدأ بالفيديوهات"></button>
+      <button data-go="exam" data-t="Accéder à l’examen (72 questions)|ادخل الامتحان (72 سؤال)"></button>
+    </div>
+  </div>
+
+  <section id="videos">
+    <span class="sec">SECTION 1</span>
+    <div class="sec-head" onclick="toggleSec('videos')">
+      <h2 data-t="Vidéos du cours|فيديوهات المقرر"></h2>
+      <button type="button" class="sec-arrow" aria-label="Toggle">▾</button>
+    </div>
+    <div class="sec-body">
+      <div class="grid" id="vids"></div>
+    </div>
+  </section>
+
+  <section id="study">
+    <span class="sec">SECTION 2</span>
+    <div class="sec-head" onclick="toggleSec('study')">
+      <h2 data-t="Cours écrit &amp; Banque Q&amp;A|الشرح المكتوب وبنك الأسئلة"></h2>
+      <button type="button" class="sec-arrow" aria-label="Toggle">▾</button>
+    </div>
+    <div class="sec-body">
+      <div id="sv"></div>
+    </div>
+  </section>
+
+  <section id="exam">
+    <span class="sec">SECTION 3</span>
+    <div class="sec-head" onclick="toggleSec('exam')">
+      <h2 data-t="Examen|الامتحان"></h2>
+      <button type="button" class="sec-arrow" aria-label="Toggle">▾</button>
+    </div>
+    <div class="sec-body">
+      <div id="ev"></div>
+    </div>
+  </section>
+</main>
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script>
-const S=`Le contexte rhétorique|السياق البلاغي|Trois piliers : orateur, auditoire, sujet. Trois dimensions : kairos, lieu, médium.|ثلاث ركائز: الخطيب والجمهور والموضوع، وثلاثة أبعاد: اللحظة المناسبة والمكان والوسيط.
-L’ethos pré-établi et construit|الإيثوس المسبق والمبني|Pré-établi : la réputation avant de parler. Construit : la crédibilité bâtie pendant le discours (maîtrise, sincérité, cohérence, empathie).|المسبق سمعة قبل الكلام، والمبني يتكون أثناءه بالإلمام والصدق والاتساق والتعاطف.
-L’auditoire hostile|الجمهور المعادي|Commencer par des points d’accord, désamorcer les tensions, privilégier faits et logique, montrer de l’empathie.|البدء بنقاط الاتفاق ونزع التوتر وتقديم الحقائق وإظهار التعاطف.
-Kairos et chronos|الكايروس والكرونوس|Chronos : le temps de l’horloge. Kairos : le moment opportun.|الكرونوس زمن الساعة، والكايروس اللحظة المواتية.
-Les médiums|وسائط الاتصال|Oral : interaction, voix, corps. Écrit : précision, relecture. Visuel : impact émotionnel immédiat. Numérique : rapidité, brièveté.|الشفهي تفاعل، والمكتوب دقة، والبصري أثر فوري، والرقمي سرعة وإيجاز.
-Les raisonnements du logos|استدلالات اللوغوس|Déductif : de la règle au cas. Inductif : des cas à la conclusion. Par analogie : comparer deux situations (État et navire).|الاستنباط من القاعدة للحالة، والاستقراء من الحالات للنتيجة، والقياس بين وضعين.
-L’éthique du pathos|أخلاقيات الباثوس|Ne pas manipuler pour masquer l’absence d’arguments, ne pas exploiter la peur ou la haine, ne pas détourner de la raison.|لا تلاعب لإخفاء نقص الحجج، ولا استغلال للخوف أو الكراهية، ولا صرف عن العقل.`.split("\n").map(l=>l.split("|"));
-const E=`Les trois piliers du contexte ?|Orateur, auditoire, sujet|Syntaxe, lexique, ponctuation|Passé, présent, futur|Audio, vidéo, texte
-L’élément sans doute le plus important ?|L’auditoire|Le lieu|Le microphone|La durée
-Le kairos désigne :|Le moment opportun|L’heure de l’horloge|Le nombre de mots|La taille de la salle
-L’ethos pré-établi est :|La réputation avant de parler|Les gestes|Les statistiques finales|Le ton de la conclusion
-De la règle au cas particulier :|Déductif|Inductif|Analogie|Émotionnel
-Des cas à la conclusion générale :|Inductif|Déductif|Analogie|Sophistique
-Interaction directe et langage corporel :|L’oral direct|L’écrit|L’affiche|Le rapport PDF
-L’avantage de l’écrit ?|Précision et relecture|Impact du visage|Réactions immédiates|Brièveté obligatoire
-Un discours naît dans le vide.|F
-Chronos est chronologique, kairos est opportun.|V
-Le lieu dicte la formalité et le ton.|V
-Le pathos est nécessairement manipulatoire.|F
-#L’ethos construit est :|L’image bâtie pendant le discours|Un ancien diplôme|La salle|L’affiche
-« Gérer un pays, c’est piloter un navire » :|Analogie|Déduction|Induction|Statistique
-Un impact immédiat et émotionnel :|Le visuel|Le long email|Le code de loi|Le dictionnaire
-Les codes du numérique ?|Format, rapidité, brièveté|Cinquante pages|Aucune image|Aucune interaction
-Face à un auditoire hostile, d’abord :|Des points d’accord|Des insultes|Ignorer les faits|Parler vite
-N’est PAS une preuve du logos :|Les rumeurs|Les statistiques|Les experts|Les lois
-Un langage connotatif, c’est :|Des expressions chargées d’émotion|Des chiffres neutres|Aucune image|Aucun adjectif
-Le fondement toujours présent :|L’ethos|L’humour|L’exagération|Le silence
-Un message parfait au mauvais moment est inefficace.|V
-Al-Azhar et le Patriarcat copte illustrent le symbolisme du lieu.|V
-L’humour s’utilise sans aucune prudence.|F
-Les témoignages d’experts relèvent du logos.|V
-#Un sujet controversé exige :|Plus de précautions et de preuves|Aucune preuve|Seulement des lois|Rien de différent
-Âge et éducation de l’auditoire déterminent :|Vocabulaire et arguments|La taille de la salle|Rien|La fin de l’ethos
-« Tout citoyen paie ; vous l’êtes ; donc payez » :|Déductif|Inductif|Analogie|Pathos
-« Trois enquêtes concordent, donc c’est national » :|Inductif|Déductif|Analogie|Hyperbole
-Une règle éthique du pathos :|Ne pas masquer le manque d’arguments|Exploiter la haine|Annuler le jugement|Cacher les faits
-Parler de liberté juste après une oppression :|Kairos|Chronos|Ethos pré-établi|Écrit
-Pour bâtir son ethos :|Expertise, sincérité, respect du public|Crier et menacer|Ignorer le public|Répandre des rumeurs
-Raconter des anecdotes, c’est :|La narration|La déduction|La législation|La statistique
-Pour Aristote, la rhétorique est centrée sur l’orateur.|F
-L’auditoire peut être favorable, hostile, indifférent ou neutre.|V
-Solidarité, liberté et justice servent le pathos.|V
-Le non-verbal n’a aucun rôle dans le pathos.|F
-#Ignorer le contexte, c’est risquer :|Un message inefficace|Convaincre trop vite|Gagner le kairos|Être plus clair
-Nombres, pourcentages et sondages :|Statistiques|Narration|Questions rhétoriques|Euphémisme
-La question rhétorique dans le pathos :|Fait réfléchir et émeut|Demande une réponse|Remplace les lois|Coupe la parole
-L’écrit manque d’immédiateté car :|Il n’a ni voix ni corps|Il est illisible|Il n’a pas de logique|On ne le relit pas
-Amplifier ou atténuer l’émotion :|Hyperbole et euphémisme|Déduction et induction|Chronos et kairos|Oral et numérique
-La troisième règle éthique du pathos :|Ne pas détourner de la raison|Ne rien raconter|Taire les émotions|Bannir la métaphore
-La cohérence paroles-actes, c’est :|Aligner ce qu’on dit et fait|La même police|Le même sujet|La répétition
-Dimension spatiale et symbolique :|Le lieu|Le chronos|L’induction|La statistique
-Il existe une recette unique d’équilibre des trois preuves.|F
-Les faits vérifiables relèvent du logos.|V
-Un sujet non controversé permet plus d’ornement.|V
-Blogs et podcasts n’ont aucun code.|F
-#Un orateur inconnu doit :|Tout miser sur son ethos construit|Renoncer à convaincre|Renoncer au logos|N’user que du pathos
-L’analogie persuade car elle :|Rend le complexe concret|Prouve mathématiquement|Supprime les faits|Repose sur la peur
-En politique, le kairos est :|La fenêtre d’opportunité|La durée des phrases|Un sentiment|Le synonyme de chronos
-Précision et impact s’obtiennent par :|Écrit ou oral avec du visuel|L’écrit seul|Le silence|Des chiffres bruts
-Pourquoi pas d’émotion brutale devant un public hostile ?|Elle ravive les tensions|Il est sans émotions|Le logos est interdit|Il n’y a pas de kairos
-Les trois modes touchent :|Raison, émotion et confiance|Le seul décor|La seule publicité|La fin de la morale
-Le pathos devient manipulatoire quand il :|Annule le jugement et cache le vide logique|Contient un adjectif|Ne fait pas peur|Cite une valeur
-Lois et règlements sont :|Des preuves du logos|Du pathos pur|Un médium visuel|Un substitut de l’ethos
-Le contexte façonne création, réception et efficacité.|V
-Un bon ethos pré-établi dispense de le construire.|F
-« Des flammes dévorantes » est un langage connotatif.|V
-Gérer les objections est crucial si le sujet est controversé.|V
-#Une référence inconnue du public :|Affaiblit l’adhésion|Est toujours utile|Ne dépend pas du public|Ne sert qu’à l’écrit
-Une induction sur trop peu de cas donne :|Une généralisation hâtive|Trop de statistiques|Trop de neutralité|Moins d’oralité
-Le symbolisme du lieu :|Transmet son autorité à la parole|Dispense de parler|Remplace le logos|Rend numérique
-Le non-verbal sert le pathos car :|Voix et gestes transmettent l’émotion|Il a des pourcentages|Il s’écrit en chiffres|Il remplace les mots
-Citer des rapports et une anecdote :|Articule logos et pathos|Manipule|Oublie le sujet|Rejette Aristote
-Les réseaux sociaux imposent :|Formats courts, visuels, rapides|La fin de la persuasion|La fin de l’auditoire|De longs essais
-Peur et haine sont surveillées car :|Elles peuvent pousser à la violence|Elles n’existent pas|Elles sont hors dictionnaire|Elles sont du logos
-L’équilibre des preuves montre que la rhétorique :|S’adapte au contexte et au public|Exige 33 % chacune|Peut ôter l’ethos|Se contente du pathos
-Le lieu ne concerne que les discours en plein air.|F
-Appeler à la solidarité est un levier légitime.|V
-La déduction va des cas vers la loi générale.|F
-L’indignation peut servir l’adhésion.|V`.split("#").map(g=>g.trim().split("\n").map(l=>l.split("|")));
-const T=`ما ركائز السياق البلاغي الثلاث؟
-ما أهم عنصر في السياق؟
-ما هو الكايروس؟
-ما الإيثوس المسبق؟
-أي استدلال ينتقل من القاعدة إلى الحالة؟
-أي استدلال ينتقل من الحالات إلى القاعدة؟
-أي وسيط يتيح تفاعلاً مباشراً ولغة جسد؟
-ما ميزة المكتوب؟
-الخطاب يولد من فراغ.
-الكرونوس زمن الساعة والكايروس اللحظة المناسبة.
-المكان يحدد درجة الرسمية والنبرة.
-الباثوس تلاعب بالضرورة.#ما الإيثوس المبني؟
-ما نوع «إدارة البلد كقيادة سفينة»؟
-أي وسيط أثره فوري وعاطفي؟
-ما سمات الوسائط الرقمية؟
-بم تبدأ مع جمهور معادٍ؟
-ما الذي ليس من أدلة اللوغوس؟
-ما معنى اللغة الإيحائية؟
-ما الأساس الذي يجب حضوره دائماً؟
-الرسالة الجيدة في وقت خاطئ لا تنجح.
-الأزهر والبطريركية مثالان لرمزية المكان.
-تستعمل الفكاهة دون أي حذر.
-شهادات الخبراء من أدلة اللوغوس.#ما الفرق بين الموضوع الخلافي وغيره؟
-ما أثر صفات الجمهور؟
-ما نوع استدلال دفع الضرائب على كل مواطن؟
-ما نوع تعميم ثلاثة استطلاعات؟
-أي قاعدة من أخلاقيات الباثوس؟
-خطاب عن الحرية بعد حدث قمعي مثال على:
-كيف تبني الإيثوس؟
-سرد القصص في الباثوس يسمى:
-أرسطو يركز على الخطيب لا الجمهور.
-الجمهور قد يكون مؤيداً أو معادياً أو محايداً.
-من قيم الباثوس التضامن والحرية والعدالة.
-لا دور للتواصل غير اللفظي.#ما خطر تجاهل السياق؟
-أي دليل يشمل النسب والاستطلاعات؟
-ما دور الاستفهام البلاغي؟
-لماذا ينقص المكتوب الأثر الفوري؟
-ما الأسلوبان المكبر والمخفف للانفعال؟
-ما القاعدة الأخلاقية الثالثة؟
-ما معنى اتساق الأقوال والأفعال؟
-ما الذي يفرض بعداً مكانياً ورمزياً؟
-توجد وصفة رياضية واحدة للتوازن.
-الحقائق القابلة للتحقق من اللوغوس.
-الموضوع غير الخلافي يتيح زخرفة أكثر.
-المدونات والبودكاست بلا قواعد.#لماذا الإيثوس المبني حاسم لخطيب مجهول؟
-لماذا القياس مقنع؟
-ما الفرق العملي بين الكايروس والكرونوس؟
-ما الجمع الذي يعطي دقة وأثراً؟
-لماذا لا تبدأ بالعاطفة مع جمهور معادٍ؟
-لماذا ليست الأنماط الثلاثة حيلاً؟
-ما حد الباثوس المتلاعب؟
-ما دور القوانين في الحجاج؟
-السياق يؤثر في الإنتاج والتلقي والفعالية.
-الإيثوس المسبق يغني عن البناء.
-«النيران الملتهمة» لغة إيحائية.
-الاعتراضات مهمة في الموضوع الخلافي.#لماذا تهم المراجع الثقافية؟
-ما خطر الاستقراء من حالات قليلة؟
-كيف تؤثر رمزية المكان على الإيثوس؟
-لماذا غير اللفظي من الباثوس؟
-ماذا يفعل من يجمع التقارير والقصة الشخصية؟
-كيف غيرت الشبكات البلاغة؟
-لماذا يراقب استغلال الخوف والكراهية؟
-ماذا يعني أن الفن في توازن الأدلة؟
-المكان يخص خطب الهواء الطلق فقط.
-الدعوة للتضامن رافعة مشروعة للباثوس.
-الاستنباط ينتقل من الحالات إلى القانون.
-السخط على الظلم قد يخدم التأييد.`.split("#").map(g=>g.trim().split("\n"));
-const KEY="ling3";let st={lang:0,g:0,mode:0,a:{},done:{},y:0};
-try{Object.assign(st,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
-const $=i=>document.getElementById(i);
-const el=(tag,cls,html,p)=>{const e=document.createElement(tag);e.className=cls;e.innerHTML=html||"";p.append(e);return e};
-const L=(f,a)=>st.lang?a:f;
-const btn=(t,f,p,cls="")=>{const b=el("button",cls,"",p);b.textContent=t;b.onclick=f;return b};
-function videos(){$("vids").innerHTML="";[["Vidéo 1 : Le contexte rhétorique|الفيديو 1: السياق البلاغي","23U2Dtt3wA0"],["Vidéo 2 : Logos, pathos et ethos en profondeur|الفيديو 2: اللوغوس والباثوس والإيثوس بالتفصيل","etecAlnBavA"]].forEach(([n,id])=>{const t=n.split("|")[st.lang];
-if(window.claude){el("a","video",`<span class="play">▶</span><b>${t}</b><small>${L("Cliquez pour regarder sur YouTube","اضغط للمشاهدة على يوتيوب")}</small>`,$("vids")).href="https://youtu.be/"+id}else el("div","box",`<iframe class="player" src="https://www.youtube.com/embed/${id}?playsinline=1&rel=0" title="${t}" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><h3>${t}</h3><a class="btn" target="_blank" rel="noopener" href="https://youtu.be/${id}">${L("Ouvrir sur YouTube","المشاهدة على يوتيوب")}</a>`,$("vids"))});
-$("vids").querySelectorAll?.("a.video").forEach(a=>{a.target="_blank";a.rel="noopener"})}
-function chrome(){document.documentElement.lang=L("fr","ar");document.documentElement.dir=L("ltr","rtl");
-document.querySelectorAll("[data-t]").forEach(e=>e.textContent=e.dataset.t.split("|")[st.lang]);$("lang").textContent=L("عربي","FR");
-$("nav").innerHTML="";[["Vidéos|الفيديوهات","videos"],["Cours|الشرح","study"],["Examen|الامتحان","exam"]].forEach(([t,i])=>btn(t.split("|")[st.lang],()=>$(i).scrollIntoView(),$("nav")))}
-document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>$(b.dataset.go).scrollIntoView());
-$("lang").onclick=()=>{st.lang=1-st.lang;chrome();videos();study();exam();save()};
-const item=([f,a,fx,ax],i,full)=>[`<bdi lang="fr">${i+1}. ${f}</bdi>`+(full||st.lang?` / ${a}`:""),`<p class="fr" lang="fr">${fx}</p>`+(full||st.lang?`<p dir="rtl">${ax}</p>`:"")];
-let dl=null;if(window.claude&&claude.use)claude.use("downloads").then(d=>dl=d);
-async function pdf(b){const label=b.textContent;b.disabled=true;b.textContent=L("Préparation…","جارٍ تجهيز الملف…");const box=el("div","pdf","",document.body);box.dir="rtl";
-try{el("div","","<h3>"+"Cours écrit | الشرح المتواصل</h3>",box);S.forEach((s,i)=>{const[h,x]=item(s,i,true);el("div","",`<h3>${h}</h3>${x}`,box)});
-await document.fonts.ready;const doc=new jspdf.jsPDF({unit:"mm",format:"a4"});let y=10;
-for(const c of box.children){const cv=await html2canvas(c,{scale:2,backgroundColor:"#fff"}),h=cv.height*190/cv.width;if(y+h>287){doc.addPage();y=10}doc.addImage(cv.toDataURL("image/jpeg",.92),"JPEG",10,y,190,h);y+=h+2}
-const filename="partie3.pdf";
-if(dl)await dl.save({filename,data:doc.output("blob")});else if(window.claude)throw 0;else doc.save(filename);
-b.textContent=label}catch(e){b.textContent=L("Téléchargement indisponible : demandez le PDF","التنزيل غير متاح هنا، اطلب ملف PDF ممن شارك اللينك")}
-box.remove();b.disabled=false}
-function study(){const V=$("sv");V.innerHTML="";const r=el("div","row","",V);
-btn(L("Télécharger en PDF","تنزيل PDF"),e=>pdf(e.target),r,"main");
-if(!st.lang)el("small","","<span dir=\"rtl\" lang=\"ar\">لعرض ترجمة الأسئلة والجمل، حوّل لغة الموقع إلى العربية من الزر أعلى الصفحة.</span>",r);
-S.forEach((s,i)=>{const[h,x]=item(s,i);el("div","box",`<h3>${h}</h3>${x}`,V)})}
-let names;const need={2:0,4:2};
-const count=g=>E[g].filter((q,n)=>st.a[g+"-"+n]).length;
-const mark=()=>E.forEach((q,g)=>{if(count(g)==12)st.done[g]=1});
-const locked=g=>g in need&&!st.done[need[g]];
-let sure=0;
-function keep(f){const y=scrollY;f();exam();scrollTo({top:y,behavior:"instant"});save()}
-function open(g){st.g=g;sure=0;exam();$("exam").scrollIntoView();save()}
-function exam(){names=L(["Débutant","Intermédiaire","Avancé"],["مبتدئ","متوسط","متقدم"]).flatMap(n=>[n+" 1",n+" 2"]);mark();if(locked(st.g))st.g=0;const g=st.g,V=$("ev");V.innerHTML="";
-let good=0;const info=el("div","box","",V);
-E[g].forEach((q,n)=>{const id=g+"-"+n,tf=q.length==2;let o=tf?["Vrai","Faux"]:q.slice(1);const right=tf?(q[1]=="V"?"Vrai":"Faux"):q[1];
-if(!tf){const k=(n*3+g)%4;o=o.slice(k).concat(o.slice(0,k))}
-const c=el("div","box fr",`<b>${n+1}. ${q[0]}</b>`+L("",`<p dir="rtl">${T[g][n]}</p>`),V),p=st.a[id];if(p==right)good++;
-o.forEach(x=>{const b=btn(p&&x==right?"✓ "+x:p==x?"✗ "+x:x,()=>keep(()=>st.a[id]=x),c,"opt"+(p?x==right?" ok":x==p?" no":"":""));b.disabled=!!p})});
-info.innerHTML=`<h3>${names[g]}</h3>${L("Répondues","أجبت")} ${count(g)}/12, ${L("correctes","الصحيح")} ${good}`;
-const next=g==0?2:g==2?4:0;if(next&&st.done[g])btn(`${L("Ouvrir","افتح")} ${names[next]}`,()=>open(next),el("div","row","",V),"btn main");
-el("h3","",L("Niveaux","المراحل"),V);const grid=el("div","grid","",V);
-names.forEach((t,i)=>{const K=locked(i),b=btn((K?"🔒 ":st.done[i]?"✅ ":"🔓 ")+t,()=>open(i),grid,"stage");b.disabled=K;b.setAttribute("aria-pressed",i==g);
-el("small","",K?`${L("Terminez","أجب عن كل أسئلة")} ${names[need[i]]} (${count(need[i])}/12)`:i%2?L("Facultatif","اختيارية"):L("Principal","أساسية"),b)});
-const r=el("div","row","",V);
-[[L("Recommencer ce niveau","أعد هذه المرحلة"),1],[L("Tout réinitialiser","تصفير الكل وقفل المراحل"),2]].forEach(([t,k])=>btn(sure==k?L("Appuyez encore pour confirmer","اضغط مرة أخرى للتأكيد"):t,()=>{if(sure!=k)return keep(()=>sure=k);sure=0;if(k==2){st.a={};st.done={};st.g=0}else{Object.keys(st.a).forEach(x=>{if(x.startsWith(g+"-"))delete st.a[x]})}exam();$("exam").scrollIntoView();save()},r))}
-const y0=st.y;mark();chrome();videos();study();exam();history.scrollRestoration="manual";
-(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>scrollTo({top:y0,behavior:"instant"}));
-let t;addEventListener("scroll",()=>{clearTimeout(t);t=setTimeout(()=>{st.y=scrollY;save()},150)});
-</script></body></html>
+const VIDS = [["Vidéo 1 : Le contexte rhétorique", "الفيديو 1: السياق البلاغي", "23U2Dtt3wA0"], ["Vidéo 2 : Logos, pathos et ethos en profondeur", "الفيديو 2: اللوغوس والباثوس والإيثوس بالتفصيل", "etecAlnBavA"]];
+const S = [["Le contexte rhétorique", "السياق البلاغي", "Trois piliers : orateur, auditoire, sujet. Trois dimensions : kairos, lieu, médium.", "ثلاث ركائز: الخطيب والجمهور والموضوع، وثلاثة أبعاد: اللحظة المناسبة والمكان والوسيط."], ["L’ethos pré-établi et construit", "الإيثوس المسبق والمبني", "Pré-établi : la réputation avant de parler. Construit : la crédibilité bâtie pendant le discours (maîtrise, sincérité, cohérence, empathie).", "المسبق سمعة قبل الكلام، والمبني يتكون أثناءه بالإلمام والصدق والاتساق والتعاطف."], ["L’auditoire hostile", "الجمهور المعادي", "Commencer par des points d’accord, désamorcer les tensions, privilégier faits et logique, montrer de l’empathie.", "البدء بنقاط الاتفاق ونزع التوتر وتقديم الحقائق وإظهار التعاطف."], ["Kairos et chronos", "الكايروس والكرونوس", "Chronos : le temps de l’horloge. Kairos : le moment opportun.", "الكرونوس زمن الساعة، والكايروس اللحظة المواتية."], ["Les médiums", "وسائط الاتصال", "Oral : interaction, voix, corps. Écrit : précision, relecture. Visuel : impact émotionnel immédiat. Numérique : rapidité, brièveté.", "الشفهي تفاعل، والمكتوب دقة، والبصري أثر فوري، والرقمي سرعة وإيجاز."], ["Les raisonnements du logos", "استدلالات اللوغوس", "Déductif : de la règle au cas. Inductif : des cas à la conclusion. Par analogie : comparer deux situations (État et navire).", "الاستنباط من القاعدة للحالة، والاستقراء من الحالات للنتيجة، والقياس بين وضعين."], ["L’éthique du pathos", "أخلاقيات الباثوس", "Ne pas manipuler pour masquer l’absence d’arguments, ne pas exploiter la peur ou la haine, ne pas détourner de la raison.", "لا تلاعب لإخفاء نقص الحجج، ولا استغلال للخوف أو الكراهية، ولا صرف عن العقل."]];
+const QA = [["Les trois piliers fondamentaux du contexte rhétorique sont :", "orateur, auditoire, sujet.", "الخطيب، الجمهور، والموضوع."], ["Le kairos se distingue du chronos parce qu'il désigne :", "le moment qualitatif, propice.", "اللحظة النوعية والمناسبة."], ["Prononcer un discours sur la liberté juste après un événement oppressif illustre :", "un bon usage du kairos.", "الاستخدام الجيد للكايروس (التوقيت المناسب)."], ["Face à un auditoire hostile, le cours conseille :", "de commencer par des points d'accord, désamorcer les tensions, privilégier faits et logique.", "البدء بنقاط الاتفاق، وتهدئة التوترات، وتفضيل الحقائق والمنطق."], ["Un sujet controversé exige :", "plus de précautions, de preuves et de gestion des objections.", "مزيداً من الاحتياطات والأدلة وإدارة الاعتراضات."], ["Un sujet non controversé peut se permettre :", "plus d'ornementation.", "مزيداً من الزخرفة الأسلوبية."], ["Parler à Al-Azhar ou au Patriarcat copte illustre :", "le symbolisme du lieu.", "رمزية المكان."], ["Le médium oral permet notamment :", "une interaction directe et l'usage du langage corporel.", "التفاعل المباشر واستخدام لغة الجسد."], ["L'écrit a pour avantage :", "la précision, la complexité et la possibilité de relecture.", "الدقة والتعقيد وإمكانية إعادة القراءة."], ["Le médium visuel se caractérise par :", "un impact immédiat et émotionnel.", "تأثير فوري وعاطفي."], ["Les médiums numériques (réseaux sociaux, podcasts) ont leurs propres codes, notamment :", "le format, la rapidité, la brièveté.", "الشكل (القالب)، السرعة، والإيجاز."], ["Selon le cours, quel est « sans doute l'élément le plus important » du contexte rhétorique ?", "L'auditoire.", "الجمهور (المتلقي)."], ["Le lieu influence le discours en dictant :", "le niveau de formalité et le ton.", "مستوى الرسمية والنبرة."], ["Le raisonnement déductif consiste à :", "partir d'une règle générale pour tirer une conclusion nécessaire sur un cas particulier.", "الانطلاق من قاعدة عامة لاستخلاص نتيجة ضرورية حول حالة خاصة."], ["Le raisonnement inductif consiste à :", "partir de cas particuliers observés pour arriver à une conclusion générale.", "الانطلاق من حالات خاصة ملحوظة للوصول إلى نتيجة عامة."], ["« Gérer un pays, c'est comme piloter un navire ; sans capitaine expérimenté, la tempête menace » illustre :", "un raisonnement par analogie.", "استدلالاً بالقياس (التمثيل)."], ["Parmi ces éléments, lequel n'est PAS une preuve du logos citée dans le cours ?", "Rumeurs non vérifiées.", "الشائعات غير الموثقة."], ["Contrairement à une idée reçue, le pathos :", "est un composant naturel de la communication humaine, non nécessairement manipulatoire.", "مكون طبيعي للتواصل البشري وليس بالضرورة للتلاعب."], ["« Des flammes dévorantes » au lieu de « un incendie » illustre :", "un langage évocateur et connotatif.", "لغة موحية ودلالية مشحونة بالعاطفة."], ["« Est-ce là le monde que nous voulons laisser à nos enfants ? » est :", "une question rhétorique.", "سؤال بلاغي (استنكاري)."], ["Les « valeurs fondamentales » auxquelles le pathos peut faire appel incluent :", "solidarité, liberté, justice, patriotisme.", "التضامن، الحرية، العدالة، والوطنية."], ["Concernant l'humour dans le pathos, le cours précise qu'il faut l'utiliser :", "avec prudence.", "بحذر."], ["Un usage non éthique du pathos consiste à :", "susciter des émotions pour masquer un manque d'arguments logiques.", "إثارة العواطف لإخفاء نقص الحجج المنطقية."], ["Un usage non éthique du pathos consiste aussi à :", "exploiter la peur ou la haine pour inciter à la violence ou à la discrimination.", "استغلال الخوف أو الكراهية للتحريض على العنف أو التمييز."], ["Selon la conclusion du cours, quel élément « doit toujours être présent comme fondement » ?", "L'ethos.", "الإيثوس (المصداقية)."], ["« Tous les citoyens doivent payer l'impôt ; vous êtes citoyen ; donc vous devez payer l'impôt » est :", "déductif.", "استدلال استنباطي."], ["« Trois enquêtes dans trois villes montrent la même tendance ; donc la tendance est nationale » est :", "inductif.", "استدلال استقرائي."], ["(إضافي) Partir d'une règle générale admise pour en tirer une conclusion sur un cas particulier :", "Un raisonnement déductif.", "استدلال استنباطي."], ["(إضافي) « Gérer un pays, c'est comme piloter un navire... » mobilise d'abord :", "Un raisonnement par analogie.", "استدلال بالقياس."], ["(V/F) Un discours naît dans le vide, indépendamment de toute situation.", "Faux", "خطأ: متجذر في موقف محدد."], ["(V/F) Les trois piliers du contexte rhétorique sont l'orateur, l'auditoire et le sujet.", "Vrai", "صح."], ["(V/F) Le kairos désigne le temps chronologique.", "Faux (chronos)", "خطأ: الكايروس اللحظة المناسبة؛ الكرونوس الزمن الكرونولوجي."], ["(V/F) Un message parfait délivré au mauvais moment sera inefficace.", "Vrai", "صح."], ["(V/F) L'auditoire est l'élément le moins important du contexte rhétorique.", "Faux (le plus important)", "خطأ: هو بلا شك العنصر الأهم."], ["(V/F) Face à un auditoire hostile, on peut commencer par des points d'accord.", "Vrai", "صح."], ["(V/F) Un sujet controversé permet davantage d'ornementation qu'un sujet non controversé.", "Faux", "خطأ: يتطلب مزيداً من الاحتياط والأدلة."], ["(V/F) Le lieu dicte le niveau de formalité et le ton du discours.", "Vrai", "صح."], ["(V/F) Parler à Al-Azhar ou au Patriarcat copte peut donner un poids symbolique au discours.", "Vrai", "صح."], ["(V/F) L'écrit a un impact immédiat supérieur à celui de l'oral.", "Faux", "خطأ: يفتقر المكتوب للتأثير الفوري للشفوي."], ["(V/F) L'oral permet une interaction directe et l'usage du langage corporel.", "Vrai", "صح."], ["(V/F) Le médium visuel n'est jamais utilisé en complément de l'oral ou de l'écrit.", "Faux", "خطأ."], ["(V/F) Les médiums numériques ont leurs propres codes : format, rapidité, brièveté.", "Vrai", "صح."], ["(V/F) Pour Aristote, la rhétorique est centrée sur l'orateur.", "Faux (l'auditoire)", "خطأ: تتمحور حول الجمهور."], ["(V/F) Le raisonnement déductif va du général au particulier.", "Vrai", "صح."], ["(V/F) Le raisonnement inductif part d'une règle générale pour conclure sur un cas particulier.", "Faux (déductif)", "خطأ."], ["(V/F) Le raisonnement par analogie compare deux situations différentes mais similaires.", "Vrai", "صح."], ["(V/F) Les témoignages d'experts ne sont pas considérés comme des preuves du logos.", "Faux", "خطأ: هي جزء من أدلة اللوغوس."], ["(V/F) Le pathos est nécessairement manipulatoire.", "Faux", "خطأ: مكون طبيعي للتواصل البشري."], ["(V/F) « Des flammes dévorantes » est un exemple de langage évocateur et connotatif.", "Vrai", "صح."], ["(V/F) Une question rhétorique vise à obtenir une réponse de l'auditoire.", "Faux", "خطأ: تُطرح لتأكيد فكرة أو دفع الجمهور للتفكير."], ["(V/F) L'humour est toujours recommandé dans le pathos, sans précaution particulière.", "Faux (avec prudence)", "خطأ."], ["(V/F) L'hyperbole et l'euphémisme peuvent amplifier ou atténuer l'impact émotionnel.", "Vrai", "صح."], ["(V/F) Susciter des émotions pour masquer un manque d'arguments est un usage éthique du pathos.", "Faux", "خطأ: استخدام غير أخلاقي (تلاعب)."], ["(V/F) Exploiter la peur ou la haine pour inciter à la violence est un usage non éthique du pathos.", "Vrai", "صح."], ["(V/F) L'ethos doit toujours être présent comme fondement.", "Vrai", "صح."], ["(V/F) Il existe une recette unique pour équilibrer ethos, pathos et logos.", "Faux", "خطأ."], ["(V/F) La narration d'anecdotes est une technique pour susciter l'émotion.", "Vrai", "صح."], ["(V/F) Le non-verbal n'intervient jamais dans l'impact émotionnel d'un discours oral.", "Faux", "خطأ."], ["(V/F) Les lois et règlements ne peuvent pas servir de preuves dans le logos.", "Faux", "خطأ."], ["(V/F إضافي) Le kairos correspond à la mesure chronologique objective du temps.", "Faux (chronos)", "خطأ: الكرونوس هو الزمن الكرونولوجي."]];
+const E = [[["Les trois piliers du contexte ?", "Orateur, auditoire, sujet", "Syntaxe, lexique, ponctuation", "Passé, présent, futur", "Audio, vidéo, texte"], ["L’élément sans doute le plus important ?", "L’auditoire", "Le lieu", "Le microphone", "La durée"], ["Le kairos désigne :", "Le moment opportun", "L’heure de l’horloge", "Le nombre de mots", "La taille de la salle"], ["L’ethos pré-établi est :", "La réputation avant de parler", "Les gestes", "Les statistiques finales", "Le ton de la conclusion"], ["De la règle au cas particulier :", "Déductif", "Inductif", "Analogie", "Émotionnel"], ["Des cas à la conclusion générale :", "Inductif", "Déductif", "Analogie", "Sophistique"], ["Interaction directe et langage corporel :", "L’oral direct", "L’écrit", "L’affiche", "Le rapport PDF"], ["L’avantage de l’écrit ?", "Précision et relecture", "Impact du visage", "Réactions immédiates", "Brièveté obligatoire"], ["Un discours naît dans le vide.", "F"], ["Chronos est chronologique, kairos est opportun.", "V"], ["Le lieu dicte la formalité et le ton.", "V"], ["Le pathos est nécessairement manipulatoire.", "F"]], [["L’ethos construit est :", "L’image bâtie pendant le discours", "Un ancien diplôme", "La salle", "L’affiche"], ["« Gérer un pays, c’est piloter un navire » :", "Analogie", "Déduction", "Induction", "Statistique"], ["Un impact immédiat et émotionnel :", "Le visuel", "Le long email", "Le code de loi", "Le dictionnaire"], ["Les codes du numérique ?", "Format, rapidité, brièveté", "Cinquante pages", "Aucune image", "Aucune interaction"], ["Face à un auditoire hostile, d’abord :", "Des points d’accord", "Des insultes", "Ignorer les faits", "Parler vite"], ["N’est PAS une preuve du logos :", "Les rumeurs", "Les statistiques", "Les experts", "Les lois"], ["Un langage connotatif, c’est :", "Des expressions chargées d’émotion", "Des chiffres neutres", "Aucune image", "Aucun adjectif"], ["Le fondement toujours présent :", "L’ethos", "L’humour", "L’exagération", "Le silence"], ["Un message parfait au mauvais moment est inefficace.", "V"], ["Al-Azhar et le Patriarcat copte illustrent le symbolisme du lieu.", "V"], ["L’humour s’utilise sans aucune prudence.", "F"], ["Les témoignages d’experts relèvent du logos.", "V"]], [["Un sujet controversé exige :", "Plus de précautions et de preuves", "Aucune preuve", "Seulement des lois", "Rien de différent"], ["Âge et éducation de l’auditoire déterminent :", "Vocabulaire et arguments", "La taille de la salle", "Rien", "La fin de l’ethos"], ["« Tout citoyen paie ; vous l’êtes ; donc payez » :", "Déductif", "Inductif", "Analogie", "Pathos"], ["« Trois enquêtes concordent, donc c’est national » :", "Inductif", "Déductif", "Analogie", "Hyperbole"], ["Une règle éthique du pathos :", "Ne pas masquer le manque d’arguments", "Exploiter la haine", "Annuler le jugement", "Cacher les faits"], ["Parler de liberté juste après une oppression :", "Kairos", "Chronos", "Ethos pré-établi", "Écrit"], ["Pour bâtir son ethos :", "Expertise, sincérité, respect du public", "Crier et menacer", "Ignorer le public", "Répandre des rumeurs"], ["Raconter des anecdotes, c’est :", "La narration", "La déduction", "La législation", "La statistique"], ["Pour Aristote, la rhétorique est centrée sur l’orateur.", "F"], ["L’auditoire peut être favorable, hostile, indifférent ou neutre.", "V"], ["Solidarité, liberté et justice servent le pathos.", "V"], ["Le non-verbal n’a aucun rôle dans le pathos.", "F"]], [["Ignorer le contexte, c’est risquer :", "Un message inefficace", "Convaincre trop vite", "Gagner le kairos", "Être plus clair"], ["Nombres, pourcentages et sondages :", "Statistiques", "Narration", "Questions rhétoriques", "Euphémisme"], ["La question rhétorique dans le pathos :", "Fait réfléchir et émeut", "Demande une réponse", "Remplace les lois", "Coupe la parole"], ["L’écrit manque d’immédiateté car :", "Il n’a ni voix ni corps", "Il est illisible", "Il n’a pas de logique", "On ne le relit pas"], ["Amplifier ou atténuer l’émotion :", "Hyperbole et euphémisme", "Déduction et induction", "Chronos et kairos", "Oral et numérique"], ["La troisième règle éthique du pathos :", "Ne pas détourner de la raison", "Ne rien raconter", "Taire les émotions", "Bannir la métaphore"], ["La cohérence paroles-actes, c’est :", "Aligner ce qu’on dit et fait", "La même police", "Le même sujet", "La répétition"], ["Dimension spatiale et symbolique :", "Le lieu", "Le chronos", "L’induction", "La statistique"], ["Il existe une recette unique d’équilibre des trois preuves.", "F"], ["Les faits vérifiables relèvent du logos.", "V"], ["Un sujet non controversé permet plus d’ornement.", "V"], ["Blogs et podcasts n’ont aucun code.", "F"]], [["Un orateur inconnu doit :", "Tout miser sur son ethos construit", "Renoncer à convaincre", "Renoncer au logos", "N’user que du pathos"], ["L’analogie persuade car elle :", "Rend le complexe concret", "Prouve mathématiquement", "Supprime les faits", "Repose sur la peur"], ["En politique, le kairos est :", "La fenêtre d’opportunité", "La durée des phrases", "Un sentiment", "Le synonyme de chronos"], ["Précision et impact s’obtiennent par :", "Écrit ou oral avec du visuel", "L’écrit seul", "Le silence", "Des chiffres bruts"], ["Pourquoi pas d’émotion brutale devant un public hostile ?", "Elle ravive les tensions", "Il est sans émotions", "Le logos est interdit", "Il n’y a pas de kairos"], ["Les trois modes touchent :", "Raison, émotion et confiance", "Le seul décor", "La seule publicité", "La fin de la morale"], ["Le pathos devient manipulatoire quand il :", "Annule le jugement et cache le vide logique", "Contient un adjectif", "Ne fait pas peur", "Cite une valeur"], ["Lois et règlements sont :", "Des preuves du logos", "Du pathos pur", "Un médium visuel", "Un substitut de l’ethos"], ["Le contexte façonne création, réception et efficacité.", "V"], ["Un bon ethos pré-établi dispense de le construire.", "F"], ["« Des flammes dévorantes » est un langage connotatif.", "V"], ["Gérer les objections est crucial si le sujet est controversé.", "V"]], [["Une référence inconnue du public :", "Affaiblit l’adhésion", "Est toujours utile", "Ne dépend pas du public", "Ne sert qu’à l’écrit"], ["Une induction sur trop peu de cas donne :", "Une généralisation hâtive", "Trop de statistiques", "Trop de neutralité", "Moins d’oralité"], ["Le symbolisme du lieu :", "Transmet son autorité à la parole", "Dispense de parler", "Remplace le logos", "Rend numérique"], ["Le non-verbal sert le pathos car :", "Voix et gestes transmettent l’émotion", "Il a des pourcentages", "Il s’écrit en chiffres", "Il remplace les mots"], ["Citer des rapports et une anecdote :", "Articule logos et pathos", "Manipule", "Oublie le sujet", "Rejette Aristote"], ["Les réseaux sociaux imposent :", "Formats courts, visuels, rapides", "La fin de la persuasion", "La fin de l’auditoire", "De longs essais"], ["Peur et haine sont surveillées car :", "Elles peuvent pousser à la violence", "Elles n’existent pas", "Elles sont hors dictionnaire", "Elles sont du logos"], ["L’équilibre des preuves montre que la rhétorique :", "S’adapte au contexte et au public", "Exige 33 % chacune", "Peut ôter l’ethos", "Se contente du pathos"], ["Le lieu ne concerne que les discours en plein air.", "F"], ["Appeler à la solidarité est un levier légitime.", "V"], ["La déduction va des cas vers la loi générale.", "F"], ["L’indignation peut servir l’adhésion.", "V"]]];
+const T = [["ما ركائز السياق البلاغي الثلاث؟", "ما أهم عنصر في السياق؟", "ما هو الكايروس؟", "ما الإيثوس المسبق؟", "أي استدلال ينتقل من القاعدة إلى الحالة؟", "أي استدلال ينتقل من الحالات إلى القاعدة؟", "أي وسيط يتيح تفاعلاً مباشراً ولغة جسد؟", "ما ميزة المكتوب؟", "الخطاب يولد من فراغ.", "الكرونوس زمن الساعة والكايروس اللحظة المناسبة.", "المكان يحدد درجة الرسمية والنبرة.", "الباثوس تلاعب بالضرورة."], ["ما الإيثوس المبني؟", "ما نوع «إدارة البلد كقيادة سفينة»؟", "أي وسيط أثره فوري وعاطفي؟", "ما سمات الوسائط الرقمية؟", "بم تبدأ مع جمهور معادٍ؟", "ما الذي ليس من أدلة اللوغوس؟", "ما معنى اللغة الإيحائية؟", "ما الأساس الذي يجب حضوره دائماً؟", "الرسالة الجيدة في وقت خاطئ لا تنجح.", "الأزهر والبطريركية مثالان لرمزية المكان.", "تستعمل الفكاهة دون أي حذر.", "شهادات الخبراء من أدلة اللوغوس."], ["ما الفرق بين الموضوع الخلافي وغيره؟", "ما أثر صفات الجمهور؟", "ما نوع استدلال دفع الضرائب على كل مواطن؟", "ما نوع تعميم ثلاثة استطلاعات؟", "أي قاعدة من أخلاقيات الباثوس؟", "خطاب عن الحرية بعد حدث قمعي مثال على:", "كيف تبني الإيثوس؟", "سرد القصص في الباثوس يسمى:", "أرسطو يركز على الخطيب لا الجمهور.", "الجمهور قد يكون مؤيداً أو معادياً أو محايداً.", "من قيم الباثوس التضامن والحرية والعدالة.", "لا دور للتواصل غير اللفظي."], ["ما خطر تجاهل السياق؟", "أي دليل يشمل النسب والاستطلاعات؟", "ما دور الاستفهام البلاغي؟", "لماذا ينقص المكتوب الأثر الفوري؟", "ما الأسلوبان المكبر والمخفف للانفعال؟", "ما القاعدة الأخلاقية الثالثة؟", "ما معنى اتساق الأقوال والأفعال؟", "ما الذي يفرض بعداً مكانياً ورمزياً؟", "توجد وصفة رياضية واحدة للتوازن.", "الحقائق القابلة للتحقق من اللوغوس.", "الموضوع غير الخلافي يتيح زخرفة أكثر.", "المدونات والبودكاست بلا قواعد."], ["لماذا الإيثوس المبني حاسم لخطيب مجهول؟", "لماذا القياس مقنع؟", "ما الفرق العملي بين الكايروس والكرونوس؟", "ما الجمع الذي يعطي دقة وأثراً؟", "لماذا لا تبدأ بالعاطفة مع جمهور معادٍ؟", "لماذا ليست الأنماط الثلاثة حيلاً؟", "ما حد الباثوس المتلاعب؟", "ما دور القوانين في الحجاج؟", "السياق يؤثر في الإنتاج والتلقي والفعالية.", "الإيثوس المسبق يغني عن البناء.", "«النيران الملتهمة» لغة إيحائية.", "الاعتراضات مهمة في الموضوع الخلافي."], ["لماذا تهم المراجع الثقافية؟", "ما خطر الاستقراء من حالات قليلة؟", "كيف تؤثر رمزية المكان على الإيثوس؟", "لماذا غير اللفظي من الباثوس؟", "ماذا يفعل من يجمع التقارير والقصة الشخصية؟", "كيف غيرت الشبكات البلاغة؟", "لماذا يراقب استغلال الخوف والكراهية؟", "ماذا يعني أن الفن في توازن الأدلة؟", "المكان يخص خطب الهواء الطلق فقط.", "الدعوة للتضامن رافعة مشروعة للباثوس.", "الاستنباط ينتقل من الحالات إلى القانون.", "السخط على الظلم قد يخدم التأييد."]];
+const KEY = "ling3_v2";
+let st = { lang: 0, g: 0, mode: "qa", a: {}, done: {}, col: {}, y: 0 };
+try { Object.assign(st, JSON.parse(localStorage.getItem(KEY)) || {}); } catch(e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e) {} };
+const $ = i => document.getElementById(i);
+const el = (tag, cls, html, p) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; if (p) p.append(e); return e; };
+const L = (f, a) => st.lang ? a : f;
+const btn = (t, f, p, cls = "") => { const b = el("button", cls, "", p); b.textContent = t; b.onclick = f; return b; };
+
+function toggleSec(id) {
+  const sec = $(id); if (!sec) return;
+  const isCol = sec.classList.toggle("collapsed");
+  if (!st.col) st.col = {};
+  st.col[id] = isCol; save();
+}
+function openSec(id) {
+  const sec = $(id); if (!sec) return;
+  sec.classList.remove("collapsed");
+  if (!st.col) st.col = {};
+  st.col[id] = false; save();
+}
+function applyCollapsed() {
+  if (!st.col) st.col = {};
+  ["videos","study","exam"].forEach(id => {
+    const sec = $(id);
+    if (sec) sec.classList.toggle("collapsed", !!st.col[id]);
+  });
+}
+
+function videos() {
+  $("vids").innerHTML = "";
+  VIDS.forEach(([frT, arT, id]) => {
+    const t = st.lang ? arT : frT;
+    el("div", "box", `<iframe class="player" src="https://www.youtube.com/embed/${id}?playsinline=1&rel=0" title="${t}" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><h3>${t}</h3><a class="btn" target="_blank" rel="noopener" href="https://youtu.be/${id}">${L("Ouvrir sur YouTube","المشاهدة على يوتيوب")}</a>`, $("vids"));
+  });
+}
+
+function chrome() {
+  document.documentElement.lang = L("fr", "ar");
+  document.documentElement.dir = L("ltr", "rtl");
+  document.querySelectorAll("[data-t]").forEach(e => e.textContent = e.dataset.t.split("|")[st.lang]);
+  $("lang").textContent = L("عربي", "FR");
+  $("nav").innerHTML = "";
+  [["Vidéos|الفيديوهات","videos"],["Cours|الشرح","study"],["Examen|الامتحان","exam"]].forEach(([t,i]) =>
+    btn(t.split("|")[st.lang], () => { openSec(i); $(i).scrollIntoView(); }, $("nav"))
+  );
+}
+document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => { openSec(b.dataset.go); $(b.dataset.go).scrollIntoView(); });
+$("lang").onclick = () => { st.lang = 1 - st.lang; chrome(); videos(); study(); exam(); save(); };
+
+function study() {
+  const V = $("sv"); V.innerHTML = "";
+  const r = el("div", "row no-print", "", V);
+  btn(L("Explication (Prose)", "شرح مكتوب"), () => { st.mode = "notes"; save(); study(); }, r, st.mode === "notes" ? "main" : "");
+  btn(L(`Banque Q&A (${QA.length})`, `بنك الأسئلة (${QA.length})`), () => { st.mode = "qa"; save(); study(); }, r, st.mode === "qa" ? "main" : "");
+  btn(L("Enregistrer en PDF", "حفظ / طباعة PDF"), () => window.print(), r);
+  if (st.mode === "notes") {
+    S.forEach(([f,a,fx,ax], i) => {
+      el("div", "box", `<h3><bdi lang="fr">${i+1}. ${f}</bdi>${st.lang ? " / " + a : ""}</h3><p class="fr" lang="fr">${fx}</p>${st.lang ? `<p dir="rtl">${ax}</p>` : ""}`, V);
+    });
+  } else {
+    QA.forEach(([frQ, frA, arT], i) => {
+      el("div", "box", `<p class="fr" lang="fr"><b>${i+1}. ${frQ}</b></p><p class="fr qa-ans" lang="fr">→ ${frA}</p>${st.lang ? `<p class="qa-ar" dir="rtl">${arT}</p>` : ""}`, V);
+    });
+  }
+}
+
+let names; const need = {2:0, 4:2};
+const count = g => E[g].filter((q,n) => st.a[g+"-"+n]).length;
+const mark = () => E.forEach((q,g) => { if (count(g) == E[g].length) st.done[g] = 1; });
+const locked = g => g in need && !st.done[need[g]];
+let sure = 0;
+function keep(f) { const y = scrollY; f(); exam(); scrollTo({top:y,behavior:"instant"}); save(); }
+function openLevel(g) { st.g = g; sure = 0; exam(); $("exam").scrollIntoView(); save(); }
+function exam() {
+  names = L(["Débutant","Intermédiaire","Avancé"],["مبتدئ","متوسط","متقدم"]).flatMap(n => [n+" 1", n+" 2"]);
+  mark(); if (locked(st.g)) st.g = 0;
+  const g = st.g, V = $("ev"); V.innerHTML = "";
+  let good = 0; const info = el("div", "box", "", V);
+  E[g].forEach((q, n) => {
+    const id = g+"-"+n, tf = q.length == 2;
+    let o = tf ? ["Vrai","Faux"] : q.slice(1);
+    const right = tf ? (q[1]=="V" ? "Vrai" : "Faux") : q[1];
+    if (!tf) { const k = (n*3+g)%4; o = o.slice(k).concat(o.slice(0,k)); }
+    const c = el("div", "box fr", `<b>${n+1}. ${q[0]}</b>` + L("", `<p dir="rtl">${(T[g]&&T[g][n])||""}</p>`), V);
+    const p = st.a[id]; if (p == right) good++;
+    o.forEach(x => {
+      const b = btn(p && x==right ? "✓ "+x : p==x ? "✗ "+x : x, () => keep(() => st.a[id] = x), c, "opt"+(p ? (x==right ? " ok" : x==p ? " no" : "") : ""));
+      b.disabled = !!p;
+    });
+  });
+  info.innerHTML = `<h3>${names[g]}</h3>${L("Répondues","أجبت")} ${count(g)}/${E[g].length}, ${L("correctes","الصحيح")} ${good}`;
+  const next = g==0 ? 2 : g==2 ? 4 : 0;
+  if (next && st.done[g]) btn(`${L("Ouvrir","افتح")} ${names[next]}`, () => openLevel(next), el("div","row","",V), "btn main");
+  el("h3", "", L("Niveaux","المراحل"), V);
+  const grid = el("div", "grid", "", V);
+  names.forEach((t, i) => {
+    const K = locked(i);
+    const b = btn((K?"🔒 ":st.done[i]?"✅ ":"🔓 ")+t, () => openLevel(i), grid, "stage");
+    b.disabled = K; b.setAttribute("aria-pressed", i==g);
+    el("small", "", K ? `${L("Terminez","أجب عن كل أسئلة")} ${names[need[i]]} (${count(need[i])}/${E[need[i]].length})` : (i%2 ? L("Facultatif","اختيارية") : L("Principal","أساسية")), b);
+  });
+  const r = el("div", "row no-print", "", V);
+  [[L("Recommencer ce niveau","أعد هذه المرحلة"),1],[L("Tout réinitialiser","تصفير الكل وقفل المراحل"),2]].forEach(([t,k]) =>
+    btn(sure==k ? L("Appuyez encore pour confirmer","اضغط مرة أخرى للتأكيد") : t, () => {
+      if (sure != k) return keep(() => sure = k);
+      sure = 0;
+      if (k==2) { st.a={}; st.done={}; st.g=0; } else { Object.keys(st.a).forEach(x => { if (x.startsWith(g+"-")) delete st.a[x]; }); }
+      exam(); $("exam").scrollIntoView(); save();
+    }, r)
+  );
+}
+
+applyCollapsed(); chrome(); videos(); study(); exam();
+</script>
+</body>
+</html>
