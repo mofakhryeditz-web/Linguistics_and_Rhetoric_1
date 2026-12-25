@@ -195,7 +195,7 @@ const $=i=>document.getElementById(i);
 const el=(tag,cls,html,p)=>{const e=document.createElement(tag);e.className=cls;e.innerHTML=html||"";p.append(e);return e};
 const L=(f,a)=>st.lang?a:f;
 const btn=(t,f,p,cls="")=>{const b=el("button",cls,"",p);b.textContent=t;b.onclick=f;return b};
-function videos(){$("vids").innerHTML="";[["Vidéo 1 : Les figures de style|الفيديو 1: محسنات الأسلوب","Fb7QWl41wYI"],["Vidéo 2 : Persuasion, manipulation et sophismes|الفيديو 2: الإقناع والتلاعب والمغالطات","YmU4u8dWbDo"]].forEach(([n,id])=>{const t=n.split("|")[st.lang];
+function videos(){$("vids").innerHTML="";[["Vidéo 1 : Les figures de style|الفيديو 1: محسنات الأسلوب","VsrYWwaNLN0"],["Vidéo 2 : Persuasion, manipulation et sophismes|الفيديو 2: الإقناع والتلاعب والمغالطات","BjVPSrdBtaI"]].forEach(([n,id])=>{const t=n.split("|")[st.lang];
 if(window.claude){el("a","video",`<span class="play">▶</span><b>${t}</b><small>${L("Cliquez pour regarder sur YouTube","اضغط للمشاهدة على يوتيوب")}</small>`,$("vids")).href="https://youtu.be/"+id}else el("div","box",`<iframe class="player" src="https://www.youtube.com/embed/${id}?playsinline=1&rel=0" title="${t}" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><h3>${t}</h3><a class="btn" target="_blank" rel="noopener" href="https://youtu.be/${id}">${L("Ouvrir sur YouTube","المشاهدة على يوتيوب")}</a>`,$("vids"))});
 $("vids").querySelectorAll?.("a.video").forEach(a=>{a.target="_blank";a.rel="noopener"})}
 function chrome(){document.documentElement.lang=L("fr","ar");document.documentElement.dir=L("ltr","rtl");
