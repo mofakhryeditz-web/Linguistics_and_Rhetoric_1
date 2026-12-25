@@ -1,243 +1,227 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>لغويات وبلاغة: الجزء الثاني</title>
-
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0a0e14;--card:#10151e;--ink:#f3f6fa;--mut:#93a0b4;--edge:#222b39;--cy:#43bfdc;--navy:#08131c;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+:root{color-scheme:dark;--bg:#0a0e14;--card:#10151e;--ink:#f3f6fa;--mut:#93a0b4;--edge:#222b39;--cy:#43bfdc;--navy:#08131c;--ok:#12573c;--no:#6b2630;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(62px + env(safe-area-inset-top,0px))}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,Tajawal,sans-serif}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--edge)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(10,14,20,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--edge)}
 .bar,main{max-width:920px;margin:auto;padding:10px 16px}
 header .bar{display:flex;flex-wrap:nowrap;gap:6px;padding:6px 10px;align-items:center;justify-content:space-between}
 .logo{width:30px;height:30px;border-radius:8px;background:var(--cy);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:.82rem;flex-shrink:0}
-.nav-compact{display:flex;flex-wrap:nowrap;gap:4px;margin:0;align-items:center;overflow-x:auto}
-.nav-compact button{padding:4px 8px;font-size:.76rem;border-radius:7px;white-space:nowrap}
+.nav-compact{display:flex;flex-wrap:nowrap;gap:4px;margin:0;align-items:center;overflow-x:auto;scrollbar-width:none}
+.nav-compact::-webkit-scrollbar{display:none}
+.nav-compact button{padding:4px 8px;font-size:.76rem;border-radius:7px;white-space:nowrap;flex-shrink:0}
 header #lang{padding:4px 9px;font-size:.76rem;border-radius:7px;flex-shrink:0;margin-inline-start:auto}
 small{color:var(--mut)}
-.hero{margin:32px 0;padding:clamp(20px,5vw,40px);border:1px solid var(--edge);border-radius:24px;background:radial-gradient(circle at 100% 0,#43bfdc1f,transparent 45%),var(--card)}
+.hero{margin:24px 0 32px;padding:clamp(20px,5vw,38px);border:1px solid var(--edge);border-radius:24px;background:radial-gradient(circle at 100% 0,#43bfdc1f,transparent 45%),var(--card)}
 .pill{display:inline-block;border:1px solid #43bfdc55;background:#43bfdc14;color:var(--cy);border-radius:99px;padding:2px 14px;font-size:.8rem;font-weight:600}
-h1{font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.35;margin:16px 0 10px;font-weight:800}h1 span{display:block;color:var(--cy)}
-.sec{display:block;color:var(--cy);font-weight:800;font-size:.8rem;margin-top:48px}h2{margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid var(--edge)}h3{margin:4px 0;font-size:1.05rem}p{margin:6px 0}
-.row{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
-button,.btn{display:inline-block;font:600 .95rem/1.6 Inter,Tajawal,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--edge);border-radius:10px;padding:8px 16px;cursor:pointer;text-decoration:none}
-button[aria-pressed=true],.main{background:var(--cy);color:var(--navy);border-color:var(--cy)}:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
-.box{background:var(--card);border:1px solid var(--edge);border-radius:16px;padding:16px;margin:14px 0}.fr{direction:ltr;text-align:left}
+h1{font-size:clamp(1.5rem,5vw,2.2rem);line-height:1.35;margin:14px 0 8px;font-weight:800}h1 span{display:block;color:var(--cy)}
+.sec{display:block;color:var(--cy);font-weight:800;font-size:.78rem;margin-top:42px;letter-spacing:.05em}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;user-select:none;padding-bottom:12px;border-bottom:1px solid var(--edge);margin:0 0 14px}
+.sec-head h2{margin:0;padding:0;border:0;font-size:1.35rem}
+.sec-arrow{background:var(--card);border:1px solid var(--edge);color:var(--cy);width:32px;height:32px;border-radius:8px;display:grid;place-items:center;font-size:1rem;transition:transform .2s ease;flex-shrink:0;padding:0;cursor:pointer}
+.sec-head:hover .sec-arrow{background:#1e293b}
+section.collapsed .sec-arrow{transform:rotate(-90deg)}
+section.collapsed .sec-body{display:none!important}
+h3{margin:4px 0;font-size:1.03rem}p{margin:6px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;align-items:center}
+button,.btn{display:inline-block;font:600 .92rem/1.5 Inter,Tajawal,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--edge);border-radius:10px;padding:7px 14px;cursor:pointer;text-decoration:none}
+button[aria-pressed=true],.main{background:var(--cy);color:var(--navy);border-color:var(--cy)}:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+.box{background:var(--card);border:1px solid var(--edge);border-radius:16px;padding:15px;margin:12px 0}.fr{direction:ltr;text-align:left}
 .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.video{aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:16px;border-radius:18px;border:2px solid var(--cy);background:radial-gradient(circle at 50% 0,#43bfdc55,transparent 60%),#08131c;color:#fff;text-decoration:none}
-.video b{font-size:1.05rem;color:#fff}.video small{color:var(--cy)}.play{background:#e62117;color:#fff;border-radius:14px;padding:6px 24px;font-size:1.4rem}
 .player{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
-.opt{display:block;width:100%;margin-top:8px;text-align:left;font-weight:400}.opt:disabled{cursor:default;color:var(--ink)}.ok{background:#12573c}.no{background:#6b2630}
-.stage{text-align:start}.stage small{display:block;color:inherit}.stage:disabled{opacity:.55;cursor:not-allowed}summary{cursor:pointer;font-weight:600}
+.opt{display:block;width:100%;margin-top:8px;text-align:left;font-weight:400;padding:8px 12px}.opt:disabled{cursor:default;color:var(--ink)}
+.ok{background:var(--ok)!important;border-color:#1a7a53!important}.no{background:var(--no)!important;border-color:#9e3746!important}
+.stage{text-align:start}.stage small{display:block;color:inherit}.stage:disabled{opacity:.55;cursor:not-allowed}
+.qa-ans{color:var(--cy);font-weight:600;margin-top:4px}.qa-ar{color:#cbd5e1;font-size:.94rem;margin-top:4px}
 .pdf{position:fixed;left:-9999px;top:0;width:700px;background:#fff;color:#08131c;padding:0 20px}.pdf>div{padding:12px 0;border-bottom:2px solid #43bfdc}
-</style></head><body>
-<header><div class="bar"><div class="logo">LR</div><nav class="nav-compact" id="nav"></nav><button id="lang"></button></div></header>
-<main><div class="hero"><span class="pill" data-t="Université de Béni-Suef, Faculté des Lettres, Département de français|جامعة بني سويف، كلية الآداب، قسم اللغة الفرنسية"></span>
-<h1><bdi data-t="Cours de linguistique et de rhétorique|مقرر اللغويات والبلاغة"></bdi><span data-t="Partie 2 : La rhétorique et l’art du bien dire|الجزء الثاني: البلاغة وفن حسن القول"></span></h1>
-<p><small data-t="4ème année, 2026-2027. Présenté par : Dr. Yasmine Mohamed Bacha|الفرقة الرابعة، 2026-2027. دكتورة المادة: د. ياسمين محمد باشا"></small></p>
-<div class="row"><button class="main" data-go="videos" data-t="Commencer par les vidéos|ابدأ بالفيديوهات"></button><button data-go="exam" data-t="Accéder à l’examen (72 questions)|ادخل الامتحان (72 سؤال)"></button></div></div>
-<section id="videos"><span class="sec">SECTION 1</span><h2 data-t="Vidéos du cours|فيديوهات المقرر"></h2><div class="grid" id="vids"></div></section>
-<section id="study"><span class="sec">SECTION 2</span><h2 data-t="Cours écrit|الشرح المكتوب"></h2><div id="sv"></div></section>
-<section id="exam"><span class="sec">SECTION 3</span><h2 data-t="Examen|الامتحان"></h2><div id="ev"></div></section></main>
+@media print{header,.no-print,.sec-arrow{display:none!important}body{background:#fff;color:#000}.box{border-color:#ccc;background:#fff;color:#000}section.collapsed .sec-body{display:block!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="logo">LR</div>
+    <nav class="nav-compact" id="nav"></nav>
+    <button id="lang">FR</button>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <span class="pill" data-t="Université de Béni-Suef, Faculté des Lettres, Département de français|جامعة بني سويف، كلية الآداب، قسم اللغة الفرنسية"></span>
+    <h1>
+      <bdi data-t="Cours de linguistique et de rhétorique|مقرر اللغويات والبلاغة"></bdi>
+      <span data-t="Partie 2 : La rhétorique et l’art du bien dire|الجزء الثاني: البلاغة وفن حسن القول"></span>
+    </h1>
+    <p><small data-t="4ème année, 2026-2027. Présenté par : Dr. Yasmine Mohamed Bacha|الفرقة الرابعة، 2026-2027. دكتورة المادة: د. ياسمين محمد باشا"></small></p>
+    <div class="row">
+      <button class="main" data-go="videos" data-t="Commencer par les vidéos|ابدأ بالفيديوهات"></button>
+      <button data-go="exam" data-t="Accéder à l’examen (72 questions)|ادخل الامتحان (72 سؤال)"></button>
+    </div>
+  </div>
+
+  <section id="videos">
+    <span class="sec">SECTION 1</span>
+    <div class="sec-head" onclick="toggleSec('videos')">
+      <h2 data-t="Vidéos du cours|فيديوهات المقرر"></h2>
+      <button type="button" class="sec-arrow" aria-label="Toggle">▾</button>
+    </div>
+    <div class="sec-body">
+      <div class="grid" id="vids"></div>
+    </div>
+  </section>
+
+  <section id="study">
+    <span class="sec">SECTION 2</span>
+    <div class="sec-head" onclick="toggleSec('study')">
+      <h2 data-t="Cours écrit &amp; Banque Q&amp;A|الشرح المكتوب وبنك الأسئلة"></h2>
+      <button type="button" class="sec-arrow" aria-label="Toggle">▾</button>
+    </div>
+    <div class="sec-body">
+      <div id="sv"></div>
+    </div>
+  </section>
+
+  <section id="exam">
+    <span class="sec">SECTION 3</span>
+    <div class="sec-head" onclick="toggleSec('exam')">
+      <h2 data-t="Examen|الامتحان"></h2>
+      <button type="button" class="sec-arrow" aria-label="Toggle">▾</button>
+    </div>
+    <div class="sec-body">
+      <div id="ev"></div>
+    </div>
+  </section>
+</main>
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script>
-const S=`Qu’est-ce que la rhétorique ?|ما هي البلاغة؟|L’art de convaincre et de persuader par le langage : une pratique (bien parler, structurer) et un outil de persuasion.|فن الإقناع والاستمالة عبر اللغة: ممارسة لحسن الكلام وأداة للتأثير.
-Convaincre et persuader|الإقناع والاستمالة|Convaincre agit par l’esprit (raison, preuves, faits). Persuader agit par le cœur (émotions, imaginaire). Les deux leviers sont complémentaires.|الإقناع يخاطب العقل بالبراهين، والاستمالة تخاطب القلب بالمشاعر، وهما متكاملان.
-La triade d’Aristote|ثلاثية أرسطو|Ethos : la crédibilité de l’orateur. Pathos : les émotions de l’auditoire. Logos : les arguments et la structure du discours.|الإيثوس: مصداقية الخطيب. الباثوس: مشاعر الجمهور. اللوغوس: الحجج وبنية الخطاب.
-L’exemple du maire|مثال رئيس البلدية|Ethos : maire depuis dix ans, ancien enseignant. Pathos : des enfants grelottent dans des préfabriqués. Logos : 30 % de naissances en plus, sans hausse d’impôts.|الإيثوس: عمدة منذ عشر سنوات ومعلم سابق. الباثوس: أطفال يرتجفون من البرد. اللوغوس: المواليد زادت 30% دون رفع الضرائب.
-L’art du « bien dire »|فن حسن القول|La forme au service du fond. La clarté est la première qualité de l’éloquence, avec l’adaptation au public, au sujet et à la situation.|الشكل في خدمة المضمون، والوضوح أول صفات الفصاحة، مع مراعاة الجمهور والموضوع والموقف.
-Les cinq canons|القواعد الخمس|Inventio (trouver les arguments), Dispositio (les organiser), Elocutio (le style), Memoria (mémoriser), Actio (voix et gestes).|إيجاد الحجج، ثم ترتيبها، ثم صياغتها بأسلوب، ثم حفظها، ثم إلقاؤها بالصوت والإيماءات.
-Un outil critique|أداة للنقد|Décoder les messages, identifier les intentions, évaluer l’efficacité, se protéger de la manipulation.|فك شفرة الرسائل، وكشف النوايا، وتقييم الفعالية، والحماية من التلاعب.`.split("\n").map(l=>l.split("|"));
-const E=`La définition de la rhétorique ?|L’art de convaincre et de persuader|La science des sons|L’étude de l’orthographe|L’histoire du latin
-« Convaincre », c’est :|Faire appel à la raison et aux preuves|Toucher la peur|Raconter une blague|Parler très fort
-« Persuader », c’est :|Toucher la sensibilité et les émotions|Citer des statistiques neutres|Corriger la grammaire|Utiliser des équations
-La triade d’Aristote ?|Ethos, pathos, logos|Syntaxe, morphologie, sémantique|Sujet, verbe, complément|Passé, présent, futur
-L’ethos est lié :|À l’orateur|Au lieu physique|À la durée|Au support papier
-La première qualité de l’éloquence ?|La clarté|Le style pompeux|La longueur|L’obscurité
-Trouver les arguments, c’est :|Inventio|Actio|Memoria|Elocutio
-La voix et la gestuelle relèvent de :|Actio|Dispositio|Inventio|Memoria
-Le pathos a trait à l’auditoire et à ses émotions.|V
-Le logos est lié à la structure et au raisonnement.|V
-« Bien dire » signifie parler de manière pompeuse.|F
-La memoria est moins pertinente grâce aux aides visuelles.|V
-#« En tant que maire et ancien enseignant » représente :|L’ethos|Le pathos|Le logos|L’ironie
-« Accepterons-nous que nos enfants grelottent ? » représente :|Le pathos|L’ethos|Le logos|La syntaxe
-« 30 % de naissances, sans hausse d’impôts » représente :|Le logos|L’ethos|Le pathos|L’hyperbole
-Organiser les arguments, c’est :|Dispositio|Inventio|Elocutio|Actio
-Exprimer les arguments avec style, c’est :|Elocutio|Inventio|Dispositio|Memoria
-Le public doit percevoir l’orateur comme :|Honnête, compétent, digne de confiance|Riche et célèbre|Agressif|Mystérieux
-Comme outil critique, la rhétorique permet de :|Décoder les messages et résister à la manipulation|Mémoriser des dates|Remplacer la grammaire|Traduire
-Les deux leviers complémentaires ?|Convaincre et persuader|Lire et écrire|Parler et se taire|Décrire et prescrire
-Les cinq canons sont hérités de l’Antiquité.|V
-Un discours politique s’écrit exactement comme un exposé scientifique.|F
-La rhétorique ne s’intéresse jamais à l’analyse.|F
-L’ornementation inclut figures, musicalité et lexique.|V
-#L’ordre des cinq canons ?|Inventio, Dispositio, Elocutio, Memoria, Actio|Actio, Memoria, Elocutio, Dispositio, Inventio|Elocutio, Inventio, Dispositio, Actio, Memoria|Dispositio, Inventio, Memoria, Actio, Elocutio
-Ethos / pathos / logos renvoient à :|Orateur / auditoire / discours|Auditoire / orateur / lieu|Lieu / temps / geste|Lexique / syntaxe / ponctuation
-« La forme au service du fond » signifie :|Le style renforce la pensée transmise|La beauté suffit sans idée|Supprimer les figures|Le fond ne compte pas
-Repérer les intentions cachées, c’est :|Identifier les intentions|Évaluer l’efficacité|Mémoriser|Adapter le ton
-« Sans augmenter vos impôts » sert à :|Lever une objection (logos)|Créer la pitié|Faire une métaphore|Menacer
-Évaluer l’efficacité permet de :|Juger si les objectifs sont atteints|Corriger l’orthographe|Compter les voyelles|Supprimer le pathos
-Un style fleuri sans clarté risque de :|Créer de l’ambiguïté|Convaincre trop vite|Renforcer le logos|Améliorer l’actio
-Quelles émotions relèvent du pathos ?|Pitié, peur, espoir, empathie|Calcul et division|Neutralité absolue|Grammaire et orthographe
-Le discours est pour elle une pratique et un outil de persuasion.|V
-Dans l’inventio, l’orateur prononce son discours.|F
-Comprendre la rhétorique aide à résister à la manipulation.|V
-Un discours efficace peut ignorer l’auditoire.|F
-#Dispositio et elocutio ?|L’une organise, l’autre formule avec style|Mémoire et voix|Elles sont identiques|L’elocutio précède l’inventio
-La triple dimension de la rhétorique ?|Art persuasif, théorie de l’argumentation, analyse critique|Sons, théâtre, dictionnaire|Grammaire, poésie, traduction|Marketing, informatique, statistiques
-Le pathos du maire est efficace car il :|Crée une image émouvante|Cite une loi|Établit son ancienneté|Calcule le budget
-Métaphores et anaphores relèvent de :|Elocutio|Memoria|Dispositio|Actio
-La musicalité de la phrase sert à :|Rendre le discours rythmé et mémorable|Remplacer les preuves|Allonger le texte|Cacher les intentions
-Décoder les messages concerne :|Politique, publicité, médias, débats|Les seuls romans|Les manuels de maths|Les appels privés
-La « prestance » désigne :|La posture, la voix et les gestes|Les synonymes|La bibliographie|Les diapositives
-Rappeler son expérience renforce :|L’ethos|Le pathos négatif|L’ironie|La syntaxe
-La rhétorique est réservée à la politique.|F
-Convaincre vise une adhésion rationnelle.|V
-Le pathos peut être ignoré, seuls les chiffres comptent.|F
-L’adaptation concerne langage, ton et style.|V
-#Convaincre et persuader sont complémentaires car :|L’un prouve, l’autre pousse à agir|Ils ne coexistent jamais|L’un vise les enfants|Ce sont des sons
-« Régler le problème pour dix ans » est du logos car :|C’est une déduction fondée sur des données|Il fait pleurer|Il rappelle la carrière|C’est une anaphore
-Elocutio et clarté ?|Le style sert la clarté sans être pompeux|Le style rend obscur|La clarté interdit les figures|L’elocutio est la mémoire
-Les canons sont une méthode complète car ils :|Vont de la conception à la performance|Remplacent la logique|Ne visent que l’écrit|Datent du XXIe siècle
-La fonction critique développe :|L’esprit critique et l’autonomie|L’obéissance aux médias|La fuite du débat|La mémoire des slogans
-Ethos, pathos et logos combinés visent :|Une adhésion confiante, rationnelle et émue|La confusion|Un texte sans but|Une attaque
-Dans un exposé scientifique, domine :|Le logos et la clarté|L’exagération|L’ironie agressive|La pitié
-La forme est liée à l’efficacité car :|Le choix des mots et du rythme agit sur l’adhésion|Seuls les poètes parlent|La forme remplace les faits|La grammaire est inutile
-Un ethos crédible repose seulement sur les diplômes.|F
-L’argumentation étudie les mécanismes de la preuve.|V
-Analyser une publicité révèle efficacité et intentions.|V
-Le logos concerne la peur ou la colère.|F
-#La dispositio sert le logos en :|Donnant une progression logique|Choisissant les vêtements|Supprimant les chiffres|Ajoutant des gestes
-Réduire l’éloquence aux grands mots, c’est :|Confondre ornement et clarté efficace|Maîtriser la triade|Appliquer l’inventio|Être critique
-Ce qui renforce pathos et ethos chez le maire :|Le possessif « nos enfants »|Le chiffre 30 %|« Études démographiques »|Le mot « impôts »
-Les figures de style sont :|Des outils de l’elocutio|Réservées à la memoria|Interdites|Un refus d’argumenter
-Étudier les intentions est central car un message :|Peut cacher un intérêt sous une apparence neutre|N’a jamais de but|Ignore la logique|N’a aucun sens
-La rhétorique unit pratique et théorie car elle :|Produit et analyse les discours|N’est que théorie|N’a pas de règles|Rejette l’argumentation
-Sans inventio, le discours :|Manque d’arguments|Devient inaudible|Est meilleur|Améliore la mémoire
-Évaluer le succès d’un message repose sur :|Ses choix rhétoriques et ses objectifs atteints|Les syllabes|La police|Le hasard
-La rhétorique classique ignore la voix et le corps.|F
-Le pathos peut mobiliser pitié, peur ou espoir.|V
-La clarté : un message compris sans ambiguïté.|V
-La rhétorique s’oppose à l’esprit critique.|F`.split("#").map(g=>g.trim().split("\n").map(l=>l.split("|")));
-const T=`ما التعريف الأساسي للبلاغة؟
-ماذا يعني «الإقناع العقلي»؟
-ماذا تعني «الاستمالة»؟
-ما عناصر ثلاثية أرسطو؟
-بماذا يرتبط الإيثوس؟
-ما أول صفات الفصاحة؟
-أي قاعدة تعني إيجاد الحجج؟
-أي قاعدة تخص الصوت والإيماءات؟
-الباثوس يتعلق بالجمهور ومشاعره.
-اللوغوس يرتبط ببنية الخطاب وقوة الاستدلال.
-حسن القول يعني الكلام المتكلف.
-الحفظ صار أقل أهمية بفضل الوسائل البصرية.#ماذا تمثل عبارة «بصفتي عمدة ومعلماً سابقاً»؟
-ماذا يمثل سؤال «أنقبل أن يرتجف أطفالنا؟»
-ماذا تمثل «زيادة المواليد 30% دون رفع الضرائب»؟
-أي قاعدة تنظم الحجج منطقياً؟
-أي قاعدة تعبر عن الحجج بأسلوب؟
-كيف يجب أن يرى الجمهور الخطيب؟
-ماذا تتيح البلاغة كأداة نقد؟
-ما الرافعتان المتكاملتان؟
-القواعد الخمس موروثة من العصور القديمة.
-يكتب الخطاب السياسي كالعرض العلمي تماماً.
-البلاغة تهتم بالإنتاج دون التحليل.
-الزخرفة تشمل المحسنات والموسيقية والمعجم.#ما الترتيب الصحيح للقواعد الخمس؟
-ما موضوع كل من الإيثوس والباثوس واللوغوس؟
-ماذا تعني «الشكل في خدمة المضمون»؟
-أي وظيفة نقدية تكشف النوايا الخفية؟
-ما دور «دون رفع الضرائب»؟
-ماذا يتيح تقييم فعالية الرسالة؟
-ما خطر الأسلوب المزخرف على حساب الوضوح؟
-أي مشاعر تخص الباثوس؟
-البلاغة تهتم بالخطاب ممارسةً وأداةَ إقناع.
-في الاختراع يلقي الخطيب خطابه.
-فهم البلاغة يساعد على مقاومة التلاعب.
-الخطاب الفعال يمكنه تجاهل الجمهور.#ما الفرق بين التنظيم والصياغة؟
-ما الأبعاد الثلاثة للبلاغة؟
-لماذا ينجح الباثوس في مثال العمدة؟
-المجاز والتكرار يخصان أي قاعدة؟
-ما دور موسيقية الجملة؟
-ما مجالات فك شفرة الرسائل؟
-ماذا يعني «الحضور» في الإلقاء؟
-تذكير الخطيب بخبرته يقوي:
-البلاغة حكر على الخطاب السياسي.
-الإقناع يطلب تأييداً عقلياً بالأدلة.
-يمكن تجاهل الباثوس لأن الإحصاءات تكفي.
-التكيف مع الجمهور يشمل اللغة والنبرة والأسلوب.#لماذا الإقناع والاستمالة متكاملان؟
-لماذا «حل المشكلة لعشر سنوات» لوغوس؟
-ما علاقة الصياغة بالوضوح؟
-لماذا القواعد الخمس منهجية كاملة؟
-ما الكفاءة التي تنميها الوظيفة النقدية؟
-ما نتيجة توازن الثلاثية؟
-ما الذي يغلب في العرض العلمي؟
-لماذا ترتبط الصيغة بالفعالية؟
-الإيثوس يقوم على الشهادات فقط.
-البلاغة الحديثة تدرس آليات البرهان.
-تحليل الإعلان يكشف النوايا والفعالية.
-اللوغوس يخص مشاعر الخوف والغضب.#كيف يسهم التنظيم في اللوغوس؟
-ما خطأ من يظن الفصاحة كلمات ضخمة؟
-ما الذي يقوي الباثوس والإيثوس معاً؟
-ما علاقة الصياغة بالمحسنات؟
-لماذا دراسة النوايا الخفية أساسية؟
-كيف تجمع البلاغة بين العمل والنظرية؟
-ماذا ينتج عن إهمال الاختراع؟
-على ماذا يقوم تقييم النجاح والفشل؟
-البلاغة القديمة تتجاهل الصوت والجسد.
-يمكن للخطاب استثارة الشفقة أو الخوف أو الأمل.
-الوضوح يعني فهم الرسالة دون لبس.
-البلاغة ترفض الفكر النقدي.`.split("#").map(g=>g.trim().split("\n"));
-const KEY="ling2";let st={lang:0,g:0,mode:0,a:{},done:{},y:0};
-try{Object.assign(st,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
-const $=i=>document.getElementById(i);
-const el=(tag,cls,html,p)=>{const e=document.createElement(tag);e.className=cls;e.innerHTML=html||"";p.append(e);return e};
-const L=(f,a)=>st.lang?a:f;
-const btn=(t,f,p,cls="")=>{const b=el("button",cls,"",p);b.textContent=t;b.onclick=f;return b};
-function videos(){$("vids").innerHTML="";[["Vidéo 1 : La rhétorique et la triade d’Aristote|الفيديو 1: البلاغة وثلاثية أرسطو","MyzimcBiP58"],["Vidéo 2 : Le bien dire et les cinq canons|الفيديو 2: حسن القول والقواعد الخمس","eFYKYoJFAgc"]].forEach(([n,id])=>{const t=n.split("|")[st.lang];
-if(window.claude){el("a","video",`<span class="play">▶</span><b>${t}</b><small>${L("Cliquez pour regarder sur YouTube","اضغط للمشاهدة على يوتيوب")}</small>`,$("vids")).href="https://youtu.be/"+id}else el("div","box",`<iframe class="player" src="https://www.youtube.com/embed/${id}?playsinline=1&rel=0" title="${t}" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><h3>${t}</h3><a class="btn" target="_blank" rel="noopener" href="https://youtu.be/${id}">${L("Ouvrir sur YouTube","المشاهدة على يوتيوب")}</a>`,$("vids"))});
-$("vids").querySelectorAll?.("a.video").forEach(a=>{a.target="_blank";a.rel="noopener"})}
-function chrome(){document.documentElement.lang=L("fr","ar");document.documentElement.dir=L("ltr","rtl");
-document.querySelectorAll("[data-t]").forEach(e=>e.textContent=e.dataset.t.split("|")[st.lang]);$("lang").textContent=L("عربي","FR");
-$("nav").innerHTML="";[["Vidéos|الفيديوهات","videos"],["Cours|الشرح","study"],["Examen|الامتحان","exam"]].forEach(([t,i])=>btn(t.split("|")[st.lang],()=>$(i).scrollIntoView(),$("nav")))}
-document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>$(b.dataset.go).scrollIntoView());
-$("lang").onclick=()=>{st.lang=1-st.lang;chrome();videos();study();exam();save()};
-const item=([f,a,fx,ax],i,full)=>[`<bdi lang="fr">${i+1}. ${f}</bdi>`+(full||st.lang?` / ${a}`:""),`<p class="fr" lang="fr">${fx}</p>`+(full||st.lang?`<p dir="rtl">${ax}</p>`:"")];
-let dl=null;if(window.claude&&claude.use)claude.use("downloads").then(d=>dl=d);
-async function pdf(b){const label=b.textContent;b.disabled=true;b.textContent=L("Préparation…","جارٍ تجهيز الملف…");const box=el("div","pdf","",document.body);box.dir="rtl";
-try{el("div","","<h3>"+"Cours écrit | الشرح المتواصل</h3>",box);S.forEach((s,i)=>{const[h,x]=item(s,i,true);el("div","",`<h3>${h}</h3>${x}`,box)});
-await document.fonts.ready;const doc=new jspdf.jsPDF({unit:"mm",format:"a4"});let y=10;
-for(const c of box.children){const cv=await html2canvas(c,{scale:2,backgroundColor:"#fff"}),h=cv.height*190/cv.width;if(y+h>287){doc.addPage();y=10}doc.addImage(cv.toDataURL("image/jpeg",.92),"JPEG",10,y,190,h);y+=h+2}
-const filename="partie2.pdf";
-if(dl)await dl.save({filename,data:doc.output("blob")});else if(window.claude)throw 0;else doc.save(filename);
-b.textContent=label}catch(e){b.textContent=L("Téléchargement indisponible : demandez le PDF","التنزيل غير متاح هنا، اطلب ملف PDF ممن شارك اللينك")}
-box.remove();b.disabled=false}
-function study(){const V=$("sv");V.innerHTML="";const r=el("div","row","",V);
-btn(L("Télécharger en PDF","تنزيل PDF"),e=>pdf(e.target),r,"main");
-if(!st.lang)el("small","","<span dir=\"rtl\" lang=\"ar\">لعرض ترجمة الأسئلة والجمل، حوّل لغة الموقع إلى العربية من الزر أعلى الصفحة.</span>",r);
-S.forEach((s,i)=>{const[h,x]=item(s,i);el("div","box",`<h3>${h}</h3>${x}`,V)})}
-let names;const need={2:0,4:2};
-const count=g=>E[g].filter((q,n)=>st.a[g+"-"+n]).length;
-const mark=()=>E.forEach((q,g)=>{if(count(g)==12)st.done[g]=1});
-const locked=g=>g in need&&!st.done[need[g]];
-let sure=0;
-function keep(f){const y=scrollY;f();exam();scrollTo({top:y,behavior:"instant"});save()}
-function open(g){st.g=g;sure=0;exam();$("exam").scrollIntoView();save()}
-function exam(){names=L(["Débutant","Intermédiaire","Avancé"],["مبتدئ","متوسط","متقدم"]).flatMap(n=>[n+" 1",n+" 2"]);mark();if(locked(st.g))st.g=0;const g=st.g,V=$("ev");V.innerHTML="";
-let good=0;const info=el("div","box","",V);
-E[g].forEach((q,n)=>{const id=g+"-"+n,tf=q.length==2;let o=tf?["Vrai","Faux"]:q.slice(1);const right=tf?(q[1]=="V"?"Vrai":"Faux"):q[1];
-if(!tf){const k=(n*3+g)%4;o=o.slice(k).concat(o.slice(0,k))}
-const c=el("div","box fr",`<b>${n+1}. ${q[0]}</b>`+L("",`<p dir="rtl">${T[g][n]}</p>`),V),p=st.a[id];if(p==right)good++;
-o.forEach(x=>{const b=btn(p&&x==right?"✓ "+x:p==x?"✗ "+x:x,()=>keep(()=>st.a[id]=x),c,"opt"+(p?x==right?" ok":x==p?" no":"":""));b.disabled=!!p})});
-info.innerHTML=`<h3>${names[g]}</h3>${L("Répondues","أجبت")} ${count(g)}/12, ${L("correctes","الصحيح")} ${good}`;
-const next=g==0?2:g==2?4:0;if(next&&st.done[g])btn(`${L("Ouvrir","افتح")} ${names[next]}`,()=>open(next),el("div","row","",V),"btn main");
-el("h3","",L("Niveaux","المراحل"),V);const grid=el("div","grid","",V);
-names.forEach((t,i)=>{const K=locked(i),b=btn((K?"🔒 ":st.done[i]?"✅ ":"🔓 ")+t,()=>open(i),grid,"stage");b.disabled=K;b.setAttribute("aria-pressed",i==g);
-el("small","",K?`${L("Terminez","أجب عن كل أسئلة")} ${names[need[i]]} (${count(need[i])}/12)`:i%2?L("Facultatif","اختيارية"):L("Principal","أساسية"),b)});
-const r=el("div","row","",V);
-[[L("Recommencer ce niveau","أعد هذه المرحلة"),1],[L("Tout réinitialiser","تصفير الكل وقفل المراحل"),2]].forEach(([t,k])=>btn(sure==k?L("Appuyez encore pour confirmer","اضغط مرة أخرى للتأكيد"):t,()=>{if(sure!=k)return keep(()=>sure=k);sure=0;if(k==2){st.a={};st.done={};st.g=0}else{Object.keys(st.a).forEach(x=>{if(x.startsWith(g+"-"))delete st.a[x]})}exam();$("exam").scrollIntoView();save()},r))}
-const y0=st.y;mark();chrome();videos();study();exam();history.scrollRestoration="manual";
-(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>scrollTo({top:y0,behavior:"instant"}));
-let t;addEventListener("scroll",()=>{clearTimeout(t);t=setTimeout(()=>{st.y=scrollY;save()},150)});
-</script></body></html>
+const VIDS = [["Vidéo 1 : La rhétorique et la triade d’Aristote", "الفيديو 1: البلاغة وثلاثية أرسطو", "MyzimcBiP58"], ["Vidéo 2 : Le bien dire et les cinq canons", "الفيديو 2: حسن القول والقواعد الخمس", "eFYKYoJFAgc"]];
+const S = [["Qu’est-ce que la rhétorique ?", "ما هي البلاغة؟", "L’art de convaincre et de persuader par le langage : une pratique (bien parler, structurer) et un outil de persuasion.", "فن الإقناع والاستمالة عبر اللغة: ممارسة لحسن الكلام وأداة للتأثير."], ["Convaincre et persuader", "الإقناع والاستمالة", "Convaincre agit par l’esprit (raison, preuves, faits). Persuader agit par le cœur (émotions, imaginaire). Les deux leviers sont complémentaires.", "الإقناع يخاطب العقل بالبراهين، والاستمالة تخاطب القلب بالمشاعر، وهما متكاملان."], ["La triade d’Aristote", "ثلاثية أرسطو", "Ethos : la crédibilité de l’orateur. Pathos : les émotions de l’auditoire. Logos : les arguments et la structure du discours.", "الإيثوس: مصداقية الخطيب. الباثوس: مشاعر الجمهور. اللوغوس: الحجج وبنية الخطاب."], ["L’exemple du maire", "مثال رئيس البلدية", "Ethos : maire depuis dix ans, ancien enseignant. Pathos : des enfants grelottent dans des préfabriqués. Logos : 30 % de naissances en plus, sans hausse d’impôts.", "الإيثوس: عمدة منذ عشر سنوات ومعلم سابق. الباثوس: أطفال يرتجفون من البرد. اللوغوس: المواليد زادت 30% دون رفع الضرائب."], ["L’art du « bien dire »", "فن حسن القول", "La forme au service du fond. La clarté est la première qualité de l’éloquence, avec l’adaptation au public, au sujet et à la situation.", "الشكل في خدمة المضمون، والوضوح أول صفات الفصاحة، مع مراعاة الجمهور والموضوع والموقف."], ["Les cinq canons", "القواعد الخمس", "Inventio (trouver les arguments), Dispositio (les organiser), Elocutio (le style), Memoria (mémoriser), Actio (voix et gestes).", "إيجاد الحجج، ثم ترتيبها، ثم صياغتها بأسلوب، ثم حفظها، ثم إلقاؤها بالصوت والإيماءات."], ["Un outil critique", "أداة للنقد", "Décoder les messages, identifier les intentions, évaluer l’efficacité, se protéger de la manipulation.", "فك شفرة الرسائل، وكشف النوايا، وتقييم الفعالية، والحماية من التلاعب."]];
+const QA = [["Convaincre, c'est :", "faire appel à la raison, à la logique et aux preuves.", "الإقناع العقلي (Convaincre) هو الاحتكام إلى العقل والمنطق والأدلة."], ["Persuader, c'est :", "toucher la sensibilité, les émotions et l'imaginaire de l'auditoire.", "الاستمالة العاطفية (Persuader) هي ملامسة الحساسية والعواطف وخيال الجمهور."], ["Les trois modes de persuasion d'Aristote sont :", "ethos, pathos, logos.", "الإيثوس (المصداقية)، الباثوس (العاطفة)، واللوغوس (المنطق)."], ["Selon le cours, l'ethos est lié :", "à l'orateur.", "يرتبط الإيثوس بـ: الخطيب (المتكلم)."], ["Le pathos est lié davantage :", "à l'auditoire.", "يرتبط الباثوس بشكل أكبر بـ: الجمهور (المستمعين)."], ["Le logos se rapporte :", "à la structure même du discours.", "يرتبط اللوغوس بـ: بنية الخطاب نفسها."], ["« En tant que maire depuis dix ans et ancien enseignant, j'ai consacré ma vie à l'éducation de nos enfants » relève :", "de l'ethos.", "تندرج تحت الإيثوس (المصداقية)."], ["« Pouvons-nous accepter de voir nos enfants s'entasser l'hiver dans des préfabriqués glacés ? » relève principalement :", "du pathos.", "تندرج بشكل أساسي تحت الباثوس (العاطفة)."], ["« Les études démographiques prouvent une hausse de 30% des naissances » relève :", "du logos.", "تندرج تحت اللوغوس (المنطق والدليل)."], ["L'ethos pré-établi correspond :", "à l'image que l'orateur a déjà dans l'esprit de l'auditoire (réputation, statut).", "الصورة التي يمتلكها الخطيب بالفعل في ذهن الجمهور (السمعة، المكانة)."], ["Construire son ethos pendant le discours passe notamment par :", "la démonstration de sa compétence, de sa sincérité et de son souci de l'intérêt du public.", "إظهار الكفاءة والإخلاص والاهتمام بمصلحة الجمهور."], ["Selon le cours, « bien dire » signifie avant tout :", "s'assurer que le message est compris sans ambiguïté.", "التأكد من أن الرسالة مفهومة دون غموض."], ["Quelle est « la première qualité de l'éloquence » d'après le cours ?", "La clarté.", "الوضوح."], ["Les cinq canons de la rhétorique sont, dans l'ordre :", "inventio, dispositio, elocutio, memoria, actio.", "الإيجاد، الترتيب، التعبير/الأسلوب، الحفظ، والإلقاء/الأداء."], ["L'inventio consiste à :", "trouver les arguments pertinents pour un sujet.", "البحث عن الحجج المناسبة لموضوع ما."], ["L'actio concerne :", "la prononciation et la gestuelle (voix, prestance).", "النطق والإيماءات (الصوت، الحضور)."], ["Parmi les cinq canons, celui présenté comme moins pertinent aujourd'hui grâce aux aides visuelles est :", "la memoria.", "الحفظ (الذاكرة)."], ["(إضافي) Laquelle décrit le mieux la différence entre convaincre et persuader selon le cours ?", "Convaincre vise surtout la raison et la démonstration logique, tandis que persuader agit davantage sur la sensibilité, les émotions et l'affect.", "convaincre يستهدف العقل والبرهنة المنطقية، بينما persuader يؤثر في الحساسية والعواطف والوجدان."], ["(V/F) Au sens fondamental, la rhétorique est l'art de convaincre et de persuader par le langage.", "Vrai", "صح."], ["(V/F) Convaincre consiste à toucher les émotions, persuader consiste à faire appel à la raison.", "Faux (l'inverse)", "خطأ: العكس صحيح."], ["(V/F) La triade d'Aristote est composée de l'ethos, du pathos et du logos.", "Vrai", "صح."], ["(V/F) L'ethos est lié à l'auditoire.", "Faux (à l'orateur)", "خطأ: الإيثوس مرتبط بالخطيب."], ["(V/F) Le pathos est lié davantage à l'auditoire.", "Vrai", "صح."], ["(V/F) Le logos est lié à la structure même du discours.", "Vrai", "صح."], ["(V/F) L'ethos ne concerne que la réputation préexistante de l'orateur.", "Faux (inclut l'ethos construit)", "خطأ: يشمل أيضاً الإيثوس المبني أثناء الخطاب."], ["(V/F) Pour construire son ethos, l'orateur doit montrer une cohérence entre ses paroles et ses actes.", "Vrai", "صح."], ["(V/F) « Bien dire » signifie parler de manière fleurie et pompeuse.", "Faux (clarté)", "خطأ: يعني الوضوح وفهم الرسالة دون غموض."], ["(V/F) La clarté est la première qualité de l'éloquence.", "Vrai", "صح."], ["(V/F) Un discours politique se rédige de la même manière qu'un exposé scientifique.", "Faux", "خطأ: يجب تكييف اللغة والنبرة والأسلوب وفق الجمهور والموضوع."], ["(V/F) Les cinq canons de la rhétorique sont hérités de l'Antiquité.", "Vrai", "صح."], ["(V/F) La dispositio consiste à trouver les arguments.", "Faux (inventio)", "خطأ: الإيجاد هو البحث عن الحجج؛ الترتيب هو تنظيمها."], ["(V/F) L'elocutio concerne l'expression des arguments avec style.", "Vrai", "صح."], ["(V/F) La memoria est le canon le plus pertinent aujourd'hui, grâce aux aides visuelles.", "Faux (moins pertinent)", "خطأ: أصبحت أقل أهمية اليوم بفضل الوسائل البصرية."], ["(V/F) L'actio concerne uniquement le plan du discours.", "Faux (voix et gestuelle)", "خطأ: يتعلق بالنطق والإيماءات."], ["(V/F) La rhétorique est aussi un outil d'analyse et de critique des discours.", "Vrai", "صح."], ["(V/F) Comprendre les mécanismes rhétoriques ne protège pas de la manipulation.", "Faux", "خطأ: يسمح بتطوير عقل نقدي ومقاومة التلاعب."], ["(V/F) La rhétorique aide à évaluer l'efficacité d'un message.", "Vrai", "صح."], ["(V/F) La rhétorique est uniquement un art de produire des discours.", "Faux", "خطأ: هي أيضاً علم نظري للحجاج وأداة تحليل نقدي."], ["(V/F إضافي) Dans l'exemple du maire, les statistiques démographiques (hausse de 30%) relèvent du pathos.", "Faux (logos)", "خطأ: الإحصائيات والبيانات الرقمية تندرج تحت اللوغوس."]];
+const E = [[["La définition de la rhétorique ?", "L’art de convaincre et de persuader", "La science des sons", "L’étude de l’orthographe", "L’histoire du latin"], ["« Convaincre », c’est :", "Faire appel à la raison et aux preuves", "Toucher la peur", "Raconter une blague", "Parler très fort"], ["« Persuader », c’est :", "Toucher la sensibilité et les émotions", "Citer des statistiques neutres", "Corriger la grammaire", "Utiliser des équations"], ["La triade d’Aristote ?", "Ethos, pathos, logos", "Syntaxe, morphologie, sémantique", "Sujet, verbe, complément", "Passé, présent, futur"], ["L’ethos est lié :", "À l’orateur", "Au lieu physique", "À la durée", "Au support papier"], ["La première qualité de l’éloquence ?", "La clarté", "Le style pompeux", "La longueur", "L’obscurité"], ["Trouver les arguments, c’est :", "Inventio", "Actio", "Memoria", "Elocutio"], ["La voix et la gestuelle relèvent de :", "Actio", "Dispositio", "Inventio", "Memoria"], ["Le pathos a trait à l’auditoire et à ses émotions.", "V"], ["Le logos est lié à la structure et au raisonnement.", "V"], ["« Bien dire » signifie parler de manière pompeuse.", "F"], ["La memoria est moins pertinente grâce aux aides visuelles.", "V"]], [["« En tant que maire et ancien enseignant » représente :", "L’ethos", "Le pathos", "Le logos", "L’ironie"], ["« Accepterons-nous que nos enfants grelottent ? » représente :", "Le pathos", "L’ethos", "Le logos", "La syntaxe"], ["« 30 % de naissances, sans hausse d’impôts » représente :", "Le logos", "L’ethos", "Le pathos", "L’hyperbole"], ["Organiser les arguments, c’est :", "Dispositio", "Inventio", "Elocutio", "Actio"], ["Exprimer les arguments avec style, c’est :", "Elocutio", "Inventio", "Dispositio", "Memoria"], ["Le public doit percevoir l’orateur comme :", "Honnête, compétent, digne de confiance", "Riche et célèbre", "Agressif", "Mystérieux"], ["Comme outil critique, la rhétorique permet de :", "Décoder les messages et résister à la manipulation", "Mémoriser des dates", "Remplacer la grammaire", "Traduire"], ["Les deux leviers complémentaires ?", "Convaincre et persuader", "Lire et écrire", "Parler et se taire", "Décrire et prescrire"], ["Les cinq canons sont hérités de l’Antiquité.", "V"], ["Un discours politique s’écrit exactement comme un exposé scientifique.", "F"], ["La rhétorique ne s’intéresse jamais à l’analyse.", "F"], ["L’ornementation inclut figures, musicalité et lexique.", "V"]], [["L’ordre des cinq canons ?", "Inventio, Dispositio, Elocutio, Memoria, Actio", "Actio, Memoria, Elocutio, Dispositio, Inventio", "Elocutio, Inventio, Dispositio, Actio, Memoria", "Dispositio, Inventio, Memoria, Actio, Elocutio"], ["Ethos / pathos / logos renvoient à :", "Orateur / auditoire / discours", "Auditoire / orateur / lieu", "Lieu / temps / geste", "Lexique / syntaxe / ponctuation"], ["« La forme au service du fond » signifie :", "Le style renforce la pensée transmise", "La beauté suffit sans idée", "Supprimer les figures", "Le fond ne compte pas"], ["Repérer les intentions cachées, c’est :", "Identifier les intentions", "Évaluer l’efficacité", "Mémoriser", "Adapter le ton"], ["« Sans augmenter vos impôts » sert à :", "Lever une objection (logos)", "Créer la pitié", "Faire une métaphore", "Menacer"], ["Évaluer l’efficacité permet de :", "Juger si les objectifs sont atteints", "Corriger l’orthographe", "Compter les voyelles", "Supprimer le pathos"], ["Un style fleuri sans clarté risque de :", "Créer de l’ambiguïté", "Convaincre trop vite", "Renforcer le logos", "Améliorer l’actio"], ["Quelles émotions relèvent du pathos ?", "Pitié, peur, espoir, empathie", "Calcul et division", "Neutralité absolue", "Grammaire et orthographe"], ["Le discours est pour elle une pratique et un outil de persuasion.", "V"], ["Dans l’inventio, l’orateur prononce son discours.", "F"], ["Comprendre la rhétorique aide à résister à la manipulation.", "V"], ["Un discours efficace peut ignorer l’auditoire.", "F"]], [["Dispositio et elocutio ?", "L’une organise, l’autre formule avec style", "Mémoire et voix", "Elles sont identiques", "L’elocutio précède l’inventio"], ["La triple dimension de la rhétorique ?", "Art persuasif, théorie de l’argumentation, analyse critique", "Sons, théâtre, dictionnaire", "Grammaire, poésie, traduction", "Marketing, informatique, statistiques"], ["Le pathos du maire est efficace car il :", "Crée une image émouvante", "Cite une loi", "Établit son ancienneté", "Calcule le budget"], ["Métaphores et anaphores relèvent de :", "Elocutio", "Memoria", "Dispositio", "Actio"], ["La musicalité de la phrase sert à :", "Rendre le discours rythmé et mémorable", "Remplacer les preuves", "Allonger le texte", "Cacher les intentions"], ["Décoder les messages concerne :", "Politique, publicité, médias, débats", "Les seuls romans", "Les manuels de maths", "Les appels privés"], ["La « prestance » désigne :", "La posture, la voix et les gestes", "Les synonymes", "La bibliographie", "Les diapositives"], ["Rappeler son expérience renforce :", "L’ethos", "Le pathos négatif", "L’ironie", "La syntaxe"], ["La rhétorique est réservée à la politique.", "F"], ["Convaincre vise une adhésion rationnelle.", "V"], ["Le pathos peut être ignoré, seuls les chiffres comptent.", "F"], ["L’adaptation concerne langage, ton et style.", "V"]], [["Convaincre et persuader sont complémentaires car :", "L’un prouve, l’autre pousse à agir", "Ils ne coexistent jamais", "L’un vise les enfants", "Ce sont des sons"], ["« Régler le problème pour dix ans » est du logos car :", "C’est une déduction fondée sur des données", "Il fait pleurer", "Il rappelle la carrière", "C’est une anaphore"], ["Elocutio et clarté ?", "Le style sert la clarté sans être pompeux", "Le style rend obscur", "La clarté interdit les figures", "L’elocutio est la mémoire"], ["Les canons sont une méthode complète car ils :", "Vont de la conception à la performance", "Remplacent la logique", "Ne visent que l’écrit", "Datent du XXIe siècle"], ["La fonction critique développe :", "L’esprit critique et l’autonomie", "L’obéissance aux médias", "La fuite du débat", "La mémoire des slogans"], ["Ethos, pathos et logos combinés visent :", "Une adhésion confiante, rationnelle et émue", "La confusion", "Un texte sans but", "Une attaque"], ["Dans un exposé scientifique, domine :", "Le logos et la clarté", "L’exagération", "L’ironie agressive", "La pitié"], ["La forme est liée à l’efficacité car :", "Le choix des mots et du rythme agit sur l’adhésion", "Seuls les poètes parlent", "La forme remplace les faits", "La grammaire est inutile"], ["Un ethos crédible repose seulement sur les diplômes.", "F"], ["L’argumentation étudie les mécanismes de la preuve.", "V"], ["Analyser une publicité révèle efficacité et intentions.", "V"], ["Le logos concerne la peur ou la colère.", "F"]], [["La dispositio sert le logos en :", "Donnant une progression logique", "Choisissant les vêtements", "Supprimant les chiffres", "Ajoutant des gestes"], ["Réduire l’éloquence aux grands mots, c’est :", "Confondre ornement et clarté efficace", "Maîtriser la triade", "Appliquer l’inventio", "Être critique"], ["Ce qui renforce pathos et ethos chez le maire :", "Le possessif « nos enfants »", "Le chiffre 30 %", "« Études démographiques »", "Le mot « impôts »"], ["Les figures de style sont :", "Des outils de l’elocutio", "Réservées à la memoria", "Interdites", "Un refus d’argumenter"], ["Étudier les intentions est central car un message :", "Peut cacher un intérêt sous une apparence neutre", "N’a jamais de but", "Ignore la logique", "N’a aucun sens"], ["La rhétorique unit pratique et théorie car elle :", "Produit et analyse les discours", "N’est que théorie", "N’a pas de règles", "Rejette l’argumentation"], ["Sans inventio, le discours :", "Manque d’arguments", "Devient inaudible", "Est meilleur", "Améliore la mémoire"], ["Évaluer le succès d’un message repose sur :", "Ses choix rhétoriques et ses objectifs atteints", "Les syllabes", "La police", "Le hasard"], ["La rhétorique classique ignore la voix et le corps.", "F"], ["Le pathos peut mobiliser pitié, peur ou espoir.", "V"], ["La clarté : un message compris sans ambiguïté.", "V"], ["La rhétorique s’oppose à l’esprit critique.", "F"]]];
+const T = [["ما التعريف الأساسي للبلاغة؟", "ماذا يعني «الإقناع العقلي»؟", "ماذا تعني «الاستمالة»؟", "ما عناصر ثلاثية أرسطو؟", "بماذا يرتبط الإيثوس؟", "ما أول صفات الفصاحة؟", "أي قاعدة تعني إيجاد الحجج؟", "أي قاعدة تخص الصوت والإيماءات؟", "الباثوس يتعلق بالجمهور ومشاعره.", "اللوغوس يرتبط ببنية الخطاب وقوة الاستدلال.", "حسن القول يعني الكلام المتكلف.", "الحفظ صار أقل أهمية بفضل الوسائل البصرية."], ["ماذا تمثل عبارة «بصفتي عمدة ومعلماً سابقاً»؟", "ماذا يمثل سؤال «أنقبل أن يرتجف أطفالنا؟»", "ماذا تمثل «زيادة المواليد 30% دون رفع الضرائب»؟", "أي قاعدة تنظم الحجج منطقياً؟", "أي قاعدة تعبر عن الحجج بأسلوب؟", "كيف يجب أن يرى الجمهور الخطيب؟", "ماذا تتيح البلاغة كأداة نقد؟", "ما الرافعتان المتكاملتان؟", "القواعد الخمس موروثة من العصور القديمة.", "يكتب الخطاب السياسي كالعرض العلمي تماماً.", "البلاغة تهتم بالإنتاج دون التحليل.", "الزخرفة تشمل المحسنات والموسيقية والمعجم."], ["ما الترتيب الصحيح للقواعد الخمس؟", "ما موضوع كل من الإيثوس والباثوس واللوغوس؟", "ماذا تعني «الشكل في خدمة المضمون»؟", "أي وظيفة نقدية تكشف النوايا الخفية؟", "ما دور «دون رفع الضرائب»؟", "ماذا يتيح تقييم فعالية الرسالة؟", "ما خطر الأسلوب المزخرف على حساب الوضوح؟", "أي مشاعر تخص الباثوس؟", "البلاغة تهتم بالخطاب ممارسةً وأداةَ إقناع.", "في الاختراع يلقي الخطيب خطابه.", "فهم البلاغة يساعد على مقاومة التلاعب.", "الخطاب الفعال يمكنه تجاهل الجمهور."], ["ما الفرق بين التنظيم والصياغة؟", "ما الأبعاد الثلاثة للبلاغة؟", "لماذا ينجح الباثوس في مثال العمدة؟", "المجاز والتكرار يخصان أي قاعدة؟", "ما دور موسيقية الجملة؟", "ما مجالات فك شفرة الرسائل؟", "ماذا يعني «الحضور» في الإلقاء؟", "تذكير الخطيب بخبرته يقوي:", "البلاغة حكر على الخطاب السياسي.", "الإقناع يطلب تأييداً عقلياً بالأدلة.", "يمكن تجاهل الباثوس لأن الإحصاءات تكفي.", "التكيف مع الجمهور يشمل اللغة والنبرة والأسلوب."], ["لماذا الإقناع والاستمالة متكاملان؟", "لماذا «حل المشكلة لعشر سنوات» لوغوس؟", "ما علاقة الصياغة بالوضوح؟", "لماذا القواعد الخمس منهجية كاملة؟", "ما الكفاءة التي تنميها الوظيفة النقدية؟", "ما نتيجة توازن الثلاثية؟", "ما الذي يغلب في العرض العلمي؟", "لماذا ترتبط الصيغة بالفعالية؟", "الإيثوس يقوم على الشهادات فقط.", "البلاغة الحديثة تدرس آليات البرهان.", "تحليل الإعلان يكشف النوايا والفعالية.", "اللوغوس يخص مشاعر الخوف والغضب."], ["كيف يسهم التنظيم في اللوغوس؟", "ما خطأ من يظن الفصاحة كلمات ضخمة؟", "ما الذي يقوي الباثوس والإيثوس معاً؟", "ما علاقة الصياغة بالمحسنات؟", "لماذا دراسة النوايا الخفية أساسية؟", "كيف تجمع البلاغة بين العمل والنظرية؟", "ماذا ينتج عن إهمال الاختراع؟", "على ماذا يقوم تقييم النجاح والفشل؟", "البلاغة القديمة تتجاهل الصوت والجسد.", "يمكن للخطاب استثارة الشفقة أو الخوف أو الأمل.", "الوضوح يعني فهم الرسالة دون لبس.", "البلاغة ترفض الفكر النقدي."]];
+const KEY = "ling2_v2";
+let st = { lang: 0, g: 0, mode: "qa", a: {}, done: {}, col: {}, y: 0 };
+try { Object.assign(st, JSON.parse(localStorage.getItem(KEY)) || {}); } catch(e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e) {} };
+const $ = i => document.getElementById(i);
+const el = (tag, cls, html, p) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; if (p) p.append(e); return e; };
+const L = (f, a) => st.lang ? a : f;
+const btn = (t, f, p, cls = "") => { const b = el("button", cls, "", p); b.textContent = t; b.onclick = f; return b; };
+
+function toggleSec(id) {
+  const sec = $(id); if (!sec) return;
+  const isCol = sec.classList.toggle("collapsed");
+  if (!st.col) st.col = {};
+  st.col[id] = isCol; save();
+}
+function openSec(id) {
+  const sec = $(id); if (!sec) return;
+  sec.classList.remove("collapsed");
+  if (!st.col) st.col = {};
+  st.col[id] = false; save();
+}
+function applyCollapsed() {
+  if (!st.col) st.col = {};
+  ["videos","study","exam"].forEach(id => {
+    const sec = $(id);
+    if (sec) sec.classList.toggle("collapsed", !!st.col[id]);
+  });
+}
+
+function videos() {
+  $("vids").innerHTML = "";
+  VIDS.forEach(([frT, arT, id]) => {
+    const t = st.lang ? arT : frT;
+    el("div", "box", `<iframe class="player" src="https://www.youtube.com/embed/${id}?playsinline=1&rel=0" title="${t}" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><h3>${t}</h3><a class="btn" target="_blank" rel="noopener" href="https://youtu.be/${id}">${L("Ouvrir sur YouTube","المشاهدة على يوتيوب")}</a>`, $("vids"));
+  });
+}
+
+function chrome() {
+  document.documentElement.lang = L("fr", "ar");
+  document.documentElement.dir = L("ltr", "rtl");
+  document.querySelectorAll("[data-t]").forEach(e => e.textContent = e.dataset.t.split("|")[st.lang]);
+  $("lang").textContent = L("عربي", "FR");
+  $("nav").innerHTML = "";
+  [["Vidéos|الفيديوهات","videos"],["Cours|الشرح","study"],["Examen|الامتحان","exam"]].forEach(([t,i]) =>
+    btn(t.split("|")[st.lang], () => { openSec(i); $(i).scrollIntoView(); }, $("nav"))
+  );
+}
+document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => { openSec(b.dataset.go); $(b.dataset.go).scrollIntoView(); });
+$("lang").onclick = () => { st.lang = 1 - st.lang; chrome(); videos(); study(); exam(); save(); };
+
+function study() {
+  const V = $("sv"); V.innerHTML = "";
+  const r = el("div", "row no-print", "", V);
+  btn(L("Explication (Prose)", "شرح مكتوب"), () => { st.mode = "notes"; save(); study(); }, r, st.mode === "notes" ? "main" : "");
+  btn(L(`Banque Q&A (${QA.length})`, `بنك الأسئلة (${QA.length})`), () => { st.mode = "qa"; save(); study(); }, r, st.mode === "qa" ? "main" : "");
+  btn(L("Enregistrer en PDF", "حفظ / طباعة PDF"), () => window.print(), r);
+  if (st.mode === "notes") {
+    S.forEach(([f,a,fx,ax], i) => {
+      el("div", "box", `<h3><bdi lang="fr">${i+1}. ${f}</bdi>${st.lang ? " / " + a : ""}</h3><p class="fr" lang="fr">${fx}</p>${st.lang ? `<p dir="rtl">${ax}</p>` : ""}`, V);
+    });
+  } else {
+    QA.forEach(([frQ, frA, arT], i) => {
+      el("div", "box", `<p class="fr" lang="fr"><b>${i+1}. ${frQ}</b></p><p class="fr qa-ans" lang="fr">→ ${frA}</p>${st.lang ? `<p class="qa-ar" dir="rtl">${arT}</p>` : ""}`, V);
+    });
+  }
+}
+
+let names; const need = {2:0, 4:2};
+const count = g => E[g].filter((q,n) => st.a[g+"-"+n]).length;
+const mark = () => E.forEach((q,g) => { if (count(g) == E[g].length) st.done[g] = 1; });
+const locked = g => g in need && !st.done[need[g]];
+let sure = 0;
+function keep(f) { const y = scrollY; f(); exam(); scrollTo({top:y,behavior:"instant"}); save(); }
+function openLevel(g) { st.g = g; sure = 0; exam(); $("exam").scrollIntoView(); save(); }
+function exam() {
+  names = L(["Débutant","Intermédiaire","Avancé"],["مبتدئ","متوسط","متقدم"]).flatMap(n => [n+" 1", n+" 2"]);
+  mark(); if (locked(st.g)) st.g = 0;
+  const g = st.g, V = $("ev"); V.innerHTML = "";
+  let good = 0; const info = el("div", "box", "", V);
+  E[g].forEach((q, n) => {
+    const id = g+"-"+n, tf = q.length == 2;
+    let o = tf ? ["Vrai","Faux"] : q.slice(1);
+    const right = tf ? (q[1]=="V" ? "Vrai" : "Faux") : q[1];
+    if (!tf) { const k = (n*3+g)%4; o = o.slice(k).concat(o.slice(0,k)); }
+    const c = el("div", "box fr", `<b>${n+1}. ${q[0]}</b>` + L("", `<p dir="rtl">${(T[g]&&T[g][n])||""}</p>`), V);
+    const p = st.a[id]; if (p == right) good++;
+    o.forEach(x => {
+      const b = btn(p && x==right ? "✓ "+x : p==x ? "✗ "+x : x, () => keep(() => st.a[id] = x), c, "opt"+(p ? (x==right ? " ok" : x==p ? " no" : "") : ""));
+      b.disabled = !!p;
+    });
+  });
+  info.innerHTML = `<h3>${names[g]}</h3>${L("Répondues","أجبت")} ${count(g)}/${E[g].length}, ${L("correctes","الصحيح")} ${good}`;
+  const next = g==0 ? 2 : g==2 ? 4 : 0;
+  if (next && st.done[g]) btn(`${L("Ouvrir","افتح")} ${names[next]}`, () => openLevel(next), el("div","row","",V), "btn main");
+  el("h3", "", L("Niveaux","المراحل"), V);
+  const grid = el("div", "grid", "", V);
+  names.forEach((t, i) => {
+    const K = locked(i);
+    const b = btn((K?"🔒 ":st.done[i]?"✅ ":"🔓 ")+t, () => openLevel(i), grid, "stage");
+    b.disabled = K; b.setAttribute("aria-pressed", i==g);
+    el("small", "", K ? `${L("Terminez","أجب عن كل أسئلة")} ${names[need[i]]} (${count(need[i])}/${E[need[i]].length})` : (i%2 ? L("Facultatif","اختيارية") : L("Principal","أساسية")), b);
+  });
+  const r = el("div", "row no-print", "", V);
+  [[L("Recommencer ce niveau","أعد هذه المرحلة"),1],[L("Tout réinitialiser","تصفير الكل وقفل المراحل"),2]].forEach(([t,k]) =>
+    btn(sure==k ? L("Appuyez encore pour confirmer","اضغط مرة أخرى للتأكيد") : t, () => {
+      if (sure != k) return keep(() => sure = k);
+      sure = 0;
+      if (k==2) { st.a={}; st.done={}; st.g=0; } else { Object.keys(st.a).forEach(x => { if (x.startsWith(g+"-")) delete st.a[x]; }); }
+      exam(); $("exam").scrollIntoView(); save();
+    }, r)
+  );
+}
+
+applyCollapsed(); chrome(); videos(); study(); exam();
+</script>
+</body>
+</html>
