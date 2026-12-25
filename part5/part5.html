@@ -1,0 +1,233 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>لغويات وبلاغة: الامتحان الشامل</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0e14;--card:#10151e;--ink:#f3f6fa;--mut:#93a0b4;--edge:#222b39;--cy:#43bfdc;--navy:#08131c;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,Tajawal,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--edge)}
+.bar,main{max-width:920px;margin:auto;padding:10px 16px}.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.logo{width:36px;height:36px;border-radius:10px;background:var(--cy);color:var(--navy);display:grid;place-items:center;font-weight:800}
+.brand{line-height:1.35;margin-inline-end:auto}.brand small{display:block}small{color:var(--mut)}
+.hero{margin:32px 0;padding:clamp(20px,5vw,40px);border:1px solid var(--edge);border-radius:24px;background:radial-gradient(circle at 100% 0,#43bfdc1f,transparent 45%),var(--card)}
+.pill{display:inline-block;border:1px solid #43bfdc55;background:#43bfdc14;color:var(--cy);border-radius:99px;padding:2px 14px;font-size:.8rem;font-weight:600}
+h1{font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.35;margin:16px 0 10px;font-weight:800}h1 span{display:block;color:var(--cy)}
+.sec{display:block;color:var(--cy);font-weight:800;font-size:.8rem;margin-top:48px}h2{margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid var(--edge)}h3{margin:4px 0;font-size:1.05rem}p{margin:6px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+button,.btn{display:inline-block;font:600 .95rem/1.6 Inter,Tajawal,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--edge);border-radius:10px;padding:8px 16px;cursor:pointer;text-decoration:none}
+button[aria-pressed=true],.main{background:var(--cy);color:var(--navy);border-color:var(--cy)}:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
+.box{background:var(--card);border:1px solid var(--edge);border-radius:16px;padding:16px;margin:14px 0}.fr{direction:ltr;text-align:left}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.video{aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:16px;border-radius:18px;border:2px solid var(--cy);background:radial-gradient(circle at 50% 0,#43bfdc55,transparent 60%),#08131c;color:#fff;text-decoration:none}
+.video b{font-size:1.05rem;color:#fff}.video small{color:var(--cy)}.play{background:#e62117;color:#fff;border-radius:14px;padding:6px 24px;font-size:1.4rem}
+.player{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
+.opt{display:block;width:100%;margin-top:8px;text-align:left;font-weight:400}.opt:disabled{cursor:default;color:var(--ink)}.ok{background:#12573c}.no{background:#6b2630}
+.stage{text-align:start}.stage small{display:block;color:inherit}.stage:disabled{opacity:.55;cursor:not-allowed}summary{cursor:pointer;font-weight:600}
+.pdf{position:fixed;left:-9999px;top:0;width:700px;background:#fff;color:#08131c;padding:0 20px}.pdf>div{padding:12px 0;border-bottom:2px solid #43bfdc}
+header .bar{display:flex;flex-wrap:nowrap;gap:6px;padding:6px 10px;align-items:center;justify-content:space-between}
+.logo{width:30px;height:30px;border-radius:8px;font-size:.82rem;flex-shrink:0}
+.nav-compact{display:flex;gap:4px;margin:0;overflow-x:auto}.nav-compact button{padding:4px 8px;font-size:.76rem;border-radius:7px;white-space:nowrap}
+header #lang{padding:4px 9px;font-size:.76rem;border-radius:7px;flex-shrink:0;margin-inline-start:auto}
+#cv{width:100%;border-radius:12px;cursor:pointer;touch-action:pan-y}
+</style></head><body>
+<header><div class="bar"><div class="logo">LR</div><nav class="nav-compact"><button data-go="study" data-t="Cours|الشرح"></button><button data-go="exam" data-t="Examen|الامتحان"></button></nav><button id="lang"></button></div></header>
+<main><div class="hero"><span class="pill" data-t="Université de Béni-Suef, Faculté des Lettres, Département de français|جامعة بني سويف، كلية الآداب، قسم اللغة الفرنسية"></span>
+<h1><bdi data-t="Cours de linguistique et de rhétorique|مقرر اللغويات والبلاغة"></bdi><span data-t="Examen global : 150 questions|الامتحان الشامل: 150 سؤالاً"></span></h1>
+<p><small data-t="4ème année, 2026-2027. Présenté par : Dr. Yasmine Mohamed Bacha|الفرقة الرابعة، 2026-2027. دكتورة المادة: د. ياسمين محمد باشا"></small></p>
+<div class="row"><button class="main" data-go="study" data-t="Commencer par le cours|ابدأ بالشرح"></button><button data-go="exam" data-t="Accéder à l’examen|ادخل الامتحان"></button></div></div>
+<section id="study"><span class="sec">SECTION 1</span><h2 data-t="Cours (PDF)|الشرح (PDF)"></h2>
+<div class="row" dir="ltr"><button id="prev">◀</button><span id="num"></span><button id="next">▶</button><a class="btn main" href="cours.pdf" download data-t="Télécharger en PDF|تنزيل PDF"></a><a class="btn" href="cours.pdf" target="_blank" data-t="Ouvrir le fichier|فتح الملف كامل"></a></div>
+<canvas id="cv"></canvas></section>
+<section id="exam"><span class="sec">SECTION 2</span><h2 data-t="Examen|الامتحان"></h2><div id="ev"></div></section></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+const T=`من هو أبو اللسانيات الحديثة (1916)؟
+ما عنوان كتاب سوسير المؤسس؟
+ما منهج اللسانيات الحديثة؟
+ما منهج النحو التقليدي؟
+أي مجال يدرس أصوات الكلام وتنظيمها؟
+أي مجال يدرس تكوين الكلمات؟
+أي مجال يدرس تأليف الكلمات في جمل؟
+أي مجال يدرس معنى الكلمات والملفوظات؟
+أي مجال يدرس استعمال اللغة في السياق؟
+أي علم يدرس العلاقة بين اللغة والمجتمع؟
+أي علم يدرس العلاقة بين اللغة والعقل؟
+أي علم يدرس العلاقة بين اللغة والتاريخ؟
+كيف نعرّف الخطاب بالنسبة للجملة؟
+ماذا تعني عبارة «القول فعل»؟
+أي فعل ينجزه عنوان «التضخم: نحو عام أسود»؟
+ما التعريف الأساسي للبلاغة؟
+ماذا يعني «الإقناع العقلي»؟
+ماذا تعني «الاستمالة»؟
+ما أنماط الإقناع الثلاثة عند أرسطو؟
+بأي قطب يرتبط الإيثوس؟
+بأي قطب يرتبط الباثوس أكثر؟
+بأي قطب يرتبط اللوغوس؟
+ما أول صفات الفصاحة؟
+أي قاعدة تعني إيجاد الحجج المناسبة؟
+أي قاعدة تعني ترتيب الحجج منطقياً؟
+أي قاعدة تعني التعبير عن الحجج بأسلوب؟
+أي قاعدة تخص الصوت والإيماءات؟
+ما الركائز الثلاث للسياق البلاغي؟
+ماذا يعني «الكايروس»؟
+ماذا يعني «الكرونوس»؟
+أي استدلال ينتقل من القاعدة العامة إلى الحالة الخاصة؟
+أي استدلال ينتقل من الحالات الخاصة إلى نتيجة عامة؟
+ما المحسن في «الحياة رحلة»؟
+ما المحسن في «عيناه تلمعان كالنجوم»؟
+أي محسن يكرر الصامت نفسه؟
+اللسانيات علم وصفي يلاحظ كيف يتكلم الناس فعلاً.
+النحو يتجاوز اللسانيات بكثير.
+كل خطاب موجه إلى متلقٍّ حاضر أو غائب.
+يمكن فهم الخطاب فهماً كاملاً خارج سياقه.
+الحفظ هو أهم القواعد اليوم بفضل الوسائل البصرية.
+المكان يحدد درجة رسمية الخطاب ونبرته.
+الجمهور أهم عنصر في السياق البلاغي.
+الباثوس تلاعب بالضرورة.
+يجب استعمال الفكاهة في الباثوس بحذر دائماً.
+التكرار الاستهلالي يكرر اللفظ في نهاية الجمل.
+التكرار الختامي يكرر اللفظ في نهاية المقاطع المتتالية.
+التلطيف يخفف العبارة الصادمة.
+المبالغة تخفيف متعمد للواقع.
+المغالطة حجة تبدو منطقية وتخفي خطأ.
+الإقناع يترك للجمهور حرية الحكم والرفض.
+ما الهدف الرئيسي للنحو التقليدي؟
+ما الفرق بين الاتساق والانسجام؟
+«أعلم أن بعضكم يشك…»: أي خاصية توضحها؟
+ما مؤشرات الذاتية في الخطاب؟
+ماذا يبني المتكلم بقوله «أرفض رفضاً قاطعاً»؟
+أي مثال لخطاب تحكمه معايير الجنس؟
+إعادة استعمال شعاري «القطيعة» و«التغيير» تنتمي إلى:
+اختيار «متسللين» أو «مهاجرين» أو «لاجئين» يدل على:
+في مثال العمدة، «بصفتي عمدة ومعلماً سابقاً» تنتمي إلى:
+«أطفال يرتجفون في فصول متجمدة» تنتمي إلى:
+«زيادة المواليد 30% دون رفع الضرائب» تنتمي إلى:
+ما الترتيب الصحيح للقواعد الخمس؟
+ما الإيثوس المسبق؟
+كيف يُبنى الإيثوس أثناء الخطاب؟
+ما الاستراتيجية المناسبة أمام جمهور معادٍ؟
+أي موضوع يتطلب حذراً وأدلة ومعالجة اعتراضات أكثر؟
+الحديث في الأزهر أو البطريركية القبطية مثال على:
+أي وسيط يتيح الدقة والتعقيد وإعادة القراءة؟
+أي وسيط له أثر فوري وعاطفي؟
+ما سمات الوسائط الرقمية؟
+«إدارة البلد كقيادة سفينة» استدلال:
+«كل المواطنين يدفعون الضريبة، إذن أنت تدفعها»:
+«ثلاثة استطلاعات تتفق، إذن الاتجاه عام»:
+أي مما يلي ليس من أدلة اللوغوس؟
+«نيران ملتهمة» بدل «حريق» مثال على:
+أي محسن يكرر الصائت لخلق موسيقية؟
+أي محسن يعدد ألفاظاً من نوع واحد للدلالة على الكثرة؟
+أي محسن يجمع فكرتين متضادتين؟
+«العدالة العمياء» مثال على:
+«لا تسمعوا له فهو فاسد» مغالطة:
+«إما أن نستقبل الجميع أو نغلق باب الإنسانية» مغالطة:
+«منع المظاهرات ثم منع النقد ثم الديكتاتورية» مغالطة:
+«لم يثبت أحد عدم وجود كائنات فضائية، إذن هي موجودة»:
+«الملايين يستعملون هذا المنتج فهو ممتاز»:
+تحويل «تقليل الوقود الأحفوري» إلى «منع كل السيارات» مغالطة:
+اللسانيات تحلل الخطأ كعلامة على تطور أو تنوع.
+الخطاب يظهر من العدم دون صلة بخطابات أخرى.
+الروابط والإحالات تضمن اتساق النص.
+التفاعلية تشترط الحضور الجسدي للمتلقي.
+الرسالة المثالية في وقت خاطئ لا تنجح.
+الموضوع الخلافي يتيح زخرفة أكثر من غيره.
+شهادات الخبراء من أدلة اللوغوس.
+التواصل غير اللفظي لا أثر له على الباثوس.
+توجد وصفة رياضية واحدة لتوازن الأنماط الثلاثة.
+يجب أن يكون الإيثوس حاضراً دائماً كأساس.
+التعداد يمكن أن يخدم اللوغوس والباثوس معاً.
+التلطيف قد يُستعمل للتلاعب بالتهوين من الواقع.
+التشبيه يحذف أداة التشبيه.
+للريبورتاج والقصيدة والبرنامج الحواري بعد حجاجي.
+رجل القش ينقل حجة الخصم بأمانة.
+ما معنى دراسة اللغة «في ذاتها ومن أجل ذاتها»؟
+لماذا تغير صفة المتكلم معنى «نحن في حالة حرب»؟
+ما الثلاثية التي تلخص مجال تحليل الخطاب؟
+قول معارض «ما زالوا يعدوننا بأيام سعيدة»: ما الآلية؟
+ما وظيفة ضمير الملكية في «أطفالنا»؟
+لماذا يسهم تنظيم الحجج في قوة اللوغوس؟
+ما خطأ من يحصر الفصاحة في اللغة المزخرفة؟
+ما العلاقة بين الإيثوس المسبق والمبني لخطيب مجهول؟
+ما الحد الأخلاقي بين الباثوس المشروع والمتلاعب؟
+ما خطر الاستقراء من ملاحظات قليلة؟
+لماذا القياس مقنع دون أن يكون برهاناً رياضياً؟
+كيف يجمع الاستفهام البلاغي بين الباثوس واللوغوس؟
+ما الحدّان في استعمال التلطيف؟
+في «الهارب»، ماذا يبني نداء «سيدي الرئيس»؟
+في «الهارب»، ما السجل الغالب في ذكر مآسي الأسرة؟
+أي محسن يبني تكرار «ارفضوا» في القصيدة؟
+ماذا يكشف وصف الرئيس بـ«الرسول الطيب»؟
+ما أسلوب إعلان «مزارعي لوي» عن ChatGPT؟
+في كاريكاتير آلان بارت، من أين ينشأ النقد؟
+ما البنية المنطقية للاحتكام للجهل؟
+لماذا تضر المعضلة الزائفة بحرية الحكم؟
+كيف ترد عقلياً على الشخصنة؟
+لماذا يفشل المنحدر الزلق منطقياً؟
+أي كفاءة مواطنية ينميها إتقان المغالطات؟
+لماذا تدرس البلاغة المعاصرة الميمات والإيموجي؟
+ما أثر الجمع بين القصة الشخصية والإحصاءات؟
+كيف يخدم الاتساق بالإحالة تحليل الخطاب؟
+كيف يتفاعل الكايروس والمكان في خطاب رسمي؟
+ما الذي يفرض الحياد القانوني في نشرة الأخبار؟
+لماذا ينتمي السرد التجاري إلى البلاغة؟
+أي محسن مثالي لتلخيص برنامج بمقابلة رؤيتين؟
+ما الفرق بين محسنات الصوت ومحسنات المعنى؟
+لماذا يعتمد الإيثوس المبني على اتساق الأقوال والأفعال؟
+ما أثر الجمع بين «أنا» و«رفضاً قاطعاً»؟
+ما أهم إضافة للبلاغة الحديثة مقارنة بالقديمة؟
+اللهجة غير الفصيحة أدنى من اللغة الأدبية في اللسانيات الوصفية.
+العنوان المثير ليس فعلاً كلامياً لأنه مكتوب.
+ملاءمة الخطاب تقاس بين ملفوظاته ومع السياق.
+الإيثوس المسبق الجيد يعفي من الاعتناء بالإيثوس المبني.
+الاستنباط والاستقراء يسيران في الاتجاه المنطقي نفسه.
+السخط على الظلم رافعة مشروعة إذا ظل أخلاقياً.
+المبالغة قد تكون درامية أو فكاهية.
+المغالطة تنجح ما دام الخطأ مخفياً.
+قصيدة «الهارب» توجه نداءً مباشراً للفعل رغم شكلها الشعري.
+البرنامج الحواري بلا بعد حجاجي.
+السخرية تقوم على تواطؤ ذهني بين الخطيب والجمهور.
+القوانين يمكن أن تكون أدلة عقلية في اللوغوس.
+اختيار المفردات محايد وصوتي فقط.
+التنظيم والإلقاء مرحلة واحدة.
+البلاغة تساعد على حماية العقل الحر من التلاعب.`.split("\n");
+const L=(f,a)=>st.lang?a:f;
+const $=i=>document.getElementById(i);
+const el=(t,c,x,p)=>{const e=document.createElement(t);e.className=c;e.textContent=x;p.append(e);return e};
+let st={lang:0,g:0,a:{},page:1,y:0};try{Object.assign(st,JSON.parse(localStorage.getItem("ling5"))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem("ling5",JSON.stringify(st))}catch(e){}};
+document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>$(b.dataset.go).scrollIntoView());
+const KEY=["BABACABABBABABBAABBABABABCDABAABABA","BAABABAAABCAAAAAABAACABDABAAAABAABA","A".repeat(35)];
+function parse(t){const Q=[];let q;for(let l of t.split("\n")){l=l.replace(/\*\*/g,"").trim().replace(/^(\d+\.|[*-])\s*/,"");let m;
+if(m=l.match(/^\((QCM|Vrai\/Faux)\)\s*(.+)/)){const a=m[2].match(/→\s*(Vrai|Faux)/);q={tf:m[1]!="QCM",q:m[2].split("→")[0].trim(),o:[],v:a&&a[1],x:""};Q.push(q)}
+else if(q&&(m=l.match(/^([A-D])\)\s*(.+)/)))q.o.push(m[2]);
+else if(q&&(m=l.match(/Explication\s*:\*?\s*(.+)/)))q.x=m[1];
+else if(q&&q.tf&&(m=l.match(/(?:Réponse\s*:|→)\s*(Vrai|Faux)/)))q.v=m[1]}return Q}
+let names;let Q=[],sure=false;
+const lv=g=>Q.slice(g*50,g*50+50);
+const count=g=>lv(g).filter((q,n)=>st.a[g+"-"+n]).length;
+const locked=g=>g>0&&(locked(g-1)||count(g-1)<50);
+function exam(){names=L(["Facile","Moyen","Difficile"],["سهل","متوسط","صعب"]);const V=$("ev");V.innerHTML="";if(locked(st.g))st.g=0;const g=st.g;
+const tabs=el("div","row","",V);names.forEach((n,i)=>{const b=el("button","",(locked(i)?"🔒 ":"")+n+" ("+count(i)+"/50)",tabs);b.disabled=locked(i);b.setAttribute("aria-pressed",i==g);b.onclick=()=>{st.g=i;exam();save()}});
+if(g<2&&locked(g+1))el("small","",L("Répondez aux 50 questions pour ouvrir : ","أجب عن الـ 50 سؤالاً لفتح مستوى ")+names[g+1],V);
+let good=0;const score=el("div","box","",V);
+lv(g).forEach((q,n)=>{const id=g+"-"+n,right=q.tf?q.v:q.o["ABCD".indexOf(KEY[g][n])],p=st.a[id];let o=q.tf?["Vrai","Faux"]:q.o;if(!q.tf){const k=(n*3+g)%4;o=o.slice(k).concat(o.slice(0,k))}
+const c=el("div","box fr","",V);c.dir="ltr";el("b","",(n+1)+". "+q.q,c);if(st.lang)el("p","",T[g*50+n],c).dir="rtl";if(p==right)good++;
+o.forEach(x=>{const ok=p&&x==right,no=p==x&&x!=right;const b=el("button","opt"+(ok?" ok":no?" no":""),(ok?"✓ ":no?"✗ ":"")+x,c);b.disabled=!!p;b.onclick=()=>{st.a[id]=x;const y=scrollY;exam();scrollTo({top:y,behavior:"instant"});save()}});
+if(p&&q.x)el("p","",q.x,c)});
+score.textContent=L("Répondues ","أجبت ")+count(g)+"/50, "+L("correctes ","الصحيح ")+good;
+const r=el("button","",sure?L("Appuyez encore","اضغط مرة أخرى للتأكيد"):L("Tout réinitialiser","تصفير الامتحان كله"),V);r.onclick=()=>{if(!sure){sure=true;r.textContent=L("Appuyez encore","اضغط مرة أخرى للتأكيد");return}sure=false;st.a={};st.g=0;exam();$("exam").scrollIntoView();save()}}
+function chrome(){document.documentElement.lang=L("fr","ar");document.documentElement.dir=L("ltr","rtl");document.querySelectorAll("[data-t]").forEach(e=>e.textContent=e.dataset.t.split("|")[st.lang]);$("lang").textContent=L("عربي","FR")}
+$("lang").onclick=()=>{st.lang=1-st.lang;chrome();if(Q.length==150)exam();save()};
+chrome();const y0=st.y;
+const ready=fetch("questions5.txt",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{Q=parse(t);if(Q.length!=150)$("ev").textContent="عدد الأسئلة المقروءة "+Q.length+" بدل 150، راجع ملف questions5.txt";else exam()}).catch(()=>$("ev").textContent="ارفع ملف questions5.txt جنب الصفحة");
+ready.then(()=>{scrollTo({top:y0,behavior:"instant"});let t;addEventListener("scroll",()=>{clearTimeout(t);t=setTimeout(()=>{st.y=scrollY;save()},150)})});
+let doc,busy=false;
+async function show(n){if(!doc||busy)return;busy=true;st.page=Math.min(Math.max(n,1),doc.numPages);const pg=await doc.getPage(st.page),v=pg.getViewport({scale:2}),c=$("cv");c.width=v.width;c.height=v.height;await pg.render({canvasContext:c.getContext("2d"),viewport:v}).promise;$("num").textContent=st.page+" / "+doc.numPages;busy=false;save()}
+$("prev").onclick=()=>show(st.page-1);$("next").onclick=()=>show(st.page+1);
+addEventListener("keydown",e=>{if(e.key=="ArrowRight")show(st.page+1);if(e.key=="ArrowLeft")show(st.page-1)});
+$("cv").onclick=e=>{const r=$("cv").getBoundingClientRect();show(st.page+(e.clientX>r.left+r.width/2?1:-1))};
+let x0;$("cv").addEventListener("touchstart",e=>x0=e.touches[0].clientX,{passive:true});$("cv").addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(st.page+(d<0?1:-1))});
+if(window.pdfjsLib){pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";pdfjsLib.getDocument("cours.pdf").promise.then(d=>{doc=d;show(st.page)}).catch(()=>$("num").textContent="ارفع ملف cours.pdf")}
+</script></body></html>
