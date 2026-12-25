@@ -1,252 +1,227 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>لغويات وبلاغة: الجزء الأول</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0a0e14;--card:#10151e;--ink:#f3f6fa;--mut:#93a0b4;--edge:#222b39;--cy:#43bfdc;--navy:#08131c;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+:root{color-scheme:dark;--bg:#0a0e14;--card:#10151e;--ink:#f3f6fa;--mut:#93a0b4;--edge:#222b39;--cy:#43bfdc;--navy:#08131c;--ok:#12573c;--no:#6b2630;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(62px + env(safe-area-inset-top,0px))}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,Tajawal,sans-serif}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--edge)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(10,14,20,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--edge)}
 .bar,main{max-width:920px;margin:auto;padding:10px 16px}
 header .bar{display:flex;flex-wrap:nowrap;gap:6px;padding:6px 10px;align-items:center;justify-content:space-between}
 .logo{width:30px;height:30px;border-radius:8px;background:var(--cy);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:.82rem;flex-shrink:0}
-.nav-compact{display:flex;flex-wrap:nowrap;gap:4px;margin:0;align-items:center;overflow-x:auto}
-.nav-compact button{padding:4px 8px;font-size:.76rem;border-radius:7px;white-space:nowrap}
+.nav-compact{display:flex;flex-wrap:nowrap;gap:4px;margin:0;align-items:center;overflow-x:auto;scrollbar-width:none}
+.nav-compact::-webkit-scrollbar{display:none}
+.nav-compact button{padding:4px 8px;font-size:.76rem;border-radius:7px;white-space:nowrap;flex-shrink:0}
 header #lang{padding:4px 9px;font-size:.76rem;border-radius:7px;flex-shrink:0;margin-inline-start:auto}
 small{color:var(--mut)}
-.hero{margin:32px 0;padding:clamp(20px,5vw,40px);border:1px solid var(--edge);border-radius:24px;background:radial-gradient(circle at 100% 0,#43bfdc1f,transparent 45%),var(--card)}
+.hero{margin:24px 0 32px;padding:clamp(20px,5vw,38px);border:1px solid var(--edge);border-radius:24px;background:radial-gradient(circle at 100% 0,#43bfdc1f,transparent 45%),var(--card)}
 .pill{display:inline-block;border:1px solid #43bfdc55;background:#43bfdc14;color:var(--cy);border-radius:99px;padding:2px 14px;font-size:.8rem;font-weight:600}
-h1{font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.35;margin:16px 0 10px;font-weight:800}h1 span{display:block;color:var(--cy)}
-.sec{display:block;color:var(--cy);font-weight:800;font-size:.8rem;margin-top:48px}h2{margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid var(--edge)}h3{margin:4px 0;font-size:1.05rem}p{margin:6px 0}
-.row{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
-button,.btn{display:inline-block;font:600 .95rem/1.6 Inter,Tajawal,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--edge);border-radius:10px;padding:8px 16px;cursor:pointer;text-decoration:none}
-button[aria-pressed=true],.main{background:var(--cy);color:var(--navy);border-color:var(--cy)}:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
-.box{background:var(--card);border:1px solid var(--edge);border-radius:16px;padding:16px;margin:14px 0}.fr{direction:ltr;text-align:left}
+h1{font-size:clamp(1.5rem,5vw,2.2rem);line-height:1.35;margin:14px 0 8px;font-weight:800}h1 span{display:block;color:var(--cy)}
+.sec{display:block;color:var(--cy);font-weight:800;font-size:.78rem;margin-top:42px;letter-spacing:.05em}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;user-select:none;padding-bottom:12px;border-bottom:1px solid var(--edge);margin:0 0 14px}
+.sec-head h2{margin:0;padding:0;border:0;font-size:1.35rem}
+.sec-arrow{background:var(--card);border:1px solid var(--edge);color:var(--cy);width:32px;height:32px;border-radius:8px;display:grid;place-items:center;font-size:1rem;transition:transform .2s ease;flex-shrink:0;padding:0;cursor:pointer}
+.sec-head:hover .sec-arrow{background:#1e293b}
+section.collapsed .sec-arrow{transform:rotate(-90deg)}
+section.collapsed .sec-body{display:none!important}
+h3{margin:4px 0;font-size:1.03rem}p{margin:6px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;align-items:center}
+button,.btn{display:inline-block;font:600 .92rem/1.5 Inter,Tajawal,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--edge);border-radius:10px;padding:7px 14px;cursor:pointer;text-decoration:none}
+button[aria-pressed=true],.main{background:var(--cy);color:var(--navy);border-color:var(--cy)}:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+.box{background:var(--card);border:1px solid var(--edge);border-radius:16px;padding:15px;margin:12px 0}.fr{direction:ltr;text-align:left}
 .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.video{aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:16px;border-radius:18px;border:2px solid var(--cy);background:radial-gradient(circle at 50% 0,#43bfdc55,transparent 60%),#08131c;color:#fff;text-decoration:none}
-.video b{font-size:1.05rem;color:#fff}.video small{color:var(--cy)}.play{background:#e62117;color:#fff;border-radius:14px;padding:6px 24px;font-size:1.4rem}
 .player{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
-.opt{display:block;width:100%;margin-top:8px;text-align:left;font-weight:400}.opt:disabled{cursor:default;color:var(--ink)}.ok{background:#12573c}.no{background:#6b2630}
-.stage{text-align:start}.stage small{display:block;color:inherit}.stage:disabled{opacity:.55;cursor:not-allowed}summary{cursor:pointer;font-weight:600}
+.opt{display:block;width:100%;margin-top:8px;text-align:left;font-weight:400;padding:8px 12px}.opt:disabled{cursor:default;color:var(--ink)}
+.ok{background:var(--ok)!important;border-color:#1a7a53!important}.no{background:var(--no)!important;border-color:#9e3746!important}
+.stage{text-align:start}.stage small{display:block;color:inherit}.stage:disabled{opacity:.55;cursor:not-allowed}
+.qa-ans{color:var(--cy);font-weight:600;margin-top:4px}.qa-ar{color:#cbd5e1;font-size:.94rem;margin-top:4px}
 .pdf{position:fixed;left:-9999px;top:0;width:700px;background:#fff;color:#08131c;padding:0 20px}.pdf>div{padding:12px 0;border-bottom:2px solid #43bfdc}
-</style></head><body>
-<header><div class="bar"><div class="logo">LR</div><nav class="nav-compact" id="nav"></nav><button id="lang"></button></div></header>
-<main><div class="hero"><span class="pill" data-t="Université de Béni-Suef, Faculté des Lettres, Département de français|جامعة بني سويف، كلية الآداب، قسم اللغة الفرنسية"></span>
-<h1><bdi data-t="Cours de linguistique et de rhétorique|مقرر اللغويات والبلاغة"></bdi><span data-t="Partie 1 : La linguistique et le discours|الجزء الأول: اللسانيات والخطاب"></span></h1>
-<p><small data-t="4ème année, 2026-2027. Présenté par : Dr. Yasmine Mohamed Bacha|الفرقة الرابعة، 2026-2027. دكتورة المادة: د. ياسمين محمد باشا"></small></p>
-<div class="row"><button class="main" data-go="videos" data-t="Commencer par les vidéos|ابدأ بالفيديوهات"></button><button data-go="exam" data-t="Accéder à l’examen (72 questions)|ادخل الامتحان (72 سؤال)"></button></div></div>
-<section id="videos"><span class="sec">SECTION 1</span><h2 data-t="Vidéos du cours|فيديوهات المقرر"></h2><div class="grid" id="vids"></div></section>
-<section id="study"><span class="sec">SECTION 2</span><h2 data-t="Cours écrit|الشرح المكتوب"></h2><div id="sv"></div></section>
-<section id="exam"><span class="sec">SECTION 3</span><h2 data-t="Examen|الامتحان"></h2><div id="ev"></div></section></main>
+@media print{header,.no-print,.sec-arrow{display:none!important}body{background:#fff;color:#000}.box{border-color:#ccc;background:#fff;color:#000}section.collapsed .sec-body{display:block!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="logo">LR</div>
+    <nav class="nav-compact" id="nav"></nav>
+    <button id="lang">FR</button>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <span class="pill" data-t="Université de Béni-Suef, Faculté des Lettres, Département de français|جامعة بني سويف، كلية الآداب، قسم اللغة الفرنسية"></span>
+    <h1>
+      <bdi data-t="Cours de linguistique et de rhétorique|مقرر اللغويات والبلاغة"></bdi>
+      <span data-t="Partie 1 : La linguistique et le discours|الجزء الأول: اللسانيات والخطاب"></span>
+    </h1>
+    <p><small data-t="4ème année, 2026-2027. Présenté par : Dr. Yasmine Mohamed Bacha|الفرقة الرابعة، 2026-2027. دكتورة المادة: د. ياسمين محمد باشا"></small></p>
+    <div class="row">
+      <button class="main" data-go="videos" data-t="Commencer par les vidéos|ابدأ بالفيديوهات"></button>
+      <button data-go="exam" data-t="Accéder à l’examen (72 questions)|ادخل الامتحان (72 سؤال)"></button>
+    </div>
+  </div>
+
+  <section id="videos">
+    <span class="sec">SECTION 1</span>
+    <div class="sec-head" onclick="toggleSec('videos')">
+      <h2 data-t="Vidéos du cours|فيديوهات المقرر"></h2>
+      <button type="button" class="sec-arrow" aria-label="Toggle">▾</button>
+    </div>
+    <div class="sec-body">
+      <div class="grid" id="vids"></div>
+    </div>
+  </section>
+
+  <section id="study">
+    <span class="sec">SECTION 2</span>
+    <div class="sec-head" onclick="toggleSec('study')">
+      <h2 data-t="Cours écrit &amp; Banque Q&amp;A|الشرح المكتوب وبنك الأسئلة"></h2>
+      <button type="button" class="sec-arrow" aria-label="Toggle">▾</button>
+    </div>
+    <div class="sec-body">
+      <div id="sv"></div>
+    </div>
+  </section>
+
+  <section id="exam">
+    <span class="sec">SECTION 3</span>
+    <div class="sec-head" onclick="toggleSec('exam')">
+      <h2 data-t="Examen|الامتحان"></h2>
+      <button type="button" class="sec-arrow" aria-label="Toggle">▾</button>
+    </div>
+    <div class="sec-body">
+      <div id="ev"></div>
+    </div>
+  </section>
+</main>
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script>
-const S=`Qu’est-ce que la linguistique ?|ما هي اللسانيات؟|Science qui étudie le langage et les langues de façon objective et méthodique. Elle devient une science moderne avec Saussure (Cours de linguistique générale, 1916).|العلم الذي يدرس اللغة واللغات بموضوعية ومنهجية، وأصبح علماً حديثاً مع دي سوسير (1916).
-Domaines d’étude|مجالات الدراسة|Phonétique et phonologie (sons), morphologie (mots), syntaxe (phrases), sémantique (sens), pragmatique (contexte), socio-, psycholinguistique et linguistique historique.|الأصوات، الصرف، التركيب، الدلالة، التداولية، واللسانيات الاجتماعية والنفسية والتاريخية.
-Linguistique et grammaire|اللسانيات والنحو|La linguistique est descriptive : toutes les langues, sans hiérarchie, l’erreur est un signe d’évolution. La grammaire traditionnelle est prescriptive : une norme, la langue écrite, l’erreur est une faute. La grammaire n’est qu’un aspect de la linguistique.|اللسانيات وصفية وترى الخطأ مؤشر تطور، والنحو التقليدي معياري يدين الخطأ، وهو مجرد جانب من اللسانيات.
-Au-delà de la phrase|ما وراء الجملة|Énoncés liés par la cohésion (connecteurs, anaphores) et la cohérence. Ex. : allocution présidentielle (constat, mesures, appel à l’unité).|ملفوظات يربطها الاتساق والانسجام، مثل خطاب رئاسي: رصد الوضع ثم الإجراءات ثم الدعوة للوحدة.
-Une forme d’action|شكل من الفعل|Dire, c’est faire. Ex. : « Inflation : vers une année noire » alerte et influence les ménages.|القول فعل: عنوان التضخم يحذر ويؤثر في سلوك الأسر.
-Interactif|تفاعلي|Orienté vers un destinataire présent ou absent, il anticipe ses objections. Ex. : « Je sais bien que certains doutent… »|موجه لمتلقٍّ حاضر أو غائب ويستبق اعتراضاته.
-Contextualisé|سياقي|Qui parle, à qui, quand, où. « Nous sommes en guerre » change de portée selon que c’est un citoyen ou le Président.|من يتكلم ولمن ومتى وأين؛ «نحن في حرب» تختلف بين مواطن ورئيس.
-Pris en charge par un sujet|تتبناه ذات متكلمة|Pronoms, modalisateurs, adjectifs évaluatifs construisent l’ethos. Ex. : « Je refuse catégoriquement ce recul inacceptable. »|الضمائر وعبارات التعديل والصفات التقييمية تبني الإيثوس.
-Régi par des normes|محكوم بمعايير|Chaque genre (JT de 20h, interview, éditorial) impose structure, registre et durée.|لكل جنس خطابي بنية ومستوى لغوي ومدة.
-Interdiscours|الخطاب البيني|Il reprend, cite, réfute d’autres discours. Ex. : « La rupture », « Le changement ».|يستعيد خطابات أخرى ويقتبسها ويفندها، مثل شعاري «القطيعة» و«التغيير».
-Construction sociale du sens|بناء المعنى اجتماعياً|« Clandestins », « migrants », « réfugiés » construisent des visions différentes (menace ou drame humain).|اختيار المصطلح يبني رؤية مختلفة: تهديد أو مأساة إنسانية.
-Synthèse|خلاصة|Le discours est un ensemble d’énoncés cohérents et pertinents entre eux et avec le contexte. Son analyse étudie les liens entre discours, cognition et société.|الخطاب ملفوظات متماسكة وملائمة للسياق، وتحليله يدرس علاقته بالإدراك والمجتمع.`.split("\n").map(l=>l.split("|"));
-const E=`Qu’est-ce que la linguistique ?|La science objective du langage et des langues|L’art de convaincre|Les règles d’orthographe|L’étude de la littérature classique
-Le père de la linguistique moderne (1916) ?|Ferdinand de Saussure|Aristote|Noam Chomsky|Roman Jakobson
-Qui étudie les sons de la parole ?|Phonétique et phonologie|Syntaxe|Sémantique|Morphologie
-Qui étudie la formation des mots ?|La morphologie|La pragmatique|La syntaxe|La phonologie
-Approche de la linguistique ?|Descriptive|Prescriptive|Normative|Élitiste
-Exemple d’organisation au-delà de la phrase ?|Une allocution présidentielle en crise|Un poème de Baudelaire|Une liste de courses|Un dictionnaire bilingue
-« Le discours est une forme d’action » signifie :|Dire, c’est faire|Parler transmet des chiffres|Le discours remplace les lois|Il faut crier
-Qu’est-ce qui change la portée de « Nous sommes en guerre » ?|Le contexte|La longueur de la phrase|La couleur de l’encre|Le nombre de voyelles
-La linguistique décrit la langue telle qu’elle devrait être.|F
-Tout discours est orienté vers un destinataire.|V
-La syntaxe étudie la combinaison des mots en phrases.|V
-Un discours se comprend pleinement hors de ses circonstances.|F
-#Le titre de l’ouvrage de Saussure (1916) ?|Cours de linguistique générale|Traité de grammaire générale|La Rhétorique des langues|L’Art du bien dire
-Qui étudie le sens ?|La sémantique|La phonétique|La morphologie|La syntaxe
-Qui étudie la langue en contexte ?|La pragmatique|La morphologie|La phonologie|La grammaire
-Rapports entre langue et société ?|Sociolinguistique|Psycholinguistique|Phonétique|Syntaxe
-« Inflation : vers une année noire » est :|Une mise en garde|Un jeu de mots|Une phrase sans sens|Une règle grammaticale
-Un discours pris en charge par un sujet ?|« Je refuse catégoriquement ce recul »|Un tableau de chiffres|Une définition de dictionnaire|Un code informatique
-Un genre codifié ?|Le JT de 20 heures|Une pensée silencieuse|Un cri de surprise|Un mot isolé
-« Clandestins / migrants / réfugiés » illustre :|La construction sociale du sens|La phonologie|La grammaire prescriptive|La morphologie verbale
-La linguistique dépasse largement la grammaire.|V
-La psycholinguistique étudie langue et esprit.|V
-Un discours apparaît toujours ex nihilo.|F
-La linguistique descriptive condamne l’erreur.|F
-#Objectif de la grammaire traditionnelle ?|Fixer une norme, une langue « pure »|Comprendre la cognition|Étudier les langues des signes|Analyser les dialectes
-Son champ privilégié ?|La langue écrite et littéraire|Toutes les langues|Les langues signées|Les échanges numériques
-Cohésion et cohérence ?|Liens formels / unité thématique|Aucun lien entre elles|La cohérence concerne les sons|La cohésion concerne l’oral
-« Je sais bien que certains doutent… » : le candidat…|Intègre les objections pour y répondre|Évite le sujet|Fait une faute de syntaxe|Décrit une règle
-Marqueurs de subjectivité ?|Pronoms, modalisateurs, adjectifs évaluatifs|Points-virgules|Dates historiques|Numéros de pages
-L’ethos est :|L’image de soi construite dans le discours|Le rythme des phrases|La longueur du texte|Le dictionnaire utilisé
-Réutiliser « La rupture » relève de :|L’interdiscours|La phonétique|La syntaxe|La prescription
-L’analyse du discours concerne :|Les agencements de phrases, la cognition, la société|Les phrases isolées|L’orthographe|Les verbes irréguliers
-La linguistique n’étudie que les langues écrites prestigieuses.|F
-La linguistique historique étudie langue et histoire.|V
-Allocution : constat, mesures, appel à l’unité.|V
-Connecteurs et anaphores contribuent à la cohésion.|V
-#La prescription est :|La norme jugée correcte par les grammairiens|L’observation neutre|L’étude des sons|La traduction automatique
-Objectif de la linguistique ?|Comprendre les mécanismes cognitifs, sociaux, historiques|Éviter les fautes|Imposer une langue|Interdire les emprunts
-« Inacceptable » est :|Un adjectif évaluatif subjectif|Une description neutre|Un connecteur logique|Une anaphore
-Qu’est-ce qui impose structure, registre et durée ?|Le genre codifié|La phonologie|La morphologie|Le hasard
-L’interdiscours consiste à :|Reprendre, réfuter, citer des discours antérieurs|Ignorer le déjà-dit|Supprimer les citations|Éviter les références
-« Clandestins » tend à construire :|Une menace|Une perception neutre|Une victoire sportive|Un phénomène climatique
-La pragmatique étudie :|L’usage en contexte|Les syllabes|Les mots composés|L’ordre des adjectifs
-Ce qui n’est PAS une caractéristique du discours :|Isolé et figé dans une phrase|Interactif|Contextualisé|Construit le sens
-Dans « Je refuse », « refuse » est un verbe d’attitude.|V
-Un tweet institutionnel n’a aucune norme.|F
-L’interdiscours mobilise citations, clichés et slogans.|V
-La linguistique juge ce qui est bien ou mal dit.|F
-#La langue « en elle-même et pour elle-même » :|Un système autonome, sans jugement de valeur|Un moyen de corriger les copies|La seule littérature|Le refus de la communication
-« Transphrastique » signifie :|Au-delà de la phrase isolée|Toujours en prose|Sans subordonnées|Traduit d’une langue à l’autre
-« On nous promet encore des jours heureux… » :|Un clin d’œil ironique (interdiscours)|Une faute de morphologie|Une définition scientifique|Un acte purement informatif
-Le statut de l’énonciateur modifie :|La portée pragmatique de l’énoncé|Rien|L’orthographe|La cohérence thématique
-8e caractéristique : le discours…|Façonne les représentations sociales|Reflète passivement la réalité|N’a aucun rapport au réel|Dépend de la grammaire seule
-Le cadre légal d’impartialité du JT est :|Une contrainte de genre|Une erreur|Une figure de style|Un procédé morphologique
-Le locuteur construit position et ethos par :|La subjectivité et la modalisation|La suppression des pronoms|L’absence de verbes d’attitude|L’absence de destinataire
-La triade de l’analyse du discours ?|Discours, cognition, société|Phonétique, orthographe, ponctuation|Passé, présent, futur|Nom, verbe, adjectif
-Une variété non standard est scientifiquement inférieure.|F
-La pertinence se mesure entre énoncés et avec le contexte.|V
-L’interactivité exige un destinataire présent.|F
-Un titre alarmiste peut modifier le comportement des ménages.|V
-#L’anaphore (analyse du discours) assure :|La reprise et la cohésion entre phrases|La suppression de la logique|La fin d’un chapitre|Une erreur de syntaxe
-Rapport linguistique / grammaire ?|La grammaire est un aspect de la linguistique|La linguistique est une partie de la grammaire|Elles sont incompatibles|La grammaire étudie toutes les langues
-Anticiper les doutes de l’électorat mobilise :|La dimension interactive|La morphologie dérivationnelle|La transcription phonétique|La prescription académique
-Pourquoi le choix « migrants / réfugiés » n’est-il pas neutre ?|Il oriente la perception collective|Les voyelles diffèrent|C’est de la ponctuation|Ces mots sont interdits
-Le cadre de production d’un discours :|Qui parle, à qui, quand, où, contexte historique|Le nombre de paragraphes|La police de caractères|La nationalité du correcteur
-« Je » + « catégoriquement » :|Renforce la prise en charge subjective|Efface l’énonciateur|Crée un doute|Décrit la nature
-Déformer ou prolonger un discours prouve que :|Le sens se construit en réseau interdiscursif|Le discours est un système clos|La grammaire suffit|Tout est plagiat
-L’apport de l’analyse du discours :|Étudier le texte comme un tout lié à la société|Rejeter le sens|Se limiter aux verbes|Privilégier la norme
-Socio- et psycholinguistique relèvent de la linguistique.|V
-Un titre de presse n’est pas un acte de langage car écrit.|F
-« Titres, actualité, reportage » illustre une norme de genre.|V
-La linguistique observe des faits langagiers réels.|V`.split("#").map(g=>g.trim().split("\n").map(l=>l.split("|")));
-const T=`ما هي اللسانيات؟
-من هو أبو اللسانيات الحديثة (1916)؟
-أي مجال يدرس أصوات الكلام؟
-أي مجال يدرس تكوين الكلمات؟
-ما منهج اللسانيات؟
-ما مثال التنظيم الذي يتجاوز الجملة؟
-«الخطاب شكل من أشكال الفعل» تعني:
-ما الذي يغير مدى عبارة «نحن في حالة حرب»؟
-اللسانيات تصف اللغة كما ينبغي أن تكون.
-كل خطاب موجه إلى متلقٍّ.
-علم التركيب يدرس تأليف الكلمات في جمل.
-يمكن فهم الخطاب تماماً بمعزل عن ظروفه.
-#ما عنوان كتاب سوسير (1916)؟
-أي مجال يدرس المعنى؟
-أي مجال يدرس اللغة في السياق؟
-ما الذي يدرس العلاقة بين اللغة والمجتمع؟
-عنوان «التضخم: نحو عام أسود» هو:
-أي مثال لخطاب تتبناه ذات متكلمة؟
-أي مثال لجنس خطابي مقنن؟
-«متسللين / مهاجرين / لاجئين» مثال على:
-اللسانيات تتجاوز النحو بكثير.
-اللسانيات النفسية تدرس اللغة والعقل.
-الخطاب يظهر دائماً من العدم.
-اللسانيات الوصفية تدين الخطأ.
-#ما هدف النحو التقليدي؟
-ما مجال دراسته المفضل؟
-ما الفرق بين الاتساق والانسجام؟
-«أعلم أن بعضكم يشك…»: ماذا يفعل المرشح؟
-ما مؤشرات الذاتية؟
-الإيثوس هو:
-إعادة استخدام «القطيعة» تنتمي إلى:
-بماذا يهتم تحليل الخطاب؟
-اللسانيات لا تدرس إلا اللغات المكتوبة الراقية.
-اللسانيات التاريخية تدرس اللغة والتاريخ.
-الخطاب الرئاسي: رصد، إجراءات، دعوة للوحدة.
-الروابط والإحالات تسهم في الاتساق.
-#المعيارية هي:
-ما هدف اللسانيات؟
-كلمة «غير المقبول» هي:
-ما الذي يفرض البنية والمستوى اللغوي والمدة؟
-الخطاب البيني يقوم على:
-مصطلح «متسللين» يميل إلى بناء صورة:
-ماذا تدرس التداولية؟
-ما الذي ليس من خصائص الخطاب؟
-في «أرفض»، الفعل «أرفض» فعل موقف.
-التغريدة المؤسسية لا تخضع لأي معيار.
-الخطاب البيني يستعمل الاقتباسات والعبارات الجاهزة والشعارات.
-اللسانيات تحكم على الكلام بالصحة أو الخطأ.
-#دراسة اللغة «في ذاتها ومن أجل ذاتها» تعني:
-«عابر للجملة» تعني:
-«ما زالوا يعدوننا بأيام سعيدة…» هي:
-صفة المتكلم تغير:
-الخاصية الثامنة: الخطاب…
-الإطار القانوني للحياد في نشرة الأخبار هو:
-كيف يبني المتكلم موقفه وصورته؟
-ما ثلاثية تحليل الخطاب؟
-التنوع اللغوي غير الفصيح أدنى علمياً.
-الملاءمة تقاس بين الملفوظات ومع السياق.
-التفاعلية تشترط حضور المتلقي.
-العنوان المثير للقلق قد يغير سلوك الأسر.
-#الإحالة (العائد) في تحليل الخطاب تضمن:
-ما العلاقة بين اللسانيات والنحو؟
-استباق شكوك الناخبين يوظف:
-لماذا اختيار «مهاجرين / لاجئين» ليس محايداً؟
-إطار إنتاج الخطاب هو:
-اجتماع «أنا» مع «رفضاً قاطعاً»:
-تحوير خطاب أو تطويره يثبت أن:
-ما إضافة تحليل الخطاب؟
-اللسانيات الاجتماعية والنفسية من فروع اللسانيات.
-عنوان الصحيفة ليس فعلاً كلامياً لأنه مكتوب.
-«العناوين ثم الأخبار ثم التقرير» مثال لمعيار الجنس.
-اللسانيات تلاحظ وقائع لغوية حقيقية.`.split("#").map(g=>g.trim().split("\n"));
-const KEY="ling1";let st={lang:0,g:0,mode:0,a:{},done:{},y:0};
-try{Object.assign(st,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
-const $=i=>document.getElementById(i);
-const el=(tag,cls,html,p)=>{const e=document.createElement(tag);e.className=cls;e.innerHTML=html||"";p.append(e);return e};
-const L=(f,a)=>st.lang?a:f;
-const btn=(t,f,p,cls="")=>{const b=el("button",cls,"",p);b.textContent=t;b.onclick=f;return b};
-function videos(){$("vids").innerHTML="";[["Vidéo 1 : Introduction et la linguistique|الفيديو 1: مقدمة واللسانيات","VsrYWwaNLN0"],["Vidéo 2 : Le discours au-delà de la phrase|الفيديو 2: الخطاب ما وراء الجملة","BjVPSrdBtaI"]].forEach(([n,id])=>{const t=n.split("|")[st.lang];
-if(window.claude){el("a","video",`<span class="play">▶</span><b>${t}</b><small>${L("Cliquez pour regarder sur YouTube","اضغط للمشاهدة على يوتيوب")}</small>`,$("vids")).href="https://youtu.be/"+id}else el("div","box",`<iframe class="player" src="https://www.youtube.com/embed/${id}?playsinline=1&rel=0" title="${t}" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><h3>${t}</h3><a class="btn" target="_blank" rel="noopener" href="https://youtu.be/${id}">${L("Ouvrir sur YouTube","المشاهدة على يوتيوب")}</a>`,$("vids"))});
-$("vids").querySelectorAll?.("a.video").forEach(a=>{a.target="_blank";a.rel="noopener"})}
-function chrome(){document.documentElement.lang=L("fr","ar");document.documentElement.dir=L("ltr","rtl");
-document.querySelectorAll("[data-t]").forEach(e=>e.textContent=e.dataset.t.split("|")[st.lang]);$("lang").textContent=L("عربي","FR");
-$("nav").innerHTML="";[["Vidéos|الفيديوهات","videos"],["Cours|الشرح","study"],["Examen|الامتحان","exam"]].forEach(([t,i])=>btn(t.split("|")[st.lang],()=>$(i).scrollIntoView(),$("nav")))}
-document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>$(b.dataset.go).scrollIntoView());
-$("lang").onclick=()=>{st.lang=1-st.lang;chrome();videos();study();exam();save()};
-const item=([f,a,fx,ax],i,full)=>[`<bdi lang="fr">${i+1}. ${f}</bdi>`+(full||st.lang?` / ${a}`:""),`<p class="fr" lang="fr">${fx}</p>`+(full||st.lang?`<p dir="rtl">${ax}</p>`:"")];
-let dl=null;if(window.claude&&claude.use)claude.use("downloads").then(d=>dl=d);
-async function pdf(b){const label=b.textContent;b.disabled=true;b.textContent=L("Préparation…","جارٍ تجهيز الملف…");const box=el("div","pdf","",document.body);box.dir="rtl";
-try{el("div","","<h3>"+"Cours écrit | الشرح المتواصل</h3>",box);S.forEach((s,i)=>{const[h,x]=item(s,i,true);el("div","",`<h3>${h}</h3>${x}`,box)});
-await document.fonts.ready;const doc=new jspdf.jsPDF({unit:"mm",format:"a4"});let y=10;
-for(const c of box.children){const cv=await html2canvas(c,{scale:2,backgroundColor:"#fff"}),h=cv.height*190/cv.width;if(y+h>287){doc.addPage();y=10}doc.addImage(cv.toDataURL("image/jpeg",.92),"JPEG",10,y,190,h);y+=h+2}
-const filename="partie1.pdf";
-if(dl)await dl.save({filename,data:doc.output("blob")});else if(window.claude)throw 0;else doc.save(filename);
-b.textContent=label}catch(e){b.textContent=L("Téléchargement indisponible : demandez le PDF","التنزيل غير متاح هنا، اطلب ملف PDF ممن شارك اللينك")}
-box.remove();b.disabled=false}
-function study(){const V=$("sv");V.innerHTML="";const r=el("div","row","",V);
-btn(L("Télécharger en PDF","تنزيل PDF"),e=>pdf(e.target),r,"main");
-if(!st.lang)el("small","","<span dir=\"rtl\" lang=\"ar\">لعرض ترجمة الأسئلة والجمل، حوّل لغة الموقع إلى العربية من الزر أعلى الصفحة.</span>",r);
-S.forEach((s,i)=>{const[h,x]=item(s,i);el("div","box",`<h3>${h}</h3>${x}`,V)})}
-let names;const need={2:0,4:2};
-const count=g=>E[g].filter((q,n)=>st.a[g+"-"+n]).length;
-const mark=()=>E.forEach((q,g)=>{if(count(g)==12)st.done[g]=1});
-const locked=g=>g in need&&!st.done[need[g]];
-let sure=0;
-function keep(f){const y=scrollY;f();exam();scrollTo({top:y,behavior:"instant"});save()}
-function open(g){st.g=g;sure=0;exam();$("exam").scrollIntoView();save()}
-function exam(){names=L(["Débutant","Intermédiaire","Avancé"],["مبتدئ","متوسط","متقدم"]).flatMap(n=>[n+" 1",n+" 2"]);mark();if(locked(st.g))st.g=0;const g=st.g,V=$("ev");V.innerHTML="";
-let good=0;const info=el("div","box","",V);
-E[g].forEach((q,n)=>{const id=g+"-"+n,tf=q.length==2;let o=tf?["Vrai","Faux"]:q.slice(1);const right=tf?(q[1]=="V"?"Vrai":"Faux"):q[1];
-if(!tf){const k=(n*3+g)%4;o=o.slice(k).concat(o.slice(0,k))}
-const c=el("div","box fr",`<b>${n+1}. ${q[0]}</b>`+L("",`<p dir="rtl">${T[g][n]}</p>`),V),p=st.a[id];if(p==right)good++;
-o.forEach(x=>{const b=btn(p&&x==right?"✓ "+x:p==x?"✗ "+x:x,()=>keep(()=>st.a[id]=x),c,"opt"+(p?x==right?" ok":x==p?" no":"":""));b.disabled=!!p})});
-info.innerHTML=`<h3>${names[g]}</h3>${L("Répondues","أجبت")} ${count(g)}/12, ${L("correctes","الصحيح")} ${good}`;
-const next=g==0?2:g==2?4:0;if(next&&st.done[g])btn(`${L("Ouvrir","افتح")} ${names[next]}`,()=>open(next),el("div","row","",V),"btn main");
-el("h3","",L("Niveaux","المراحل"),V);const grid=el("div","grid","",V);
-names.forEach((t,i)=>{const K=locked(i),b=btn((K?"🔒 ":st.done[i]?"✅ ":"🔓 ")+t,()=>open(i),grid,"stage");b.disabled=K;b.setAttribute("aria-pressed",i==g);
-el("small","",K?`${L("Terminez","أجب عن كل أسئلة")} ${names[need[i]]} (${count(need[i])}/12)`:i%2?L("Facultatif","اختيارية"):L("Principal","أساسية"),b)});
-const r=el("div","row","",V);
-[[L("Recommencer ce niveau","أعد هذه المرحلة"),1],[L("Tout réinitialiser","تصفير الكل وقفل المراحل"),2]].forEach(([t,k])=>btn(sure==k?L("Appuyez encore pour confirmer","اضغط مرة أخرى للتأكيد"):t,()=>{if(sure!=k)return keep(()=>sure=k);sure=0;if(k==2){st.a={};st.done={};st.g=0}else{Object.keys(st.a).forEach(x=>{if(x.startsWith(g+"-"))delete st.a[x]})}exam();$("exam").scrollIntoView();save()},r))}
-const y0=st.y;mark();chrome();videos();study();exam();history.scrollRestoration="manual";
-(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>scrollTo({top:y0,behavior:"instant"}));
-let t;addEventListener("scroll",()=>{clearTimeout(t);t=setTimeout(()=>{st.y=scrollY;save()},150)});
-</script></body></html>
+const VIDS = [["Vidéo 1 : Introduction et la linguistique", "الفيديو 1: مقدمة واللسانيات", "VsrYWwaNLN0"], ["Vidéo 2 : Le discours au-delà de la phrase", "الفيديو 2: الخطاب ما وراء الجملة", "BjVPSrdBtaI"]];
+const S = [["Qu’est-ce que la linguistique ?", "ما هي اللسانيات؟", "Science qui étudie le langage et les langues de façon objective et méthodique. Elle devient une science moderne avec Saussure (Cours de linguistique générale, 1916).", "العلم الذي يدرس اللغة واللغات بموضوعية ومنهجية، وأصبح علماً حديثاً مع دي سوسير (1916)."], ["Domaines d’étude", "مجالات الدراسة", "Phonétique et phonologie (sons), morphologie (mots), syntaxe (phrases), sémantique (sens), pragmatique (contexte), socio-, psycholinguistique et linguistique historique.", "الأصوات، الصرف، التركيب، الدلالة، التداولية، واللسانيات الاجتماعية والنفسية والتاريخية."], ["Linguistique et grammaire", "اللسانيات والنحو", "La linguistique est descriptive : toutes les langues, sans hiérarchie, l’erreur est un signe d’évolution. La grammaire traditionnelle est prescriptive : une norme, la langue écrite, l’erreur est une faute. La grammaire n’est qu’un aspect de la linguistique.", "اللسانيات وصفية وترى الخطأ مؤشر تطور، والنحو التقليدي معياري يدين الخطأ، وهو مجرد جانب من اللسانيات."], ["Au-delà de la phrase", "ما وراء الجملة", "Énoncés liés par la cohésion (connecteurs, anaphores) et la cohérence. Ex. : allocution présidentielle (constat, mesures, appel à l’unité).", "ملفوظات يربطها الاتساق والانسجام، مثل خطاب رئاسي: رصد الوضع ثم الإجراءات ثم الدعوة للوحدة."], ["Une forme d’action", "شكل من الفعل", "Dire, c’est faire. Ex. : « Inflation : vers une année noire » alerte et influence les ménages.", "القول فعل: عنوان التضخم يحذر ويؤثر في سلوك الأسر."], ["Interactif", "تفاعلي", "Orienté vers un destinataire présent ou absent, il anticipe ses objections. Ex. : « Je sais bien que certains doutent… »", "موجه لمتلقٍّ حاضر أو غائب ويستبق اعتراضاته."], ["Contextualisé", "سياقي", "Qui parle, à qui, quand, où. « Nous sommes en guerre » change de portée selon que c’est un citoyen ou le Président.", "من يتكلم ولمن ومتى وأين؛ «نحن في حرب» تختلف بين مواطن ورئيس."], ["Pris en charge par un sujet", "تتبناه ذات متكلمة", "Pronoms, modalisateurs, adjectifs évaluatifs construisent l’ethos. Ex. : « Je refuse catégoriquement ce recul inacceptable. »", "الضمائر وعبارات التعديل والصفات التقييمية تبني الإيثوس."], ["Régi par des normes", "محكوم بمعايير", "Chaque genre (JT de 20h, interview, éditorial) impose structure, registre et durée.", "لكل جنس خطابي بنية ومستوى لغوي ومدة."], ["Interdiscours", "الخطاب البيني", "Il reprend, cite, réfute d’autres discours. Ex. : « La rupture », « Le changement ».", "يستعيد خطابات أخرى ويقتبسها ويفندها، مثل شعاري «القطيعة» و«التغيير»."], ["Construction sociale du sens", "بناء المعنى اجتماعياً", "« Clandestins », « migrants », « réfugiés » construisent des visions différentes (menace ou drame humain).", "اختيار المصطلح يبني رؤية مختلفة: تهديد أو مأساة إنسانية."], ["Synthèse", "خلاصة", "Le discours est un ensemble d’énoncés cohérents et pertinents entre eux et avec le contexte. Son analyse étudie les liens entre discours, cognition et société.", "الخطاب ملفوظات متماسكة وملائمة للسياق، وتحليله يدرس علاقته بالإدراك والمجتمع."]];
+const QA = [["Selon la formule associée à Saussure, la linguistique étudie la langue :", "« en elle-même et pour elle-même ».", "وفقاً للصيغة المرتبطة بسوسير، تدرس اللغويات اللغة: «في ذاتها ومن أجل ذاتها»."], ["Laquelle de ces affirmations décrit correctement l'approche linguistique, par opposition à la grammaire traditionnelle ?", "Elle observe et explique comment les gens parlent réellement.", "تلاحظ وتفسر كيف يتحدث الناس فعلياً."], ["La pragmatique étudie :", "l'usage de la langue en contexte.", "تدرس التداولية استخدام اللغة في السياق."], ["La combinaison des mots en phrases relève :", "de la syntaxe.", "تركيب الكلمات في جمل يندرج ضمن النحو (التركيب)."], ["Face à l'erreur, le linguiste :", "l'analyse comme le signe possible d'une évolution ou d'une variété.", "يحللها كعلامة محتملة على تطور أو تنوع لغوي."], ["Quel rapport la dernière phrase du cours établit-elle entre grammaire et linguistique ?", "La grammaire est une branche de la linguistique, qui la dépasse largement.", "القواعد فرع من اللغويات التي تتجاوزها بشكل واسع."], ["Dire d'un énoncé qu'il est « mal dit » relève :", "d'une attitude prescriptive.", "يندرج تحت موقف معياري (توجيهي)."], ["Lequel de ces couples (domaine / objet) est correct ?", "sociolinguistique / rapports entre langue et société.", "اللغويات الاجتماعية / العلاقات بين اللغة والمجتمع."], ["L'objectif de la grammaire traditionnelle est avant tout de :", "fixer une norme et éviter les fautes.", "تحديد معيار وتجنب الأخطاء."], ["Le cours de Saussure qui a fait de la linguistique une science moderne date de :", "1916.", "يرجع تاريخ محاضرات سوسير إلى عام 1916."], ["Le discours est défini comme une organisation :", "au-delà de la phrase (transphrastique).", "تنظيم يتجاوز حدود الجملة (فوق جملي)."], ["Dans un discours, la cohésion est assurée notamment par :", "les connecteurs et les anaphores.", "يتحقق التماسك الشكلي عبر الروابط والإحالات (الضمائر العائدة)."], ["La progression argumentative de l'allocution présidentielle donnée en exemple est :", "constat de la situation - annonce des mesures - appel à l'unité nationale.", "رصد الوضع - الإعلان عن الإجراءات - الدعوة إلى الوحدة الوطنية."], ["L'idée que « dire, c'est faire » provient :", "de la théorie des actes de langage.", "تنبع من نظرية أفعال الكلام."], ["Le titre « Inflation : vers une année noire pour le pouvoir d'achat » est, selon le cours :", "un acte de mise en garde / d'alerte qui oriente l'opinion.", "فعل تحذير وإنذار يوجه الرأي العام."], ["Dans « Je sais bien que certains parmi vous doutent de l'efficacité de cette réforme... », le locuteur illustre le caractère :", "interactif du discours.", "يوضح المتكلم الطابع التفاعلي للخطاب."], ["Pourquoi « Nous sommes en guerre » n'a-t-il pas la même valeur dans la bouche d'un passant et dans celle du Président à la télévision ?", "À cause du statut de l'énonciateur, du lieu et de la conjoncture.", "بسبب مكانة المتكلم والمكان والظرف الراهن."], ["Dans « Je refuse catégoriquement d'accepter ce recul social inacceptable », l'ethos construit est celui :", "d'un leader ferme et protecteur.", "صورة قائد حازم وحامٍ."], ["Parmi les marqueurs de subjectivité cités dans le cours, on trouve :", "les pronoms je/nous, les modalisateurs, les appréciations.", "ضمائر أنا/نحن، أدوات التموضع/الاحتمال، وألفاظ التقييم."], ["Le journal télévisé de 20 heures illustre le fait que le discours :", "est régi par des normes de genre.", "يحكمه معايير النوع الخطابي."], ["Dire qu'un discours n'apparaît jamais ex nihilo signifie qu'il :", "dialogue avec d'autres discours passés, présents ou à venir.", "يتحاور مع خطابات أخرى ماضية أو حاضرة أو مستقبلية."], ["Réemployer la formule « La rupture » ou « Le changement » relève :", "d'un réseau intertextuel de slogans passés.", "شبكة تناص لشعارات سابقة."], ["Choisir « clandestins », « migrants » ou « réfugiés » pour désigner un même groupe illustre :", "que le discours construit socialement le sens.", "الخطاب يبني المعنى اجتماعياً."], ["L'analyse du discours étudie :", "les agencements de phrases et les relations entre discours, cognition et société.", "ترتيبات الجمل والعلاقات بين الخطاب والإدراك والمجتمع."], ["Laquelle de ces affirmations est FAUSSE d'après le cours ?", "Le discours est indépendant des circonstances de sa production.", "العبارة الخاطئة: الخطاب مستقل عن ظروف إنتاجه."], ["L'allocutaire désigne :", "le destinataire du discours.", "المرسل إليه في الخطاب."], ["Le discours « ne se contente pas de refléter la réalité sociale » : cela signifie qu'il :", "la produit et la façonne.", "ينتجها ويشكلها."], ["Le discours est « interactif » parce qu'il :", "anticipe les réactions, objections ou attentes du destinataire.", "يستبق ردود فعل أو اعتراضات أو توقعات المتلقي."], ["(إضافي) Choisir le mot « clandestins » plutôt que « réfugiés » ou « migrants » montre surtout que :", "Le discours construit socialement le sens et oriente les représentations collectives.", "الخطاب يبني المعنى اجتماعياً ويوجه التصورات الجماعية."], ["(V/F) La linguistique est une science prescriptive qui indique comment bien parler.", "Faux (descriptive)", "خطأ: اللغويات علم وصفي يلاحظ ويفسر كيف يتحدث الناس فعلياً."], ["(V/F) Le Cours de linguistique générale de Saussure date de 1916.", "Vrai", "صح: يرجع تاريخ كتاب سوسير إلى عام 1916."], ["(V/F) La linguistique repose sur l'observation de faits langagiers réels, sans jugement de valeur.", "Vrai", "صح: تعتمد على ملاحظة الوقائع اللغوية الحقيقية."], ["(V/F) La morphologie étudie la combinaison des mots en phrases.", "Faux (syntaxe)", "خطأ: النحو هو الذي يدرس تركيب الكلمات؛ الصرف يدرس تكوينها."], ["(V/F) La pragmatique étudie l'usage de la langue en contexte.", "Vrai", "صح: تدرس التداولية استخدام اللغة في السياق."], ["(V/F) La grammaire traditionnelle se concentre souvent sur la langue écrite et littéraire d'une seule langue.", "Vrai", "صح."], ["(V/F) La linguistique étudie uniquement les langues écrites.", "Faux (toutes les langues)", "خطأ: تدرس جميع اللغات (المنطوقة والمكتوبة والإشارة)."], ["(V/F) La linguistique analyse l'erreur comme le signe possible d'une évolution ou d'une variété.", "Vrai", "صح."], ["(V/F) La linguistique est une branche de la grammaire.", "Faux (la grammaire est une branche)", "خطأ: القواعد فرع من اللغويات."], ["(V/F) La phonétique et la phonologie étudient les sons de la parole et leur organisation.", "Vrai", "صح."], ["(V/F) Le discours se limite à la grammaire de la phrase.", "Faux (transphrastique)", "خطأ: الخطاب تنظيم يتجاوز حدود الجملة."], ["(V/F) Le discours est une suite d'énoncés transphrastiques organisés par une logique globale.", "Vrai", "صح."], ["(V/F) La cohérence thématique est assurée par les connecteurs et les anaphores.", "Faux (cohésion)", "خطأ: التماسك الشكلي (cohésion) هو الذي يتحقق بالروابط والإحالات."], ["(V/F) L'expression « dire, c'est faire » est héritée de la théorie des actes de langage.", "Vrai", "صح."], ["(V/F) Le discours sert uniquement à transmettre des informations.", "Faux (il agit sur le monde)", "خطأ: الخطاب يؤثر في العالم ويغيّر الواقع الاجتماعي."], ["(V/F) Le titre « Inflation : vers une année noire pour le pouvoir d'achat » est un acte de mise en garde.", "Vrai", "صح."], ["(V/F) Tout discours est orienté vers un destinataire, même absent ou virtuel.", "Vrai", "صح."], ["(V/F) Le caractère interactif du discours suppose la présence physique du destinataire.", "Faux", "خطأ: يمكن أن يكون المتلقي غائباً أو افتراضياً."], ["(V/F) Le contexte n'a aucune influence sur le sens d'un énoncé.", "Faux", "خطأ: السياق هو الذي يمنح العبارة معناها الحقيقي."], ["(V/F) « Nous sommes en guerre » a la même valeur dans la bouche d'un passant et dans celle du Président.", "Faux", "خطأ: مكانة المتكلم والمكان والظرف تغير مداها وأثرها."], ["(V/F) Le discours implique un énonciateur qui s'investit par des marqueurs de subjectivité.", "Vrai", "صح."], ["(V/F) L'énonciateur construit une image de lui-même (ethos) à travers son discours.", "Vrai", "صح."], ["(V/F) Les genres de discours n'imposent aucune contrainte de structure ni de registre.", "Faux", "خطأ: تفرض أنواع الخطاب قيوداً على البنية ومستوى اللغة."], ["(V/F) Le JT de 20h obéit à des normes : ton neutre, structure rituelle, gestion du temps.", "Vrai", "صح."], ["(V/F) Un discours apparaît toujours ex nihilo.", "Faux (interdiscours)", "خطأ: يتحاور مع خطابات أخرى (التناص)."], ["(V/F) Réemployer « Le changement » inscrit le discours dans un interdiscours.", "Vrai", "صح."], ["(V/F) Choisir entre « clandestins », « migrants » et « réfugiés » n'est pas un choix neutre.", "Vrai", "صح."], ["(V/F) Le discours ne fait que refléter la réalité sociale, sans la façonner.", "Faux", "خطأ: لا يكتفي بعكسها، بل ينتجها ويشكلها."], ["(V/F) L'analyse du discours étudie aussi les relations entre le discours, la cognition et la société.", "Vrai", "صح."], ["(V/F) L'analyse du discours étudie exclusivement les phrases isolées.", "Faux", "خطأ: يدرس ترتيبات الجمل فيما يتجاوز حدود الجملة."], ["(V/F إضافي) Un grammairien qui corrige l'usage oral au nom d'une norme « pure » adopte une démarche linguistique.", "Faux (prescriptive)", "خطأ: يتبنى منهجاً معيارياً وليس وصفياً."], ["(V/F إضافي) « Nous sommes en guerre » change de portée selon le locuteur, illustrant la contextualisation.", "Vrai", "صح."]];
+const E = [[["Qu’est-ce que la linguistique ?", "La science objective du langage et des langues", "L’art de convaincre", "Les règles d’orthographe", "L’étude de la littérature classique"], ["Le père de la linguistique moderne (1916) ?", "Ferdinand de Saussure", "Aristote", "Noam Chomsky", "Roman Jakobson"], ["Qui étudie les sons de la parole ?", "Phonétique et phonologie", "Syntaxe", "Sémantique", "Morphologie"], ["Qui étudie la formation des mots ?", "La morphologie", "La pragmatique", "La syntaxe", "La phonologie"], ["Approche de la linguistique ?", "Descriptive", "Prescriptive", "Normative", "Élitiste"], ["Exemple d’organisation au-delà de la phrase ?", "Une allocution présidentielle en crise", "Un poème de Baudelaire", "Une liste de courses", "Un dictionnaire bilingue"], ["« Le discours est une forme d’action » signifie :", "Dire, c’est faire", "Parler transmet des chiffres", "Le discours remplace les lois", "Il faut crier"], ["Qu’est-ce qui change la portée de « Nous sommes en guerre » ?", "Le contexte", "La longueur de la phrase", "La couleur de l’encre", "Le nombre de voyelles"], ["La linguistique décrit la langue telle qu’elle devrait être.", "F"], ["Tout discours est orienté vers un destinataire.", "V"], ["La syntaxe étudie la combinaison des mots en phrases.", "V"], ["Un discours se comprend pleinement hors de ses circonstances.", "F"]], [["Le titre de l’ouvrage de Saussure (1916) ?", "Cours de linguistique générale", "Traité de grammaire générale", "La Rhétorique des langues", "L’Art du bien dire"], ["Qui étudie le sens ?", "La sémantique", "La phonétique", "La morphologie", "La syntaxe"], ["Qui étudie la langue en contexte ?", "La pragmatique", "La morphologie", "La phonologie", "La grammaire"], ["Rapports entre langue et société ?", "Sociolinguistique", "Psycholinguistique", "Phonétique", "Syntaxe"], ["« Inflation : vers une année noire » est :", "Une mise en garde", "Un jeu de mots", "Une phrase sans sens", "Une règle grammaticale"], ["Un discours pris en charge par un sujet ?", "« Je refuse catégoriquement ce recul »", "Un tableau de chiffres", "Une définition de dictionnaire", "Un code informatique"], ["Un genre codifié ?", "Le JT de 20 heures", "Une pensée silencieuse", "Un cri de surprise", "Un mot isolé"], ["« Clandestins / migrants / réfugiés » illustre :", "La construction sociale du sens", "La phonologie", "La grammaire prescriptive", "La morphologie verbale"], ["La linguistique dépasse largement la grammaire.", "V"], ["La psycholinguistique étudie langue et esprit.", "V"], ["Un discours apparaît toujours ex nihilo.", "F"], ["La linguistique descriptive condamne l’erreur.", "F"]], [["Objectif de la grammaire traditionnelle ?", "Fixer une norme, une langue « pure »", "Comprendre la cognition", "Étudier les langues des signes", "Analyser les dialectes"], ["Son champ privilégié ?", "La langue écrite et littéraire", "Toutes les langues", "Les langues signées", "Les échanges numériques"], ["Cohésion et cohérence ?", "Liens formels / unité thématique", "Aucun lien entre elles", "La cohérence concerne les sons", "La cohésion concerne l’oral"], ["« Je sais bien que certains doutent… » : le candidat…", "Intègre les objections pour y répondre", "Évite le sujet", "Fait une faute de syntaxe", "Décrit une règle"], ["Marqueurs de subjectivité ?", "Pronoms, modalisateurs, adjectifs évaluatifs", "Points-virgules", "Dates historiques", "Numéros de pages"], ["L’ethos est :", "L’image de soi construite dans le discours", "Le rythme des phrases", "La longueur du texte", "Le dictionnaire utilisé"], ["Réutiliser « La rupture » relève de :", "L’interdiscours", "La phonétique", "La syntaxe", "La prescription"], ["L’analyse du discours concerne :", "Les agencements de phrases, la cognition, la société", "Les phrases isolées", "L’orthographe", "Les verbes irréguliers"], ["La linguistique n’étudie que les langues écrites prestigieuses.", "F"], ["La linguistique historique étudie langue et histoire.", "V"], ["Allocution : constat, mesures, appel à l’unité.", "V"], ["Connecteurs et anaphores contribuent à la cohésion.", "V"]], [["La prescription est :", "La norme jugée correcte par les grammairiens", "L’observation neutre", "L’étude des sons", "La traduction automatique"], ["Objectif de la linguistique ?", "Comprendre les mécanismes cognitifs, sociaux, historiques", "Éviter les fautes", "Imposer une langue", "Interdire les emprunts"], ["« Inacceptable » est :", "Un adjectif évaluatif subjectif", "Une description neutre", "Un connecteur logique", "Une anaphore"], ["Qu’est-ce qui impose structure, registre et durée ?", "Le genre codifié", "La phonologie", "La morphologie", "Le hasard"], ["L’interdiscours consiste à :", "Reprendre, réfuter, citer des discours antérieurs", "Ignorer le déjà-dit", "Supprimer les citations", "Éviter les références"], ["« Clandestins » tend à construire :", "Une menace", "Une perception neutre", "Une victoire sportive", "Un phénomène climatique"], ["La pragmatique étudie :", "L’usage en contexte", "Les syllabes", "Les mots composés", "L’ordre des adjectifs"], ["Ce qui n’est PAS une caractéristique du discours :", "Isolé et figé dans une phrase", "Interactif", "Contextualisé", "Construit le sens"], ["Dans « Je refuse », « refuse » est un verbe d’attitude.", "V"], ["Un tweet institutionnel n’a aucune norme.", "F"], ["L’interdiscours mobilise citations, clichés et slogans.", "V"], ["La linguistique juge ce qui est bien ou mal dit.", "F"]], [["La langue « en elle-même et pour elle-même » :", "Un système autonome, sans jugement de valeur", "Un moyen de corriger les copies", "La seule littérature", "Le refus de la communication"], ["« Transphrastique » signifie :", "Au-delà de la phrase isolée", "Toujours en prose", "Sans subordonnées", "Traduit d’une langue à l’autre"], ["« On nous promet encore des jours heureux… » :", "Un clin d’œil ironique (interdiscours)", "Une faute de morphologie", "Une définition scientifique", "Un acte purement informatif"], ["Le statut de l’énonciateur modifie :", "La portée pragmatique de l’énoncé", "Rien", "L’orthographe", "La cohérence thématique"], ["8e caractéristique : le discours…", "Façonne les représentations sociales", "Reflète passivement la réalité", "N’a aucun rapport au réel", "Dépend de la grammaire seule"], ["Le cadre légal d’impartialité du JT est :", "Une contrainte de genre", "Une erreur", "Une figure de style", "Un procédé morphologique"], ["Le locuteur construit position et ethos par :", "La subjectivité et la modalisation", "La suppression des pronoms", "L’absence de verbes d’attitude", "L’absence de destinataire"], ["La triade de l’analyse du discours ?", "Discours, cognition, société", "Phonétique, orthographe, ponctuation", "Passé, présent, futur", "Nom, verbe, adjectif"], ["Une variété non standard est scientifiquement inférieure.", "F"], ["La pertinence se mesure entre énoncés et avec le contexte.", "V"], ["L’interactivité exige un destinataire présent.", "F"], ["Un titre alarmiste peut modifier le comportement des ménages.", "V"]], [["L’anaphore (analyse du discours) assure :", "La reprise et la cohésion entre phrases", "La suppression de la logique", "La fin d’un chapitre", "Une erreur de syntaxe"], ["Rapport linguistique / grammaire ?", "La grammaire est un aspect de la linguistique", "La linguistique est une partie de la grammaire", "Elles sont incompatibles", "La grammaire étudie toutes les langues"], ["Anticiper les doutes de l’électorat mobilise :", "La dimension interactive", "La morphologie dérivationnelle", "La transcription phonétique", "La prescription académique"], ["Pourquoi le choix « migrants / réfugiés » n’est-il pas neutre ?", "Il oriente la perception collective", "Les voyelles diffèrent", "C’est de la ponctuation", "Ces mots sont interdits"], ["Le cadre de production d’un discours :", "Qui parle, à qui, quand, où, contexte historique", "Le nombre de paragraphes", "La police de caractères", "La nationalité du correcteur"], ["« Je » + « catégoriquement » :", "Renforce la prise en charge subjective", "Efface l’énonciateur", "Crée un doute", "Décrit la nature"], ["Déformer ou prolonger un discours prouve que :", "Le sens se construit en réseau interdiscursif", "Le discours est un système clos", "La grammaire suffit", "Tout est plagiat"], ["L’apport de l’analyse du discours :", "Étudier le texte comme un tout lié à la société", "Rejeter le sens", "Se limiter aux verbes", "Privilégier la norme"], ["Socio- et psycholinguistique relèvent de la linguistique.", "V"], ["Un titre de presse n’est pas un acte de langage car écrit.", "F"], ["« Titres, actualité, reportage » illustre une norme de genre.", "V"], ["La linguistique observe des faits langagiers réels.", "V"]]];
+const T = [["ما هي اللسانيات؟", "من هو أبو اللسانيات الحديثة (1916)؟", "أي مجال يدرس أصوات الكلام؟", "أي مجال يدرس تكوين الكلمات؟", "ما منهج اللسانيات؟", "ما مثال التنظيم الذي يتجاوز الجملة؟", "«الخطاب شكل من أشكال الفعل» تعني:", "ما الذي يغير مدى عبارة «نحن في حالة حرب»؟", "اللسانيات تصف اللغة كما ينبغي أن تكون.", "كل خطاب موجه إلى متلقٍّ.", "علم التركيب يدرس تأليف الكلمات في جمل.", "يمكن فهم الخطاب تماماً بمعزل عن ظروفه."], ["ما عنوان كتاب سوسير (1916)؟", "أي مجال يدرس المعنى؟", "أي مجال يدرس اللغة في السياق؟", "ما الذي يدرس العلاقة بين اللغة والمجتمع؟", "عنوان «التضخم: نحو عام أسود» هو:", "أي مثال لخطاب تتبناه ذات متكلمة؟", "أي مثال لجنس خطابي مقنن؟", "«متسللين / مهاجرين / لاجئين» مثال على:", "اللسانيات تتجاوز النحو بكثير.", "اللسانيات النفسية تدرس اللغة والعقل.", "الخطاب يظهر دائماً من العدم.", "اللسانيات الوصفية تدين الخطأ."], ["ما هدف النحو التقليدي؟", "ما مجال دراسته المفضل؟", "ما الفرق بين الاتساق والانسجام؟", "«أعلم أن بعضكم يشك…»: ماذا يفعل المرشح؟", "ما مؤشرات الذاتية؟", "الإيثوس هو:", "إعادة استخدام «القطيعة» تنتمي إلى:", "بماذا يهتم تحليل الخطاب؟", "اللسانيات لا تدرس إلا اللغات المكتوبة الراقية.", "اللسانيات التاريخية تدرس اللغة والتاريخ.", "الخطاب الرئاسي: رصد، إجراءات، دعوة للوحدة.", "الروابط والإحالات تسهم في الاتساق."], ["المعيارية هي:", "ما هدف اللسانيات؟", "كلمة «غير المقبول» هي:", "ما الذي يفرض البنية والمستوى اللغوي والمدة؟", "الخطاب البيني يقوم على:", "مصطلح «متسللين» يميل إلى بناء صورة:", "ماذا تدرس التداولية؟", "ما الذي ليس من خصائص الخطاب؟", "في «أرفض»، الفعل «أرفض» فعل موقف.", "التغريدة المؤسسية لا تخضع لأي معيار.", "الخطاب البيني يستعمل الاقتباسات والعبارات الجاهزة والشعارات.", "اللسانيات تحكم على الكلام بالصحة أو الخطأ."], ["دراسة اللغة «في ذاتها ومن أجل ذاتها» تعني:", "«عابر للجملة» تعني:", "«ما زالوا يعدوننا بأيام سعيدة…» هي:", "صفة المتكلم تغير:", "الخاصية الثامنة: الخطاب…", "الإطار القانوني للحياد في نشرة الأخبار هو:", "كيف يبني المتكلم موقفه وصورته؟", "ما ثلاثية تحليل الخطاب؟", "التنوع اللغوي غير الفصيح أدنى علمياً.", "الملاءمة تقاس بين الملفوظات ومع السياق.", "التفاعلية تشترط حضور المتلقي.", "العنوان المثير للقلق قد يغير سلوك الأسر."], ["الإحالة (العائد) في تحليل الخطاب تضمن:", "ما العلاقة بين اللسانيات والنحو؟", "استباق شكوك الناخبين يوظف:", "لماذا اختيار «مهاجرين / لاجئين» ليس محايداً؟", "إطار إنتاج الخطاب هو:", "اجتماع «أنا» مع «رفضاً قاطعاً»:", "تحوير خطاب أو تطويره يثبت أن:", "ما إضافة تحليل الخطاب؟", "اللسانيات الاجتماعية والنفسية من فروع اللسانيات.", "عنوان الصحيفة ليس فعلاً كلامياً لأنه مكتوب.", "«العناوين ثم الأخبار ثم التقرير» مثال لمعيار الجنس.", "اللسانيات تلاحظ وقائع لغوية حقيقية."]];
+const KEY = "ling1_v2";
+let st = { lang: 0, g: 0, mode: "qa", a: {}, done: {}, col: {}, y: 0 };
+try { Object.assign(st, JSON.parse(localStorage.getItem(KEY)) || {}); } catch(e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e) {} };
+const $ = i => document.getElementById(i);
+const el = (tag, cls, html, p) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; if (p) p.append(e); return e; };
+const L = (f, a) => st.lang ? a : f;
+const btn = (t, f, p, cls = "") => { const b = el("button", cls, "", p); b.textContent = t; b.onclick = f; return b; };
+
+function toggleSec(id) {
+  const sec = $(id); if (!sec) return;
+  const isCol = sec.classList.toggle("collapsed");
+  if (!st.col) st.col = {};
+  st.col[id] = isCol; save();
+}
+function openSec(id) {
+  const sec = $(id); if (!sec) return;
+  sec.classList.remove("collapsed");
+  if (!st.col) st.col = {};
+  st.col[id] = false; save();
+}
+function applyCollapsed() {
+  if (!st.col) st.col = {};
+  ["videos","study","exam"].forEach(id => {
+    const sec = $(id);
+    if (sec) sec.classList.toggle("collapsed", !!st.col[id]);
+  });
+}
+
+function videos() {
+  $("vids").innerHTML = "";
+  VIDS.forEach(([frT, arT, id]) => {
+    const t = st.lang ? arT : frT;
+    el("div", "box", `<iframe class="player" src="https://www.youtube.com/embed/${id}?playsinline=1&rel=0" title="${t}" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><h3>${t}</h3><a class="btn" target="_blank" rel="noopener" href="https://youtu.be/${id}">${L("Ouvrir sur YouTube","المشاهدة على يوتيوب")}</a>`, $("vids"));
+  });
+}
+
+function chrome() {
+  document.documentElement.lang = L("fr", "ar");
+  document.documentElement.dir = L("ltr", "rtl");
+  document.querySelectorAll("[data-t]").forEach(e => e.textContent = e.dataset.t.split("|")[st.lang]);
+  $("lang").textContent = L("عربي", "FR");
+  $("nav").innerHTML = "";
+  [["Vidéos|الفيديوهات","videos"],["Cours|الشرح","study"],["Examen|الامتحان","exam"]].forEach(([t,i]) =>
+    btn(t.split("|")[st.lang], () => { openSec(i); $(i).scrollIntoView(); }, $("nav"))
+  );
+}
+document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => { openSec(b.dataset.go); $(b.dataset.go).scrollIntoView(); });
+$("lang").onclick = () => { st.lang = 1 - st.lang; chrome(); videos(); study(); exam(); save(); };
+
+function study() {
+  const V = $("sv"); V.innerHTML = "";
+  const r = el("div", "row no-print", "", V);
+  btn(L("Explication (Prose)", "شرح مكتوب"), () => { st.mode = "notes"; save(); study(); }, r, st.mode === "notes" ? "main" : "");
+  btn(L(`Banque Q&A (${QA.length})`, `بنك الأسئلة (${QA.length})`), () => { st.mode = "qa"; save(); study(); }, r, st.mode === "qa" ? "main" : "");
+  btn(L("Enregistrer en PDF", "حفظ / طباعة PDF"), () => window.print(), r);
+  if (st.mode === "notes") {
+    S.forEach(([f,a,fx,ax], i) => {
+      el("div", "box", `<h3><bdi lang="fr">${i+1}. ${f}</bdi>${st.lang ? " / " + a : ""}</h3><p class="fr" lang="fr">${fx}</p>${st.lang ? `<p dir="rtl">${ax}</p>` : ""}`, V);
+    });
+  } else {
+    QA.forEach(([frQ, frA, arT], i) => {
+      el("div", "box", `<p class="fr" lang="fr"><b>${i+1}. ${frQ}</b></p><p class="fr qa-ans" lang="fr">→ ${frA}</p>${st.lang ? `<p class="qa-ar" dir="rtl">${arT}</p>` : ""}`, V);
+    });
+  }
+}
+
+let names; const need = {2:0, 4:2};
+const count = g => E[g].filter((q,n) => st.a[g+"-"+n]).length;
+const mark = () => E.forEach((q,g) => { if (count(g) == E[g].length) st.done[g] = 1; });
+const locked = g => g in need && !st.done[need[g]];
+let sure = 0;
+function keep(f) { const y = scrollY; f(); exam(); scrollTo({top:y,behavior:"instant"}); save(); }
+function openLevel(g) { st.g = g; sure = 0; exam(); $("exam").scrollIntoView(); save(); }
+function exam() {
+  names = L(["Débutant","Intermédiaire","Avancé"],["مبتدئ","متوسط","متقدم"]).flatMap(n => [n+" 1", n+" 2"]);
+  mark(); if (locked(st.g)) st.g = 0;
+  const g = st.g, V = $("ev"); V.innerHTML = "";
+  let good = 0; const info = el("div", "box", "", V);
+  E[g].forEach((q, n) => {
+    const id = g+"-"+n, tf = q.length == 2;
+    let o = tf ? ["Vrai","Faux"] : q.slice(1);
+    const right = tf ? (q[1]=="V" ? "Vrai" : "Faux") : q[1];
+    if (!tf) { const k = (n*3+g)%4; o = o.slice(k).concat(o.slice(0,k)); }
+    const c = el("div", "box fr", `<b>${n+1}. ${q[0]}</b>` + L("", `<p dir="rtl">${(T[g]&&T[g][n])||""}</p>`), V);
+    const p = st.a[id]; if (p == right) good++;
+    o.forEach(x => {
+      const b = btn(p && x==right ? "✓ "+x : p==x ? "✗ "+x : x, () => keep(() => st.a[id] = x), c, "opt"+(p ? (x==right ? " ok" : x==p ? " no" : "") : ""));
+      b.disabled = !!p;
+    });
+  });
+  info.innerHTML = `<h3>${names[g]}</h3>${L("Répondues","أجبت")} ${count(g)}/${E[g].length}, ${L("correctes","الصحيح")} ${good}`;
+  const next = g==0 ? 2 : g==2 ? 4 : 0;
+  if (next && st.done[g]) btn(`${L("Ouvrir","افتح")} ${names[next]}`, () => openLevel(next), el("div","row","",V), "btn main");
+  el("h3", "", L("Niveaux","المراحل"), V);
+  const grid = el("div", "grid", "", V);
+  names.forEach((t, i) => {
+    const K = locked(i);
+    const b = btn((K?"🔒 ":st.done[i]?"✅ ":"🔓 ")+t, () => openLevel(i), grid, "stage");
+    b.disabled = K; b.setAttribute("aria-pressed", i==g);
+    el("small", "", K ? `${L("Terminez","أجب عن كل أسئلة")} ${names[need[i]]} (${count(need[i])}/${E[need[i]].length})` : (i%2 ? L("Facultatif","اختيارية") : L("Principal","أساسية")), b);
+  });
+  const r = el("div", "row no-print", "", V);
+  [[L("Recommencer ce niveau","أعد هذه المرحلة"),1],[L("Tout réinitialiser","تصفير الكل وقفل المراحل"),2]].forEach(([t,k]) =>
+    btn(sure==k ? L("Appuyez encore pour confirmer","اضغط مرة أخرى للتأكيد") : t, () => {
+      if (sure != k) return keep(() => sure = k);
+      sure = 0;
+      if (k==2) { st.a={}; st.done={}; st.g=0; } else { Object.keys(st.a).forEach(x => { if (x.startsWith(g+"-")) delete st.a[x]; }); }
+      exam(); $("exam").scrollIntoView(); save();
+    }, r)
+  );
+}
+
+applyCollapsed(); chrome(); videos(); study(); exam();
+</script>
+</body>
+</html>
